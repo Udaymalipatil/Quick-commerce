@@ -1,0 +1,2501 @@
+shipment_id,order_id,fulfillment_center,carrier,promised_hours,actual_hours,delay_reason
+SHP-50000,ORD-10000,FC-South-01,SwiftXpress,72,43.3,None
+SHP-50001,ORD-10001,FC-South-01,MetroCargo,6,4.0,None
+SHP-50002,ORD-10002,FC-South-01,BlueLine,72,52.7,None
+SHP-50003,ORD-10003,FC-South-01,MetroCargo,6,4.9,None
+SHP-50004,ORD-10004,FC-West-02,BlueLine,72,68.1,None
+SHP-50005,ORD-10005,FC-South-01,BlueLine,24,18.9,None
+SHP-50006,ORD-10006,FC-South-01,PrimeFleet,72,55.9,None
+SHP-50007,ORD-10007,FC-West-02,SwiftXpress,24,27.8,Hub Congestion
+SHP-50008,ORD-10008,FC-South-01,PrimeFleet,24,16.6,None
+SHP-50009,ORD-10009,FC-North-03,SwiftXpress,6,8.7,Weather/Traffic
+SHP-50010,ORD-10010,FC-South-01,SwiftXpress,6,7.3,Hub Congestion
+SHP-50011,ORD-10011,FC-North-03,BlueLine,72,72.0,None
+SHP-50012,ORD-10012,FC-Central-04,MetroCargo,72,76.3,Linehaul Delay
+SHP-50013,ORD-10013,FC-North-03,SwiftXpress,72,99.4,Hub Congestion
+SHP-50014,ORD-10014,FC-North-03,SwiftXpress,24,23.1,None
+SHP-50015,ORD-10015,FC-Central-04,SwiftXpress,72,73.0,Address/Last-Mile
+SHP-50016,ORD-10016,FC-South-01,SwiftXpress,6,6.0,None
+SHP-50017,ORD-10017,FC-Central-04,BlueLine,24,16.1,None
+SHP-50018,ORD-10018,FC-North-03,PrimeFleet,24,21.5,None
+SHP-50019,ORD-10019,FC-North-03,MetroCargo,24,28.5,Hub Congestion
+SHP-50020,ORD-10020,FC-West-02,BlueLine,24,17.5,None
+SHP-50021,ORD-10021,FC-West-02,BlueLine,6,5.4,None
+SHP-50022,ORD-10022,FC-North-03,BlueLine,24,21.5,None
+SHP-50023,ORD-10023,FC-North-03,SwiftXpress,72,127.1,Address/Last-Mile
+SHP-50024,ORD-10024,FC-North-03,MetroCargo,24,27.1,Linehaul Delay
+SHP-50025,ORD-10025,FC-South-01,BlueLine,6,6.5,Linehaul Delay
+SHP-50026,ORD-10026,FC-West-02,BlueLine,6,5.0,None
+SHP-50027,ORD-10027,FC-West-02,BlueLine,6,3.9,None
+SHP-50028,ORD-10028,FC-South-01,SwiftXpress,24,19.8,None
+SHP-50029,ORD-10029,FC-South-01,SwiftXpress,24,24.9,Hub Congestion
+SHP-50030,ORD-10030,FC-South-01,BlueLine,24,25.2,Linehaul Delay
+SHP-50031,ORD-10031,FC-West-02,SwiftXpress,72,87.8,Address/Last-Mile
+SHP-50032,ORD-10032,FC-West-02,MetroCargo,24,21.4,None
+SHP-50033,ORD-10033,FC-South-01,SwiftXpress,72,72.4,Hub Congestion
+SHP-50034,ORD-10034,FC-Central-04,BlueLine,6,5.7,None
+SHP-50035,ORD-10035,FC-North-03,MetroCargo,24,16.7,None
+SHP-50036,ORD-10036,FC-North-03,SwiftXpress,72,101.6,Hub Congestion
+SHP-50037,ORD-10037,FC-South-01,BlueLine,6,5.7,None
+SHP-50038,ORD-10038,FC-North-03,PrimeFleet,6,7.3,Hub Congestion
+SHP-50039,ORD-10039,FC-West-02,PrimeFleet,72,60.1,None
+SHP-50040,ORD-10040,FC-Central-04,MetroCargo,24,29.5,Address/Last-Mile
+SHP-50041,ORD-10041,FC-North-03,MetroCargo,72,68.2,None
+SHP-50042,ORD-10042,FC-West-02,MetroCargo,6,4.5,None
+SHP-50043,ORD-10043,FC-Central-04,SwiftXpress,72,51.9,None
+SHP-50044,ORD-10044,FC-South-01,MetroCargo,24,16.5,None
+SHP-50045,ORD-10045,FC-South-01,SwiftXpress,6,5.3,None
+SHP-50046,ORD-10046,FC-North-03,BlueLine,24,14.7,None
+SHP-50047,ORD-10047,FC-South-01,SwiftXpress,6,5.3,None
+SHP-50048,ORD-10048,FC-South-01,SwiftXpress,24,29.6,Address/Last-Mile
+SHP-50049,ORD-10049,FC-North-03,BlueLine,6,6.2,Linehaul Delay
+SHP-50050,ORD-10050,FC-South-01,PrimeFleet,6,6.5,Address/Last-Mile
+SHP-50051,ORD-10051,FC-North-03,SwiftXpress,24,25.5,Linehaul Delay
+SHP-50052,ORD-10052,FC-Central-04,SwiftXpress,6,5.4,None
+SHP-50053,ORD-10053,FC-South-01,BlueLine,72,56.3,None
+SHP-50054,ORD-10054,FC-South-01,MetroCargo,6,7.0,Linehaul Delay
+SHP-50055,ORD-10055,FC-South-01,BlueLine,24,17.2,None
+SHP-50056,ORD-10056,FC-South-01,PrimeFleet,6,5.4,None
+SHP-50057,ORD-10057,FC-South-01,MetroCargo,24,23.4,None
+SHP-50058,ORD-10058,FC-South-01,PrimeFleet,72,66.9,None
+SHP-50059,ORD-10059,FC-West-02,SwiftXpress,6,6.8,Address/Last-Mile
+SHP-50060,ORD-10060,FC-West-02,PrimeFleet,72,53.8,None
+SHP-50061,ORD-10061,FC-North-03,PrimeFleet,6,5.0,None
+SHP-50062,ORD-10062,FC-Central-04,BlueLine,72,79.8,Hub Congestion
+SHP-50063,ORD-10063,FC-North-03,MetroCargo,24,22.5,None
+SHP-50064,ORD-10064,FC-West-02,SwiftXpress,72,61.7,None
+SHP-50065,ORD-10065,FC-South-01,SwiftXpress,24,14.8,None
+SHP-50066,ORD-10066,FC-North-03,SwiftXpress,24,41.0,Address/Last-Mile
+SHP-50067,ORD-10067,FC-West-02,MetroCargo,6,7.3,Address/Last-Mile
+SHP-50068,ORD-10068,FC-South-01,MetroCargo,6,6.0,None
+SHP-50069,ORD-10069,FC-North-03,PrimeFleet,72,82.8,Hub Congestion
+SHP-50070,ORD-10070,FC-West-02,PrimeFleet,24,22.3,None
+SHP-50071,ORD-10071,FC-South-01,MetroCargo,24,17.9,None
+SHP-50072,ORD-10072,FC-Central-04,SwiftXpress,72,43.7,None
+SHP-50073,ORD-10073,FC-Central-04,MetroCargo,24,24.5,Linehaul Delay
+SHP-50074,ORD-10074,FC-West-02,BlueLine,72,65.9,None
+SHP-50075,ORD-10075,FC-West-02,MetroCargo,72,79.3,Hub Congestion
+SHP-50076,ORD-10076,FC-West-02,MetroCargo,24,25.1,Address/Last-Mile
+SHP-50077,ORD-10077,FC-North-03,SwiftXpress,72,140.1,Hub Congestion
+SHP-50078,ORD-10078,FC-South-01,PrimeFleet,6,5.6,None
+SHP-50079,ORD-10079,FC-West-02,BlueLine,24,21.0,None
+SHP-50080,ORD-10080,FC-Central-04,BlueLine,24,18.8,None
+SHP-50081,ORD-10081,FC-South-01,BlueLine,6,5.4,None
+SHP-50082,ORD-10082,FC-Central-04,MetroCargo,72,83.5,Weather/Traffic
+SHP-50083,ORD-10083,FC-Central-04,SwiftXpress,72,45.0,None
+SHP-50084,ORD-10084,FC-South-01,MetroCargo,24,29.5,Linehaul Delay
+SHP-50085,ORD-10085,FC-North-03,PrimeFleet,24,29.7,Hub Congestion
+SHP-50086,ORD-10086,FC-South-01,SwiftXpress,72,70.8,None
+SHP-50087,ORD-10087,FC-North-03,BlueLine,24,19.5,None
+SHP-50088,ORD-10088,FC-North-03,MetroCargo,24,17.8,None
+SHP-50089,ORD-10089,FC-South-01,SwiftXpress,24,18.6,None
+SHP-50090,ORD-10090,FC-North-03,MetroCargo,72,45.4,None
+SHP-50091,ORD-10091,FC-North-03,SwiftXpress,24,34.2,Address/Last-Mile
+SHP-50092,ORD-10092,FC-West-02,BlueLine,72,45.7,None
+SHP-50093,ORD-10093,FC-South-01,PrimeFleet,72,76.4,Hub Congestion
+SHP-50094,ORD-10094,FC-South-01,PrimeFleet,24,20.1,None
+SHP-50095,ORD-10095,FC-West-02,MetroCargo,24,17.4,None
+SHP-50096,ORD-10096,FC-Central-04,BlueLine,72,68.3,None
+SHP-50097,ORD-10097,FC-North-03,MetroCargo,24,29.4,Hub Congestion
+SHP-50098,ORD-10098,FC-West-02,MetroCargo,72,75.3,Linehaul Delay
+SHP-50099,ORD-10099,FC-West-02,SwiftXpress,72,65.9,None
+SHP-50100,ORD-10100,FC-South-01,SwiftXpress,24,26.4,Linehaul Delay
+SHP-50101,ORD-10101,FC-South-01,SwiftXpress,72,77.3,Weather/Traffic
+SHP-50102,ORD-10102,FC-West-02,BlueLine,72,84.4,Weather/Traffic
+SHP-50103,ORD-10103,FC-West-02,BlueLine,72,52.5,None
+SHP-50104,ORD-10104,FC-West-02,MetroCargo,24,27.6,Hub Congestion
+SHP-50105,ORD-10105,FC-Central-04,SwiftXpress,6,4.8,None
+SHP-50106,ORD-10106,FC-North-03,BlueLine,24,28.9,Address/Last-Mile
+SHP-50107,ORD-10107,FC-North-03,MetroCargo,72,56.1,None
+SHP-50108,ORD-10108,FC-South-01,BlueLine,24,28.7,Hub Congestion
+SHP-50109,ORD-10109,FC-Central-04,MetroCargo,72,87.7,Linehaul Delay
+SHP-50110,ORD-10110,FC-North-03,PrimeFleet,24,16.6,None
+SHP-50111,ORD-10111,FC-Central-04,SwiftXpress,24,29.4,Address/Last-Mile
+SHP-50112,ORD-10112,FC-West-02,PrimeFleet,6,3.9,None
+SHP-50113,ORD-10113,FC-West-02,MetroCargo,72,53.2,None
+SHP-50114,ORD-10114,FC-West-02,MetroCargo,24,21.2,None
+SHP-50115,ORD-10115,FC-South-01,SwiftXpress,6,7.4,Hub Congestion
+SHP-50116,ORD-10116,FC-North-03,SwiftXpress,24,34.5,Address/Last-Mile
+SHP-50117,ORD-10117,FC-Central-04,MetroCargo,72,68.6,None
+SHP-50118,ORD-10118,FC-South-01,BlueLine,24,25.1,Linehaul Delay
+SHP-50119,ORD-10119,FC-South-01,SwiftXpress,6,7.3,Hub Congestion
+SHP-50120,ORD-10120,FC-North-03,MetroCargo,72,79.4,Address/Last-Mile
+SHP-50121,ORD-10121,FC-South-01,SwiftXpress,72,53.4,None
+SHP-50122,ORD-10122,FC-North-03,SwiftXpress,72,90.0,Hub Congestion
+SHP-50123,ORD-10123,FC-North-03,PrimeFleet,24,15.9,None
+SHP-50124,ORD-10124,FC-West-02,PrimeFleet,24,24.3,Hub Congestion
+SHP-50125,ORD-10125,FC-North-03,BlueLine,72,51.4,None
+SHP-50126,ORD-10126,FC-West-02,SwiftXpress,24,18.3,None
+SHP-50127,ORD-10127,FC-Central-04,MetroCargo,72,84.2,Address/Last-Mile
+SHP-50128,ORD-10128,FC-North-03,MetroCargo,24,19.4,None
+SHP-50129,ORD-10129,FC-Central-04,SwiftXpress,24,23.1,None
+SHP-50130,ORD-10130,FC-South-01,SwiftXpress,6,5.1,None
+SHP-50131,ORD-10131,FC-South-01,BlueLine,6,3.9,None
+SHP-50132,ORD-10132,FC-South-01,BlueLine,6,5.0,None
+SHP-50133,ORD-10133,FC-West-02,BlueLine,6,5.2,None
+SHP-50134,ORD-10134,FC-Central-04,MetroCargo,72,84.6,Address/Last-Mile
+SHP-50135,ORD-10135,FC-West-02,PrimeFleet,6,4.8,None
+SHP-50136,ORD-10136,FC-North-03,BlueLine,72,60.6,None
+SHP-50137,ORD-10137,FC-West-02,MetroCargo,72,79.4,Hub Congestion
+SHP-50138,ORD-10138,FC-West-02,BlueLine,24,26.1,Hub Congestion
+SHP-50139,ORD-10139,FC-Central-04,MetroCargo,6,6.7,Hub Congestion
+SHP-50140,ORD-10140,FC-West-02,SwiftXpress,72,87.3,Linehaul Delay
+SHP-50141,ORD-10141,FC-North-03,MetroCargo,24,26.6,Address/Last-Mile
+SHP-50142,ORD-10142,FC-South-01,SwiftXpress,72,62.0,None
+SHP-50143,ORD-10143,FC-Central-04,MetroCargo,72,81.1,Linehaul Delay
+SHP-50144,ORD-10144,FC-West-02,PrimeFleet,72,66.6,None
+SHP-50145,ORD-10145,FC-North-03,MetroCargo,24,18.6,None
+SHP-50146,ORD-10146,FC-South-01,SwiftXpress,24,19.0,None
+SHP-50147,ORD-10147,FC-West-02,PrimeFleet,24,17.8,None
+SHP-50148,ORD-10148,FC-Central-04,MetroCargo,6,4.1,None
+SHP-50149,ORD-10149,FC-Central-04,MetroCargo,72,51.6,None
+SHP-50150,ORD-10150,FC-South-01,BlueLine,6,3.8,None
+SHP-50151,ORD-10151,FC-South-01,PrimeFleet,24,28.1,Hub Congestion
+SHP-50152,ORD-10152,FC-West-02,SwiftXpress,72,86.2,Hub Congestion
+SHP-50153,ORD-10153,FC-South-01,PrimeFleet,24,23.4,None
+SHP-50154,ORD-10154,FC-North-03,SwiftXpress,24,43.1,Linehaul Delay
+SHP-50155,ORD-10155,FC-South-01,BlueLine,24,17.2,None
+SHP-50156,ORD-10156,FC-West-02,BlueLine,72,84.9,Weather/Traffic
+SHP-50157,ORD-10157,FC-North-03,SwiftXpress,24,35.0,Linehaul Delay
+SHP-50158,ORD-10158,FC-West-02,SwiftXpress,72,46.2,None
+SHP-50159,ORD-10159,FC-North-03,SwiftXpress,6,6.5,Linehaul Delay
+SHP-50160,ORD-10160,FC-Central-04,BlueLine,72,57.4,None
+SHP-50161,ORD-10161,FC-South-01,PrimeFleet,72,45.1,None
+SHP-50162,ORD-10162,FC-North-03,BlueLine,6,4.8,None
+SHP-50163,ORD-10163,FC-South-01,MetroCargo,24,15.3,None
+SHP-50164,ORD-10164,FC-West-02,BlueLine,6,4.5,None
+SHP-50165,ORD-10165,FC-South-01,MetroCargo,72,55.4,None
+SHP-50166,ORD-10166,FC-South-01,MetroCargo,24,29.7,Weather/Traffic
+SHP-50167,ORD-10167,FC-South-01,BlueLine,24,18.0,None
+SHP-50168,ORD-10168,FC-West-02,BlueLine,6,4.5,None
+SHP-50169,ORD-10169,FC-Central-04,BlueLine,6,6.2,Hub Congestion
+SHP-50170,ORD-10170,FC-North-03,PrimeFleet,6,6.9,Hub Congestion
+SHP-50171,ORD-10171,FC-Central-04,BlueLine,24,20.3,None
+SHP-50172,ORD-10172,FC-West-02,SwiftXpress,24,27.9,Linehaul Delay
+SHP-50173,ORD-10173,FC-South-01,BlueLine,72,58.8,None
+SHP-50174,ORD-10174,FC-West-02,MetroCargo,72,52.2,None
+SHP-50175,ORD-10175,FC-South-01,PrimeFleet,24,19.4,None
+SHP-50176,ORD-10176,FC-West-02,PrimeFleet,72,71.3,None
+SHP-50177,ORD-10177,FC-North-03,MetroCargo,72,60.1,None
+SHP-50178,ORD-10178,FC-West-02,PrimeFleet,72,74.3,Hub Congestion
+SHP-50179,ORD-10179,FC-West-02,PrimeFleet,24,18.0,None
+SHP-50180,ORD-10180,FC-South-01,SwiftXpress,24,25.2,Linehaul Delay
+SHP-50181,ORD-10181,FC-South-01,SwiftXpress,6,4.9,None
+SHP-50182,ORD-10182,FC-South-01,PrimeFleet,72,64.2,None
+SHP-50183,ORD-10183,FC-South-01,BlueLine,6,5.7,None
+SHP-50184,ORD-10184,FC-North-03,PrimeFleet,24,25.0,Address/Last-Mile
+SHP-50185,ORD-10185,FC-South-01,SwiftXpress,24,18.0,None
+SHP-50186,ORD-10186,FC-North-03,PrimeFleet,24,27.3,Linehaul Delay
+SHP-50187,ORD-10187,FC-West-02,BlueLine,24,25.5,Linehaul Delay
+SHP-50188,ORD-10188,FC-South-01,BlueLine,6,4.5,None
+SHP-50189,ORD-10189,FC-North-03,SwiftXpress,24,46.4,Hub Congestion
+SHP-50190,ORD-10190,FC-West-02,PrimeFleet,24,24.6,Linehaul Delay
+SHP-50191,ORD-10191,FC-South-01,SwiftXpress,72,64.0,None
+SHP-50192,ORD-10192,FC-Central-04,MetroCargo,72,50.4,None
+SHP-50193,ORD-10193,FC-South-01,SwiftXpress,72,67.8,None
+SHP-50194,ORD-10194,FC-South-01,SwiftXpress,72,50.7,None
+SHP-50195,ORD-10195,FC-North-03,SwiftXpress,24,33.1,Linehaul Delay
+SHP-50196,ORD-10196,FC-North-03,PrimeFleet,6,5.2,None
+SHP-50197,ORD-10197,FC-South-01,MetroCargo,72,76.4,Linehaul Delay
+SHP-50198,ORD-10198,FC-South-01,PrimeFleet,24,17.3,None
+SHP-50199,ORD-10199,FC-Central-04,BlueLine,24,27.1,Hub Congestion
+SHP-50200,ORD-10200,FC-South-01,MetroCargo,24,19.4,None
+SHP-50201,ORD-10201,FC-South-01,SwiftXpress,24,21.2,None
+SHP-50202,ORD-10202,FC-West-02,SwiftXpress,24,26.3,Hub Congestion
+SHP-50203,ORD-10203,FC-Central-04,SwiftXpress,24,24.0,None
+SHP-50204,ORD-10204,FC-South-01,PrimeFleet,6,4.8,None
+SHP-50205,ORD-10205,FC-North-03,BlueLine,72,61.0,None
+SHP-50206,ORD-10206,FC-West-02,MetroCargo,6,4.8,None
+SHP-50207,ORD-10207,FC-West-02,MetroCargo,6,5.9,None
+SHP-50208,ORD-10208,FC-North-03,PrimeFleet,24,19.5,None
+SHP-50209,ORD-10209,FC-Central-04,BlueLine,72,76.7,Hub Congestion
+SHP-50210,ORD-10210,FC-South-01,MetroCargo,24,23.3,None
+SHP-50211,ORD-10211,FC-South-01,PrimeFleet,24,16.6,None
+SHP-50212,ORD-10212,FC-Central-04,BlueLine,24,19.1,None
+SHP-50213,ORD-10213,FC-North-03,BlueLine,24,17.8,None
+SHP-50214,ORD-10214,FC-West-02,MetroCargo,72,61.2,None
+SHP-50215,ORD-10215,FC-West-02,MetroCargo,72,67.0,None
+SHP-50216,ORD-10216,FC-North-03,BlueLine,24,22.2,None
+SHP-50217,ORD-10217,FC-North-03,MetroCargo,24,26.0,Address/Last-Mile
+SHP-50218,ORD-10218,FC-Central-04,PrimeFleet,72,51.8,None
+SHP-50219,ORD-10219,FC-West-02,BlueLine,6,7.2,Address/Last-Mile
+SHP-50220,ORD-10220,FC-South-01,MetroCargo,24,19.7,None
+SHP-50221,ORD-10221,FC-North-03,MetroCargo,24,19.0,None
+SHP-50222,ORD-10222,FC-West-02,PrimeFleet,72,74.8,Hub Congestion
+SHP-50223,ORD-10223,FC-West-02,MetroCargo,6,6.7,Linehaul Delay
+SHP-50224,ORD-10224,FC-West-02,MetroCargo,24,20.2,None
+SHP-50225,ORD-10225,FC-South-01,MetroCargo,72,77.7,Weather/Traffic
+SHP-50226,ORD-10226,FC-West-02,SwiftXpress,24,28.0,Hub Congestion
+SHP-50227,ORD-10227,FC-North-03,PrimeFleet,6,6.6,Linehaul Delay
+SHP-50228,ORD-10228,FC-North-03,PrimeFleet,72,44.6,None
+SHP-50229,ORD-10229,FC-West-02,SwiftXpress,24,27.1,Linehaul Delay
+SHP-50230,ORD-10230,FC-South-01,PrimeFleet,24,26.3,Linehaul Delay
+SHP-50231,ORD-10231,FC-West-02,MetroCargo,6,6.2,Weather/Traffic
+SHP-50232,ORD-10232,FC-North-03,MetroCargo,24,26.1,Hub Congestion
+SHP-50233,ORD-10233,FC-West-02,MetroCargo,24,29.5,Hub Congestion
+SHP-50234,ORD-10234,FC-North-03,PrimeFleet,6,5.3,None
+SHP-50235,ORD-10235,FC-West-02,PrimeFleet,6,3.8,None
+SHP-50236,ORD-10236,FC-South-01,BlueLine,72,64.4,None
+SHP-50237,ORD-10237,FC-North-03,SwiftXpress,6,5.9,None
+SHP-50238,ORD-10238,FC-South-01,PrimeFleet,6,4.7,None
+SHP-50239,ORD-10239,FC-West-02,BlueLine,24,23.4,None
+SHP-50240,ORD-10240,FC-South-01,SwiftXpress,72,57.4,None
+SHP-50241,ORD-10241,FC-South-01,SwiftXpress,6,6.2,Address/Last-Mile
+SHP-50242,ORD-10242,FC-West-02,MetroCargo,24,27.1,Linehaul Delay
+SHP-50243,ORD-10243,FC-West-02,MetroCargo,6,5.2,None
+SHP-50244,ORD-10244,FC-North-03,BlueLine,6,7.1,Hub Congestion
+SHP-50245,ORD-10245,FC-North-03,BlueLine,6,3.9,None
+SHP-50246,ORD-10246,FC-North-03,MetroCargo,72,82.0,Hub Congestion
+SHP-50247,ORD-10247,FC-West-02,MetroCargo,6,6.8,Address/Last-Mile
+SHP-50248,ORD-10248,FC-North-03,SwiftXpress,6,7.6,Linehaul Delay
+SHP-50249,ORD-10249,FC-West-02,SwiftXpress,24,19.0,None
+SHP-50250,ORD-10250,FC-West-02,PrimeFleet,72,57.2,None
+SHP-50251,ORD-10251,FC-West-02,MetroCargo,24,26.9,Hub Congestion
+SHP-50252,ORD-10252,FC-Central-04,SwiftXpress,24,27.2,Hub Congestion
+SHP-50253,ORD-10253,FC-South-01,BlueLine,6,4.9,None
+SHP-50254,ORD-10254,FC-Central-04,SwiftXpress,24,23.5,None
+SHP-50255,ORD-10255,FC-South-01,MetroCargo,24,16.5,None
+SHP-50256,ORD-10256,FC-South-01,SwiftXpress,24,21.6,None
+SHP-50257,ORD-10257,FC-South-01,MetroCargo,24,29.8,Hub Congestion
+SHP-50258,ORD-10258,FC-North-03,SwiftXpress,24,26.5,Hub Congestion
+SHP-50259,ORD-10259,FC-South-01,PrimeFleet,6,7.2,Address/Last-Mile
+SHP-50260,ORD-10260,FC-Central-04,PrimeFleet,24,27.1,Linehaul Delay
+SHP-50261,ORD-10261,FC-North-03,BlueLine,6,7.3,Linehaul Delay
+SHP-50262,ORD-10262,FC-North-03,BlueLine,72,51.4,None
+SHP-50263,ORD-10263,FC-West-02,MetroCargo,72,53.0,None
+SHP-50264,ORD-10264,FC-Central-04,MetroCargo,72,43.8,None
+SHP-50265,ORD-10265,FC-North-03,MetroCargo,72,76.7,Hub Congestion
+SHP-50266,ORD-10266,FC-West-02,SwiftXpress,24,24.3,Hub Congestion
+SHP-50267,ORD-10267,FC-North-03,SwiftXpress,72,80.9,Hub Congestion
+SHP-50268,ORD-10268,FC-West-02,SwiftXpress,24,26.6,Linehaul Delay
+SHP-50269,ORD-10269,FC-West-02,BlueLine,24,19.0,None
+SHP-50270,ORD-10270,FC-West-02,MetroCargo,24,16.4,None
+SHP-50271,ORD-10271,FC-West-02,SwiftXpress,24,20.9,None
+SHP-50272,ORD-10272,FC-South-01,BlueLine,72,47.3,None
+SHP-50273,ORD-10273,FC-West-02,PrimeFleet,24,18.4,None
+SHP-50274,ORD-10274,FC-North-03,MetroCargo,24,20.1,None
+SHP-50275,ORD-10275,FC-Central-04,PrimeFleet,72,82.6,Linehaul Delay
+SHP-50276,ORD-10276,FC-Central-04,BlueLine,6,6.7,Linehaul Delay
+SHP-50277,ORD-10277,FC-West-02,MetroCargo,24,21.2,None
+SHP-50278,ORD-10278,FC-North-03,SwiftXpress,72,120.8,Address/Last-Mile
+SHP-50279,ORD-10279,FC-South-01,BlueLine,24,23.1,None
+SHP-50280,ORD-10280,FC-North-03,PrimeFleet,24,19.6,None
+SHP-50281,ORD-10281,FC-South-01,PrimeFleet,6,6.4,Linehaul Delay
+SHP-50282,ORD-10282,FC-South-01,PrimeFleet,24,24.9,Linehaul Delay
+SHP-50283,ORD-10283,FC-North-03,BlueLine,72,71.8,None
+SHP-50284,ORD-10284,FC-South-01,BlueLine,24,23.9,None
+SHP-50285,ORD-10285,FC-South-01,MetroCargo,24,24.9,Address/Last-Mile
+SHP-50286,ORD-10286,FC-North-03,MetroCargo,6,5.1,None
+SHP-50287,ORD-10287,FC-South-01,PrimeFleet,6,6.9,Address/Last-Mile
+SHP-50288,ORD-10288,FC-South-01,BlueLine,72,50.6,None
+SHP-50289,ORD-10289,FC-South-01,MetroCargo,24,28.0,Hub Congestion
+SHP-50290,ORD-10290,FC-South-01,BlueLine,24,19.6,None
+SHP-50291,ORD-10291,FC-South-01,SwiftXpress,6,4.1,None
+SHP-50292,ORD-10292,FC-North-03,BlueLine,72,70.9,None
+SHP-50293,ORD-10293,FC-West-02,PrimeFleet,72,60.5,None
+SHP-50294,ORD-10294,FC-North-03,BlueLine,24,27.0,Linehaul Delay
+SHP-50295,ORD-10295,FC-South-01,PrimeFleet,6,5.3,None
+SHP-50296,ORD-10296,FC-West-02,MetroCargo,24,24.7,Linehaul Delay
+SHP-50297,ORD-10297,FC-North-03,MetroCargo,72,57.3,None
+SHP-50298,ORD-10298,FC-North-03,MetroCargo,24,17.6,None
+SHP-50299,ORD-10299,FC-North-03,SwiftXpress,72,96.2,Linehaul Delay
+SHP-50300,ORD-10300,FC-Central-04,PrimeFleet,24,23.7,None
+SHP-50301,ORD-10301,FC-South-01,SwiftXpress,72,73.5,Linehaul Delay
+SHP-50302,ORD-10302,FC-West-02,SwiftXpress,24,23.3,None
+SHP-50303,ORD-10303,FC-Central-04,MetroCargo,6,7.4,Linehaul Delay
+SHP-50304,ORD-10304,FC-South-01,PrimeFleet,24,25.0,Hub Congestion
+SHP-50305,ORD-10305,FC-South-01,BlueLine,6,7.2,Linehaul Delay
+SHP-50306,ORD-10306,FC-South-01,BlueLine,72,48.5,None
+SHP-50307,ORD-10307,FC-North-03,PrimeFleet,72,45.9,None
+SHP-50308,ORD-10308,FC-South-01,BlueLine,72,57.5,None
+SHP-50309,ORD-10309,FC-South-01,MetroCargo,24,16.5,None
+SHP-50310,ORD-10310,FC-West-02,MetroCargo,6,5.6,None
+SHP-50311,ORD-10311,FC-North-03,SwiftXpress,72,105.8,Address/Last-Mile
+SHP-50312,ORD-10312,FC-South-01,MetroCargo,24,23.2,None
+SHP-50313,ORD-10313,FC-South-01,BlueLine,6,6.5,Linehaul Delay
+SHP-50314,ORD-10314,FC-North-03,SwiftXpress,24,46.3,Hub Congestion
+SHP-50315,ORD-10315,FC-Central-04,PrimeFleet,6,7.0,Hub Congestion
+SHP-50316,ORD-10316,FC-North-03,PrimeFleet,24,16.2,None
+SHP-50317,ORD-10317,FC-North-03,SwiftXpress,24,30.9,Address/Last-Mile
+SHP-50318,ORD-10318,FC-West-02,MetroCargo,6,4.6,None
+SHP-50319,ORD-10319,FC-South-01,SwiftXpress,72,51.3,None
+SHP-50320,ORD-10320,FC-West-02,SwiftXpress,6,5.7,None
+SHP-50321,ORD-10321,FC-North-03,MetroCargo,6,5.7,None
+SHP-50322,ORD-10322,FC-West-02,PrimeFleet,6,4.5,None
+SHP-50323,ORD-10323,FC-North-03,SwiftXpress,72,119.9,Linehaul Delay
+SHP-50324,ORD-10324,FC-Central-04,PrimeFleet,24,25.7,Linehaul Delay
+SHP-50325,ORD-10325,FC-South-01,BlueLine,24,14.7,None
+SHP-50326,ORD-10326,FC-South-01,MetroCargo,6,5.1,None
+SHP-50327,ORD-10327,FC-South-01,BlueLine,6,7.0,Address/Last-Mile
+SHP-50328,ORD-10328,FC-West-02,PrimeFleet,24,22.4,None
+SHP-50329,ORD-10329,FC-South-01,BlueLine,72,59.2,None
+SHP-50330,ORD-10330,FC-Central-04,BlueLine,72,54.8,None
+SHP-50331,ORD-10331,FC-South-01,BlueLine,6,4.5,None
+SHP-50332,ORD-10332,FC-South-01,SwiftXpress,24,15.9,None
+SHP-50333,ORD-10333,FC-South-01,SwiftXpress,72,80.9,Hub Congestion
+SHP-50334,ORD-10334,FC-Central-04,MetroCargo,24,15.7,None
+SHP-50335,ORD-10335,FC-North-03,PrimeFleet,72,56.6,None
+SHP-50336,ORD-10336,FC-Central-04,PrimeFleet,6,3.8,None
+SHP-50337,ORD-10337,FC-Central-04,MetroCargo,72,79.3,Hub Congestion
+SHP-50338,ORD-10338,FC-West-02,PrimeFleet,72,44.9,None
+SHP-50339,ORD-10339,FC-South-01,PrimeFleet,72,57.4,None
+SHP-50340,ORD-10340,FC-South-01,BlueLine,72,69.6,None
+SHP-50341,ORD-10341,FC-South-01,BlueLine,24,20.7,None
+SHP-50342,ORD-10342,FC-North-03,PrimeFleet,72,56.1,None
+SHP-50343,ORD-10343,FC-South-01,MetroCargo,24,18.6,None
+SHP-50344,ORD-10344,FC-South-01,MetroCargo,24,26.7,Hub Congestion
+SHP-50345,ORD-10345,FC-North-03,PrimeFleet,72,88.2,Hub Congestion
+SHP-50346,ORD-10346,FC-North-03,MetroCargo,72,59.2,None
+SHP-50347,ORD-10347,FC-North-03,MetroCargo,72,44.9,None
+SHP-50348,ORD-10348,FC-West-02,BlueLine,6,3.7,None
+SHP-50349,ORD-10349,FC-North-03,MetroCargo,72,78.3,Linehaul Delay
+SHP-50350,ORD-10350,FC-West-02,SwiftXpress,72,68.7,None
+SHP-50351,ORD-10351,FC-South-01,BlueLine,6,6.6,Hub Congestion
+SHP-50352,ORD-10352,FC-North-03,SwiftXpress,24,39.6,Hub Congestion
+SHP-50353,ORD-10353,FC-Central-04,PrimeFleet,24,28.4,Address/Last-Mile
+SHP-50354,ORD-10354,FC-South-01,MetroCargo,24,28.0,Linehaul Delay
+SHP-50355,ORD-10355,FC-West-02,SwiftXpress,72,79.6,Linehaul Delay
+SHP-50356,ORD-10356,FC-West-02,MetroCargo,24,21.7,None
+SHP-50357,ORD-10357,FC-South-01,SwiftXpress,72,57.3,None
+SHP-50358,ORD-10358,FC-Central-04,BlueLine,72,66.6,None
+SHP-50359,ORD-10359,FC-South-01,PrimeFleet,24,22.1,None
+SHP-50360,ORD-10360,FC-North-03,SwiftXpress,72,112.5,Address/Last-Mile
+SHP-50361,ORD-10361,FC-North-03,BlueLine,24,17.2,None
+SHP-50362,ORD-10362,FC-West-02,PrimeFleet,72,73.5,Hub Congestion
+SHP-50363,ORD-10363,FC-South-01,SwiftXpress,6,5.4,None
+SHP-50364,ORD-10364,FC-South-01,SwiftXpress,72,71.8,None
+SHP-50365,ORD-10365,FC-South-01,BlueLine,6,4.5,None
+SHP-50366,ORD-10366,FC-South-01,PrimeFleet,24,21.1,None
+SHP-50367,ORD-10367,FC-West-02,PrimeFleet,72,52.8,None
+SHP-50368,ORD-10368,FC-North-03,BlueLine,24,27.9,Hub Congestion
+SHP-50369,ORD-10369,FC-West-02,MetroCargo,24,21.9,None
+SHP-50370,ORD-10370,FC-North-03,BlueLine,24,17.8,None
+SHP-50371,ORD-10371,FC-West-02,PrimeFleet,72,45.0,None
+SHP-50372,ORD-10372,FC-North-03,BlueLine,6,6.2,Hub Congestion
+SHP-50373,ORD-10373,FC-Central-04,MetroCargo,6,4.4,None
+SHP-50374,ORD-10374,FC-South-01,BlueLine,24,29.6,Hub Congestion
+SHP-50375,ORD-10375,FC-Central-04,BlueLine,24,22.6,None
+SHP-50376,ORD-10376,FC-North-03,SwiftXpress,6,7.4,Linehaul Delay
+SHP-50377,ORD-10377,FC-North-03,MetroCargo,24,24.5,Address/Last-Mile
+SHP-50378,ORD-10378,FC-North-03,PrimeFleet,24,18.6,None
+SHP-50379,ORD-10379,FC-West-02,MetroCargo,6,6.8,Hub Congestion
+SHP-50380,ORD-10380,FC-South-01,PrimeFleet,24,19.1,None
+SHP-50381,ORD-10381,FC-South-01,PrimeFleet,72,88.9,Linehaul Delay
+SHP-50382,ORD-10382,FC-West-02,SwiftXpress,6,5.9,None
+SHP-50383,ORD-10383,FC-Central-04,MetroCargo,24,27.4,Weather/Traffic
+SHP-50384,ORD-10384,FC-North-03,SwiftXpress,72,73.2,Linehaul Delay
+SHP-50385,ORD-10385,FC-West-02,BlueLine,24,19.7,None
+SHP-50386,ORD-10386,FC-North-03,MetroCargo,72,77.3,Hub Congestion
+SHP-50387,ORD-10387,FC-North-03,BlueLine,24,24.5,Hub Congestion
+SHP-50388,ORD-10388,FC-South-01,MetroCargo,24,17.4,None
+SHP-50389,ORD-10389,FC-South-01,PrimeFleet,6,5.0,None
+SHP-50390,ORD-10390,FC-South-01,BlueLine,72,55.3,None
+SHP-50391,ORD-10391,FC-Central-04,MetroCargo,72,71.5,None
+SHP-50392,ORD-10392,FC-North-03,MetroCargo,6,4.9,None
+SHP-50393,ORD-10393,FC-South-01,BlueLine,24,19.1,None
+SHP-50394,ORD-10394,FC-South-01,SwiftXpress,72,52.7,None
+SHP-50395,ORD-10395,FC-North-03,MetroCargo,24,20.7,None
+SHP-50396,ORD-10396,FC-Central-04,SwiftXpress,24,17.4,None
+SHP-50397,ORD-10397,FC-North-03,SwiftXpress,72,138.2,Hub Congestion
+SHP-50398,ORD-10398,FC-North-03,SwiftXpress,72,79.2,Address/Last-Mile
+SHP-50399,ORD-10399,FC-South-01,SwiftXpress,24,28.5,Linehaul Delay
+SHP-50400,ORD-10400,FC-West-02,SwiftXpress,72,62.9,None
+SHP-50401,ORD-10401,FC-South-01,PrimeFleet,72,60.6,None
+SHP-50402,ORD-10402,FC-North-03,SwiftXpress,24,28.3,Hub Congestion
+SHP-50403,ORD-10403,FC-West-02,PrimeFleet,24,24.2,Weather/Traffic
+SHP-50404,ORD-10404,FC-North-03,MetroCargo,24,24.9,Hub Congestion
+SHP-50405,ORD-10405,FC-West-02,PrimeFleet,72,64.7,None
+SHP-50406,ORD-10406,FC-North-03,PrimeFleet,72,45.6,None
+SHP-50407,ORD-10407,FC-West-02,SwiftXpress,6,7.1,Hub Congestion
+SHP-50408,ORD-10408,FC-West-02,MetroCargo,72,88.5,Linehaul Delay
+SHP-50409,ORD-10409,FC-North-03,MetroCargo,24,21.0,None
+SHP-50410,ORD-10410,FC-South-01,MetroCargo,6,6.0,None
+SHP-50411,ORD-10411,FC-Central-04,BlueLine,24,21.3,None
+SHP-50412,ORD-10412,FC-West-02,PrimeFleet,24,19.3,None
+SHP-50413,ORD-10413,FC-West-02,SwiftXpress,72,46.6,None
+SHP-50414,ORD-10414,FC-North-03,BlueLine,6,5.4,None
+SHP-50415,ORD-10415,FC-Central-04,SwiftXpress,72,81.0,Address/Last-Mile
+SHP-50416,ORD-10416,FC-West-02,BlueLine,24,14.6,None
+SHP-50417,ORD-10417,FC-Central-04,MetroCargo,6,5.8,None
+SHP-50418,ORD-10418,FC-South-01,BlueLine,72,83.9,Linehaul Delay
+SHP-50419,ORD-10419,FC-South-01,MetroCargo,24,17.7,None
+SHP-50420,ORD-10420,FC-West-02,BlueLine,24,17.2,None
+SHP-50421,ORD-10421,FC-West-02,SwiftXpress,24,26.3,Linehaul Delay
+SHP-50422,ORD-10422,FC-West-02,SwiftXpress,72,54.9,None
+SHP-50423,ORD-10423,FC-West-02,BlueLine,24,17.3,None
+SHP-50424,ORD-10424,FC-West-02,PrimeFleet,6,5.0,None
+SHP-50425,ORD-10425,FC-North-03,PrimeFleet,6,5.1,None
+SHP-50426,ORD-10426,FC-West-02,BlueLine,24,27.9,Hub Congestion
+SHP-50427,ORD-10427,FC-Central-04,PrimeFleet,72,71.7,None
+SHP-50428,ORD-10428,FC-North-03,SwiftXpress,24,32.5,Address/Last-Mile
+SHP-50429,ORD-10429,FC-South-01,PrimeFleet,6,5.7,None
+SHP-50430,ORD-10430,FC-South-01,BlueLine,6,7.3,Address/Last-Mile
+SHP-50431,ORD-10431,FC-West-02,PrimeFleet,24,16.1,None
+SHP-50432,ORD-10432,FC-North-03,BlueLine,72,52.7,None
+SHP-50433,ORD-10433,FC-South-01,SwiftXpress,24,29.2,Linehaul Delay
+SHP-50434,ORD-10434,FC-South-01,MetroCargo,72,87.4,Address/Last-Mile
+SHP-50435,ORD-10435,FC-Central-04,SwiftXpress,24,17.1,None
+SHP-50436,ORD-10436,FC-North-03,SwiftXpress,6,6.5,Linehaul Delay
+SHP-50437,ORD-10437,FC-South-01,BlueLine,72,62.6,None
+SHP-50438,ORD-10438,FC-South-01,SwiftXpress,24,15.1,None
+SHP-50439,ORD-10439,FC-Central-04,SwiftXpress,72,73.4,Linehaul Delay
+SHP-50440,ORD-10440,FC-Central-04,PrimeFleet,72,46.6,None
+SHP-50441,ORD-10441,FC-South-01,BlueLine,6,3.8,None
+SHP-50442,ORD-10442,FC-West-02,PrimeFleet,6,5.5,None
+SHP-50443,ORD-10443,FC-North-03,BlueLine,72,87.5,Linehaul Delay
+SHP-50444,ORD-10444,FC-North-03,PrimeFleet,24,20.9,None
+SHP-50445,ORD-10445,FC-North-03,PrimeFleet,6,5.0,None
+SHP-50446,ORD-10446,FC-West-02,MetroCargo,6,7.4,Linehaul Delay
+SHP-50447,ORD-10447,FC-Central-04,SwiftXpress,6,5.6,None
+SHP-50448,ORD-10448,FC-West-02,PrimeFleet,72,60.5,None
+SHP-50449,ORD-10449,FC-South-01,MetroCargo,6,5.1,None
+SHP-50450,ORD-10450,FC-North-03,PrimeFleet,24,17.4,None
+SHP-50451,ORD-10451,FC-West-02,PrimeFleet,24,22.3,None
+SHP-50452,ORD-10452,FC-Central-04,MetroCargo,24,21.1,None
+SHP-50453,ORD-10453,FC-South-01,MetroCargo,6,4.6,None
+SHP-50454,ORD-10454,FC-North-03,MetroCargo,72,50.5,None
+SHP-50455,ORD-10455,FC-South-01,SwiftXpress,6,4.8,None
+SHP-50456,ORD-10456,FC-North-03,SwiftXpress,72,105.0,Linehaul Delay
+SHP-50457,ORD-10457,FC-South-01,PrimeFleet,72,45.8,None
+SHP-50458,ORD-10458,FC-North-03,SwiftXpress,24,26.4,Address/Last-Mile
+SHP-50459,ORD-10459,FC-North-03,MetroCargo,24,29.0,Hub Congestion
+SHP-50460,ORD-10460,FC-West-02,BlueLine,24,22.7,None
+SHP-50461,ORD-10461,FC-South-01,SwiftXpress,24,15.3,None
+SHP-50462,ORD-10462,FC-West-02,MetroCargo,72,75.2,Hub Congestion
+SHP-50463,ORD-10463,FC-North-03,MetroCargo,72,45.9,None
+SHP-50464,ORD-10464,FC-West-02,MetroCargo,24,25.8,Linehaul Delay
+SHP-50465,ORD-10465,FC-South-01,MetroCargo,24,25.9,Hub Congestion
+SHP-50466,ORD-10466,FC-South-01,PrimeFleet,72,73.2,Linehaul Delay
+SHP-50467,ORD-10467,FC-Central-04,MetroCargo,72,77.0,Hub Congestion
+SHP-50468,ORD-10468,FC-West-02,MetroCargo,24,15.7,None
+SHP-50469,ORD-10469,FC-South-01,PrimeFleet,24,25.6,Linehaul Delay
+SHP-50470,ORD-10470,FC-North-03,SwiftXpress,24,25.9,Hub Congestion
+SHP-50471,ORD-10471,FC-North-03,BlueLine,72,58.8,None
+SHP-50472,ORD-10472,FC-South-01,PrimeFleet,6,7.2,Linehaul Delay
+SHP-50473,ORD-10473,FC-Central-04,PrimeFleet,24,22.1,None
+SHP-50474,ORD-10474,FC-North-03,SwiftXpress,24,46.2,Address/Last-Mile
+SHP-50475,ORD-10475,FC-West-02,SwiftXpress,24,15.7,None
+SHP-50476,ORD-10476,FC-West-02,MetroCargo,24,21.7,None
+SHP-50477,ORD-10477,FC-Central-04,SwiftXpress,72,45.9,None
+SHP-50478,ORD-10478,FC-South-01,BlueLine,6,6.0,None
+SHP-50479,ORD-10479,FC-South-01,PrimeFleet,24,15.6,None
+SHP-50480,ORD-10480,FC-South-01,BlueLine,6,4.3,None
+SHP-50481,ORD-10481,FC-North-03,MetroCargo,6,4.6,None
+SHP-50482,ORD-10482,FC-West-02,BlueLine,24,25.9,Address/Last-Mile
+SHP-50483,ORD-10483,FC-North-03,MetroCargo,24,16.9,None
+SHP-50484,ORD-10484,FC-South-01,BlueLine,24,27.4,Hub Congestion
+SHP-50485,ORD-10485,FC-North-03,PrimeFleet,24,16.4,None
+SHP-50486,ORD-10486,FC-North-03,BlueLine,6,3.7,None
+SHP-50487,ORD-10487,FC-West-02,SwiftXpress,24,20.5,None
+SHP-50488,ORD-10488,FC-North-03,BlueLine,72,88.5,Hub Congestion
+SHP-50489,ORD-10489,FC-West-02,PrimeFleet,72,48.2,None
+SHP-50490,ORD-10490,FC-North-03,MetroCargo,24,15.9,None
+SHP-50491,ORD-10491,FC-South-01,BlueLine,24,26.0,Hub Congestion
+SHP-50492,ORD-10492,FC-West-02,BlueLine,72,57.5,None
+SHP-50493,ORD-10493,FC-Central-04,SwiftXpress,6,6.4,Linehaul Delay
+SHP-50494,ORD-10494,FC-Central-04,MetroCargo,72,52.3,None
+SHP-50495,ORD-10495,FC-South-01,MetroCargo,72,64.4,None
+SHP-50496,ORD-10496,FC-West-02,MetroCargo,6,4.6,None
+SHP-50497,ORD-10497,FC-South-01,PrimeFleet,6,5.3,None
+SHP-50498,ORD-10498,FC-Central-04,PrimeFleet,72,78.7,Hub Congestion
+SHP-50499,ORD-10499,FC-West-02,SwiftXpress,24,26.1,Hub Congestion
+SHP-50500,ORD-10500,FC-West-02,BlueLine,6,5.6,None
+SHP-50501,ORD-10501,FC-South-01,PrimeFleet,24,28.7,Linehaul Delay
+SHP-50502,ORD-10502,FC-Central-04,MetroCargo,24,18.4,None
+SHP-50503,ORD-10503,FC-West-02,BlueLine,72,54.2,None
+SHP-50504,ORD-10504,FC-South-01,BlueLine,72,71.5,None
+SHP-50505,ORD-10505,FC-West-02,BlueLine,72,71.9,None
+SHP-50506,ORD-10506,FC-South-01,SwiftXpress,24,15.1,None
+SHP-50507,ORD-10507,FC-North-03,PrimeFleet,24,23.7,None
+SHP-50508,ORD-10508,FC-Central-04,PrimeFleet,24,20.1,None
+SHP-50509,ORD-10509,FC-Central-04,BlueLine,24,25.9,Linehaul Delay
+SHP-50510,ORD-10510,FC-West-02,SwiftXpress,6,6.7,Linehaul Delay
+SHP-50511,ORD-10511,FC-North-03,SwiftXpress,72,108.2,Address/Last-Mile
+SHP-50512,ORD-10512,FC-West-02,PrimeFleet,72,43.1,None
+SHP-50513,ORD-10513,FC-South-01,PrimeFleet,24,24.2,Hub Congestion
+SHP-50514,ORD-10514,FC-Central-04,SwiftXpress,24,25.9,Hub Congestion
+SHP-50515,ORD-10515,FC-South-01,MetroCargo,6,4.6,None
+SHP-50516,ORD-10516,FC-West-02,SwiftXpress,24,21.5,None
+SHP-50517,ORD-10517,FC-Central-04,MetroCargo,72,87.8,Hub Congestion
+SHP-50518,ORD-10518,FC-South-01,PrimeFleet,24,19.0,None
+SHP-50519,ORD-10519,FC-North-03,SwiftXpress,72,84.2,Hub Congestion
+SHP-50520,ORD-10520,FC-Central-04,SwiftXpress,24,17.6,None
+SHP-50521,ORD-10521,FC-West-02,SwiftXpress,24,23.0,None
+SHP-50522,ORD-10522,FC-South-01,SwiftXpress,72,87.1,Hub Congestion
+SHP-50523,ORD-10523,FC-West-02,BlueLine,6,5.9,None
+SHP-50524,ORD-10524,FC-South-01,BlueLine,24,19.0,None
+SHP-50525,ORD-10525,FC-West-02,PrimeFleet,24,24.2,Hub Congestion
+SHP-50526,ORD-10526,FC-North-03,PrimeFleet,24,24.0,None
+SHP-50527,ORD-10527,FC-West-02,SwiftXpress,72,70.7,None
+SHP-50528,ORD-10528,FC-West-02,BlueLine,24,16.8,None
+SHP-50529,ORD-10529,FC-West-02,PrimeFleet,72,72.5,Weather/Traffic
+SHP-50530,ORD-10530,FC-West-02,MetroCargo,24,21.0,None
+SHP-50531,ORD-10531,FC-Central-04,BlueLine,24,14.6,None
+SHP-50532,ORD-10532,FC-South-01,BlueLine,72,68.1,None
+SHP-50533,ORD-10533,FC-North-03,BlueLine,6,7.4,Hub Congestion
+SHP-50534,ORD-10534,FC-West-02,SwiftXpress,6,4.9,None
+SHP-50535,ORD-10535,FC-South-01,MetroCargo,24,29.3,Weather/Traffic
+SHP-50536,ORD-10536,FC-South-01,SwiftXpress,24,15.8,None
+SHP-50537,ORD-10537,FC-West-02,PrimeFleet,6,6.4,Address/Last-Mile
+SHP-50538,ORD-10538,FC-North-03,MetroCargo,24,16.1,None
+SHP-50539,ORD-10539,FC-South-01,SwiftXpress,24,18.6,None
+SHP-50540,ORD-10540,FC-Central-04,BlueLine,24,23.2,None
+SHP-50541,ORD-10541,FC-West-02,MetroCargo,72,70.5,None
+SHP-50542,ORD-10542,FC-Central-04,BlueLine,24,26.3,Hub Congestion
+SHP-50543,ORD-10543,FC-South-01,PrimeFleet,72,71.6,None
+SHP-50544,ORD-10544,FC-West-02,MetroCargo,6,5.9,None
+SHP-50545,ORD-10545,FC-South-01,PrimeFleet,24,28.5,Linehaul Delay
+SHP-50546,ORD-10546,FC-South-01,PrimeFleet,72,64.0,None
+SHP-50547,ORD-10547,FC-Central-04,PrimeFleet,24,17.8,None
+SHP-50548,ORD-10548,FC-South-01,MetroCargo,72,50.6,None
+SHP-50549,ORD-10549,FC-West-02,PrimeFleet,24,20.5,None
+SHP-50550,ORD-10550,FC-South-01,SwiftXpress,6,6.3,Hub Congestion
+SHP-50551,ORD-10551,FC-West-02,SwiftXpress,24,15.0,None
+SHP-50552,ORD-10552,FC-North-03,PrimeFleet,24,16.3,None
+SHP-50553,ORD-10553,FC-North-03,BlueLine,72,48.0,None
+SHP-50554,ORD-10554,FC-North-03,PrimeFleet,6,5.8,None
+SHP-50555,ORD-10555,FC-West-02,PrimeFleet,72,54.3,None
+SHP-50556,ORD-10556,FC-Central-04,BlueLine,72,50.8,None
+SHP-50557,ORD-10557,FC-North-03,MetroCargo,6,5.9,None
+SHP-50558,ORD-10558,FC-West-02,MetroCargo,24,26.1,Hub Congestion
+SHP-50559,ORD-10559,FC-West-02,PrimeFleet,72,58.5,None
+SHP-50560,ORD-10560,FC-Central-04,SwiftXpress,72,69.9,None
+SHP-50561,ORD-10561,FC-West-02,SwiftXpress,24,15.9,None
+SHP-50562,ORD-10562,FC-North-03,SwiftXpress,24,45.4,Hub Congestion
+SHP-50563,ORD-10563,FC-West-02,PrimeFleet,24,19.6,None
+SHP-50564,ORD-10564,FC-South-01,SwiftXpress,72,89.3,Weather/Traffic
+SHP-50565,ORD-10565,FC-North-03,SwiftXpress,24,46.5,Weather/Traffic
+SHP-50566,ORD-10566,FC-North-03,MetroCargo,72,79.2,Address/Last-Mile
+SHP-50567,ORD-10567,FC-West-02,PrimeFleet,6,3.7,None
+SHP-50568,ORD-10568,FC-North-03,MetroCargo,6,5.7,None
+SHP-50569,ORD-10569,FC-South-01,BlueLine,24,15.7,None
+SHP-50570,ORD-10570,FC-North-03,MetroCargo,24,28.2,Hub Congestion
+SHP-50571,ORD-10571,FC-Central-04,PrimeFleet,24,26.6,Address/Last-Mile
+SHP-50572,ORD-10572,FC-Central-04,SwiftXpress,24,29.4,Hub Congestion
+SHP-50573,ORD-10573,FC-West-02,PrimeFleet,24,23.8,None
+SHP-50574,ORD-10574,FC-West-02,MetroCargo,6,5.6,None
+SHP-50575,ORD-10575,FC-North-03,PrimeFleet,24,22.4,None
+SHP-50576,ORD-10576,FC-West-02,PrimeFleet,72,61.0,None
+SHP-50577,ORD-10577,FC-West-02,MetroCargo,24,21.6,None
+SHP-50578,ORD-10578,FC-Central-04,MetroCargo,24,24.2,Hub Congestion
+SHP-50579,ORD-10579,FC-West-02,BlueLine,24,28.8,Hub Congestion
+SHP-50580,ORD-10580,FC-West-02,BlueLine,72,70.7,None
+SHP-50581,ORD-10581,FC-South-01,MetroCargo,6,6.9,Hub Congestion
+SHP-50582,ORD-10582,FC-South-01,PrimeFleet,72,83.1,Linehaul Delay
+SHP-50583,ORD-10583,FC-South-01,MetroCargo,72,67.1,None
+SHP-50584,ORD-10584,FC-Central-04,SwiftXpress,24,19.7,None
+SHP-50585,ORD-10585,FC-West-02,BlueLine,6,6.1,Address/Last-Mile
+SHP-50586,ORD-10586,FC-West-02,SwiftXpress,72,63.7,None
+SHP-50587,ORD-10587,FC-North-03,PrimeFleet,6,3.9,None
+SHP-50588,ORD-10588,FC-North-03,SwiftXpress,24,31.8,Hub Congestion
+SHP-50589,ORD-10589,FC-North-03,MetroCargo,72,89.1,Hub Congestion
+SHP-50590,ORD-10590,FC-South-01,MetroCargo,6,3.8,None
+SHP-50591,ORD-10591,FC-North-03,MetroCargo,72,75.4,Linehaul Delay
+SHP-50592,ORD-10592,FC-South-01,SwiftXpress,6,6.8,Linehaul Delay
+SHP-50593,ORD-10593,FC-South-01,SwiftXpress,72,73.1,Hub Congestion
+SHP-50594,ORD-10594,FC-South-01,SwiftXpress,24,23.2,None
+SHP-50595,ORD-10595,FC-South-01,MetroCargo,6,6.3,Linehaul Delay
+SHP-50596,ORD-10596,FC-South-01,MetroCargo,6,5.2,None
+SHP-50597,ORD-10597,FC-North-03,MetroCargo,72,47.3,None
+SHP-50598,ORD-10598,FC-South-01,SwiftXpress,6,7.3,Hub Congestion
+SHP-50599,ORD-10599,FC-North-03,SwiftXpress,6,8.3,Hub Congestion
+SHP-50600,ORD-10600,FC-South-01,PrimeFleet,24,24.6,Address/Last-Mile
+SHP-50601,ORD-10601,FC-South-01,BlueLine,24,22.6,None
+SHP-50602,ORD-10602,FC-West-02,MetroCargo,24,15.2,None
+SHP-50603,ORD-10603,FC-Central-04,SwiftXpress,6,7.3,Address/Last-Mile
+SHP-50604,ORD-10604,FC-Central-04,BlueLine,24,26.6,Linehaul Delay
+SHP-50605,ORD-10605,FC-Central-04,SwiftXpress,6,4.2,None
+SHP-50606,ORD-10606,FC-North-03,SwiftXpress,6,11.6,Hub Congestion
+SHP-50607,ORD-10607,FC-North-03,MetroCargo,24,25.7,Hub Congestion
+SHP-50608,ORD-10608,FC-North-03,BlueLine,72,65.0,None
+SHP-50609,ORD-10609,FC-North-03,SwiftXpress,6,9.4,Linehaul Delay
+SHP-50610,ORD-10610,FC-South-01,BlueLine,24,16.0,None
+SHP-50611,ORD-10611,FC-West-02,BlueLine,24,23.0,None
+SHP-50612,ORD-10612,FC-West-02,MetroCargo,72,46.5,None
+SHP-50613,ORD-10613,FC-West-02,BlueLine,72,68.3,None
+SHP-50614,ORD-10614,FC-West-02,PrimeFleet,72,68.7,None
+SHP-50615,ORD-10615,FC-South-01,PrimeFleet,6,7.0,Weather/Traffic
+SHP-50616,ORD-10616,FC-West-02,MetroCargo,6,6.4,Address/Last-Mile
+SHP-50617,ORD-10617,FC-South-01,MetroCargo,24,18.2,None
+SHP-50618,ORD-10618,FC-Central-04,PrimeFleet,24,28.1,Linehaul Delay
+SHP-50619,ORD-10619,FC-South-01,MetroCargo,24,23.2,None
+SHP-50620,ORD-10620,FC-South-01,BlueLine,72,71.2,None
+SHP-50621,ORD-10621,FC-Central-04,SwiftXpress,72,50.9,None
+SHP-50622,ORD-10622,FC-West-02,MetroCargo,72,82.8,Hub Congestion
+SHP-50623,ORD-10623,FC-South-01,PrimeFleet,24,28.7,Hub Congestion
+SHP-50624,ORD-10624,FC-West-02,SwiftXpress,72,79.0,Hub Congestion
+SHP-50625,ORD-10625,FC-South-01,BlueLine,24,28.9,Linehaul Delay
+SHP-50626,ORD-10626,FC-South-01,SwiftXpress,6,4.8,None
+SHP-50627,ORD-10627,FC-South-01,PrimeFleet,72,83.0,Hub Congestion
+SHP-50628,ORD-10628,FC-West-02,SwiftXpress,6,5.5,None
+SHP-50629,ORD-10629,FC-North-03,PrimeFleet,24,16.9,None
+SHP-50630,ORD-10630,FC-West-02,MetroCargo,24,24.7,Linehaul Delay
+SHP-50631,ORD-10631,FC-North-03,MetroCargo,72,74.8,Address/Last-Mile
+SHP-50632,ORD-10632,FC-South-01,PrimeFleet,72,56.4,None
+SHP-50633,ORD-10633,FC-West-02,MetroCargo,24,14.8,None
+SHP-50634,ORD-10634,FC-North-03,BlueLine,72,52.3,None
+SHP-50635,ORD-10635,FC-South-01,SwiftXpress,24,20.5,None
+SHP-50636,ORD-10636,FC-Central-04,PrimeFleet,24,16.9,None
+SHP-50637,ORD-10637,FC-West-02,PrimeFleet,72,52.1,None
+SHP-50638,ORD-10638,FC-North-03,PrimeFleet,72,61.2,None
+SHP-50639,ORD-10639,FC-South-01,BlueLine,72,87.7,Hub Congestion
+SHP-50640,ORD-10640,FC-West-02,BlueLine,6,6.5,Linehaul Delay
+SHP-50641,ORD-10641,FC-North-03,BlueLine,72,57.9,None
+SHP-50642,ORD-10642,FC-North-03,PrimeFleet,24,29.1,Linehaul Delay
+SHP-50643,ORD-10643,FC-South-01,BlueLine,72,73.0,Hub Congestion
+SHP-50644,ORD-10644,FC-Central-04,MetroCargo,6,5.3,None
+SHP-50645,ORD-10645,FC-South-01,SwiftXpress,72,64.8,None
+SHP-50646,ORD-10646,FC-South-01,MetroCargo,24,20.7,None
+SHP-50647,ORD-10647,FC-West-02,MetroCargo,24,18.0,None
+SHP-50648,ORD-10648,FC-North-03,BlueLine,24,20.3,None
+SHP-50649,ORD-10649,FC-Central-04,PrimeFleet,24,22.5,None
+SHP-50650,ORD-10650,FC-West-02,MetroCargo,24,22.5,None
+SHP-50651,ORD-10651,FC-South-01,SwiftXpress,72,78.4,Hub Congestion
+SHP-50652,ORD-10652,FC-North-03,BlueLine,24,19.9,None
+SHP-50653,ORD-10653,FC-South-01,MetroCargo,24,25.4,Linehaul Delay
+SHP-50654,ORD-10654,FC-West-02,BlueLine,24,23.3,None
+SHP-50655,ORD-10655,FC-West-02,SwiftXpress,6,7.3,Weather/Traffic
+SHP-50656,ORD-10656,FC-South-01,BlueLine,6,5.1,None
+SHP-50657,ORD-10657,FC-West-02,PrimeFleet,24,28.3,Hub Congestion
+SHP-50658,ORD-10658,FC-West-02,MetroCargo,24,27.0,Weather/Traffic
+SHP-50659,ORD-10659,FC-North-03,MetroCargo,6,6.1,Weather/Traffic
+SHP-50660,ORD-10660,FC-North-03,PrimeFleet,24,24.5,Hub Congestion
+SHP-50661,ORD-10661,FC-South-01,SwiftXpress,24,15.7,None
+SHP-50662,ORD-10662,FC-South-01,SwiftXpress,24,29.0,Hub Congestion
+SHP-50663,ORD-10663,FC-South-01,BlueLine,24,16.0,None
+SHP-50664,ORD-10664,FC-South-01,MetroCargo,6,5.8,None
+SHP-50665,ORD-10665,FC-North-03,SwiftXpress,72,92.0,Hub Congestion
+SHP-50666,ORD-10666,FC-Central-04,PrimeFleet,72,63.0,None
+SHP-50667,ORD-10667,FC-North-03,PrimeFleet,72,71.3,None
+SHP-50668,ORD-10668,FC-North-03,PrimeFleet,6,7.1,Hub Congestion
+SHP-50669,ORD-10669,FC-West-02,SwiftXpress,72,64.3,None
+SHP-50670,ORD-10670,FC-South-01,PrimeFleet,72,88.9,Address/Last-Mile
+SHP-50671,ORD-10671,FC-Central-04,MetroCargo,72,70.5,None
+SHP-50672,ORD-10672,FC-Central-04,SwiftXpress,6,4.2,None
+SHP-50673,ORD-10673,FC-West-02,SwiftXpress,24,17.3,None
+SHP-50674,ORD-10674,FC-South-01,MetroCargo,72,76.3,Linehaul Delay
+SHP-50675,ORD-10675,FC-North-03,PrimeFleet,24,15.1,None
+SHP-50676,ORD-10676,FC-South-01,SwiftXpress,24,21.8,None
+SHP-50677,ORD-10677,FC-North-03,MetroCargo,24,16.6,None
+SHP-50678,ORD-10678,FC-North-03,MetroCargo,24,21.0,None
+SHP-50679,ORD-10679,FC-South-01,BlueLine,6,6.5,Address/Last-Mile
+SHP-50680,ORD-10680,FC-Central-04,PrimeFleet,24,21.4,None
+SHP-50681,ORD-10681,FC-Central-04,PrimeFleet,6,4.2,None
+SHP-50682,ORD-10682,FC-Central-04,MetroCargo,24,18.2,None
+SHP-50683,ORD-10683,FC-West-02,SwiftXpress,24,20.0,None
+SHP-50684,ORD-10684,FC-South-01,BlueLine,24,15.4,None
+SHP-50685,ORD-10685,FC-West-02,BlueLine,6,5.8,None
+SHP-50686,ORD-10686,FC-West-02,SwiftXpress,72,71.2,None
+SHP-50687,ORD-10687,FC-South-01,BlueLine,72,45.9,None
+SHP-50688,ORD-10688,FC-West-02,SwiftXpress,6,5.1,None
+SHP-50689,ORD-10689,FC-North-03,BlueLine,6,5.2,None
+SHP-50690,ORD-10690,FC-South-01,SwiftXpress,6,4.9,None
+SHP-50691,ORD-10691,FC-West-02,MetroCargo,72,68.9,None
+SHP-50692,ORD-10692,FC-South-01,MetroCargo,24,19.7,None
+SHP-50693,ORD-10693,FC-North-03,BlueLine,24,20.8,None
+SHP-50694,ORD-10694,FC-North-03,BlueLine,6,6.7,Hub Congestion
+SHP-50695,ORD-10695,FC-South-01,MetroCargo,24,16.9,None
+SHP-50696,ORD-10696,FC-Central-04,PrimeFleet,72,71.8,None
+SHP-50697,ORD-10697,FC-South-01,SwiftXpress,72,66.5,None
+SHP-50698,ORD-10698,FC-West-02,PrimeFleet,24,19.1,None
+SHP-50699,ORD-10699,FC-North-03,BlueLine,6,6.4,Linehaul Delay
+SHP-50700,ORD-10700,FC-North-03,MetroCargo,6,5.7,None
+SHP-50701,ORD-10701,FC-South-01,BlueLine,6,5.4,None
+SHP-50702,ORD-10702,FC-Central-04,PrimeFleet,24,24.7,Linehaul Delay
+SHP-50703,ORD-10703,FC-Central-04,MetroCargo,6,6.7,Hub Congestion
+SHP-50704,ORD-10704,FC-West-02,MetroCargo,24,29.4,Hub Congestion
+SHP-50705,ORD-10705,FC-West-02,MetroCargo,24,24.1,Hub Congestion
+SHP-50706,ORD-10706,FC-South-01,SwiftXpress,72,83.6,Hub Congestion
+SHP-50707,ORD-10707,FC-West-02,BlueLine,24,14.4,None
+SHP-50708,ORD-10708,FC-West-02,PrimeFleet,72,67.6,None
+SHP-50709,ORD-10709,FC-North-03,SwiftXpress,72,83.5,Linehaul Delay
+SHP-50710,ORD-10710,FC-West-02,PrimeFleet,6,4.0,None
+SHP-50711,ORD-10711,FC-North-03,SwiftXpress,72,106.7,Linehaul Delay
+SHP-50712,ORD-10712,FC-South-01,MetroCargo,24,25.9,Address/Last-Mile
+SHP-50713,ORD-10713,FC-South-01,SwiftXpress,24,20.7,None
+SHP-50714,ORD-10714,FC-South-01,BlueLine,24,24.7,Linehaul Delay
+SHP-50715,ORD-10715,FC-South-01,BlueLine,72,65.8,None
+SHP-50716,ORD-10716,FC-West-02,PrimeFleet,24,21.1,None
+SHP-50717,ORD-10717,FC-North-03,MetroCargo,24,18.8,None
+SHP-50718,ORD-10718,FC-North-03,MetroCargo,72,60.8,None
+SHP-50719,ORD-10719,FC-West-02,PrimeFleet,6,4.9,None
+SHP-50720,ORD-10720,FC-North-03,BlueLine,72,73.0,Hub Congestion
+SHP-50721,ORD-10721,FC-West-02,BlueLine,72,48.4,None
+SHP-50722,ORD-10722,FC-West-02,PrimeFleet,72,47.4,None
+SHP-50723,ORD-10723,FC-South-01,MetroCargo,72,73.7,Linehaul Delay
+SHP-50724,ORD-10724,FC-North-03,PrimeFleet,72,68.4,None
+SHP-50725,ORD-10725,FC-South-01,PrimeFleet,6,5.3,None
+SHP-50726,ORD-10726,FC-South-01,SwiftXpress,72,50.1,None
+SHP-50727,ORD-10727,FC-West-02,PrimeFleet,24,20.7,None
+SHP-50728,ORD-10728,FC-Central-04,BlueLine,24,26.6,Linehaul Delay
+SHP-50729,ORD-10729,FC-North-03,PrimeFleet,6,7.0,Hub Congestion
+SHP-50730,ORD-10730,FC-North-03,MetroCargo,72,75.6,Hub Congestion
+SHP-50731,ORD-10731,FC-North-03,MetroCargo,72,45.8,None
+SHP-50732,ORD-10732,FC-West-02,BlueLine,72,74.1,Address/Last-Mile
+SHP-50733,ORD-10733,FC-North-03,MetroCargo,24,18.1,None
+SHP-50734,ORD-10734,FC-North-03,PrimeFleet,6,4.8,None
+SHP-50735,ORD-10735,FC-South-01,BlueLine,24,17.4,None
+SHP-50736,ORD-10736,FC-West-02,MetroCargo,72,79.0,Hub Congestion
+SHP-50737,ORD-10737,FC-South-01,PrimeFleet,72,73.1,Hub Congestion
+SHP-50738,ORD-10738,FC-West-02,MetroCargo,24,23.8,None
+SHP-50739,ORD-10739,FC-Central-04,SwiftXpress,6,6.2,Hub Congestion
+SHP-50740,ORD-10740,FC-West-02,MetroCargo,24,18.0,None
+SHP-50741,ORD-10741,FC-West-02,BlueLine,24,21.2,None
+SHP-50742,ORD-10742,FC-Central-04,PrimeFleet,72,72.4,Address/Last-Mile
+SHP-50743,ORD-10743,FC-West-02,PrimeFleet,24,24.2,Address/Last-Mile
+SHP-50744,ORD-10744,FC-West-02,BlueLine,24,26.6,Hub Congestion
+SHP-50745,ORD-10745,FC-Central-04,SwiftXpress,24,18.8,None
+SHP-50746,ORD-10746,FC-West-02,PrimeFleet,6,6.6,Hub Congestion
+SHP-50747,ORD-10747,FC-North-03,BlueLine,72,63.5,None
+SHP-50748,ORD-10748,FC-South-01,MetroCargo,24,24.7,Hub Congestion
+SHP-50749,ORD-10749,FC-South-01,SwiftXpress,24,21.4,None
+SHP-50750,ORD-10750,FC-West-02,BlueLine,24,29.0,Hub Congestion
+SHP-50751,ORD-10751,FC-West-02,MetroCargo,72,51.4,None
+SHP-50752,ORD-10752,FC-Central-04,PrimeFleet,72,74.4,Linehaul Delay
+SHP-50753,ORD-10753,FC-Central-04,PrimeFleet,72,69.8,None
+SHP-50754,ORD-10754,FC-Central-04,SwiftXpress,24,17.0,None
+SHP-50755,ORD-10755,FC-South-01,MetroCargo,24,15.4,None
+SHP-50756,ORD-10756,FC-Central-04,BlueLine,6,6.7,Hub Congestion
+SHP-50757,ORD-10757,FC-North-03,PrimeFleet,72,50.4,None
+SHP-50758,ORD-10758,FC-West-02,BlueLine,6,4.3,None
+SHP-50759,ORD-10759,FC-North-03,BlueLine,24,29.5,Weather/Traffic
+SHP-50760,ORD-10760,FC-South-01,BlueLine,72,76.3,Hub Congestion
+SHP-50761,ORD-10761,FC-South-01,SwiftXpress,72,54.7,None
+SHP-50762,ORD-10762,FC-North-03,BlueLine,24,23.5,None
+SHP-50763,ORD-10763,FC-North-03,SwiftXpress,24,35.6,Address/Last-Mile
+SHP-50764,ORD-10764,FC-West-02,SwiftXpress,6,6.9,Hub Congestion
+SHP-50765,ORD-10765,FC-West-02,MetroCargo,72,76.9,Linehaul Delay
+SHP-50766,ORD-10766,FC-Central-04,PrimeFleet,72,81.6,Hub Congestion
+SHP-50767,ORD-10767,FC-North-03,BlueLine,6,4.4,None
+SHP-50768,ORD-10768,FC-West-02,MetroCargo,24,24.2,Hub Congestion
+SHP-50769,ORD-10769,FC-South-01,MetroCargo,72,44.9,None
+SHP-50770,ORD-10770,FC-South-01,MetroCargo,72,46.3,None
+SHP-50771,ORD-10771,FC-Central-04,MetroCargo,6,6.3,Linehaul Delay
+SHP-50772,ORD-10772,FC-West-02,MetroCargo,24,14.7,None
+SHP-50773,ORD-10773,FC-West-02,BlueLine,6,5.8,None
+SHP-50774,ORD-10774,FC-West-02,MetroCargo,6,6.8,Address/Last-Mile
+SHP-50775,ORD-10775,FC-Central-04,PrimeFleet,72,60.7,None
+SHP-50776,ORD-10776,FC-North-03,SwiftXpress,72,71.1,None
+SHP-50777,ORD-10777,FC-North-03,SwiftXpress,72,120.0,Hub Congestion
+SHP-50778,ORD-10778,FC-West-02,PrimeFleet,6,7.2,Hub Congestion
+SHP-50779,ORD-10779,FC-South-01,BlueLine,72,76.3,Hub Congestion
+SHP-50780,ORD-10780,FC-Central-04,SwiftXpress,24,23.3,None
+SHP-50781,ORD-10781,FC-Central-04,PrimeFleet,24,17.9,None
+SHP-50782,ORD-10782,FC-Central-04,PrimeFleet,24,14.6,None
+SHP-50783,ORD-10783,FC-Central-04,MetroCargo,6,6.3,Address/Last-Mile
+SHP-50784,ORD-10784,FC-North-03,SwiftXpress,72,84.7,Linehaul Delay
+SHP-50785,ORD-10785,FC-North-03,MetroCargo,24,27.6,Address/Last-Mile
+SHP-50786,ORD-10786,FC-North-03,BlueLine,6,5.4,None
+SHP-50787,ORD-10787,FC-North-03,SwiftXpress,6,8.9,Weather/Traffic
+SHP-50788,ORD-10788,FC-South-01,SwiftXpress,6,6.5,Linehaul Delay
+SHP-50789,ORD-10789,FC-West-02,PrimeFleet,6,6.6,Linehaul Delay
+SHP-50790,ORD-10790,FC-Central-04,SwiftXpress,24,24.3,Hub Congestion
+SHP-50791,ORD-10791,FC-West-02,BlueLine,72,86.6,Address/Last-Mile
+SHP-50792,ORD-10792,FC-Central-04,BlueLine,6,7.4,Linehaul Delay
+SHP-50793,ORD-10793,FC-South-01,SwiftXpress,6,7.2,Weather/Traffic
+SHP-50794,ORD-10794,FC-West-02,PrimeFleet,24,27.1,Hub Congestion
+SHP-50795,ORD-10795,FC-West-02,BlueLine,72,75.8,Hub Congestion
+SHP-50796,ORD-10796,FC-South-01,MetroCargo,24,24.6,Hub Congestion
+SHP-50797,ORD-10797,FC-South-01,BlueLine,24,16.0,None
+SHP-50798,ORD-10798,FC-South-01,SwiftXpress,24,18.5,None
+SHP-50799,ORD-10799,FC-North-03,MetroCargo,24,14.4,None
+SHP-50800,ORD-10800,FC-South-01,SwiftXpress,6,4.1,None
+SHP-50801,ORD-10801,FC-South-01,SwiftXpress,72,63.4,None
+SHP-50802,ORD-10802,FC-South-01,SwiftXpress,24,16.6,None
+SHP-50803,ORD-10803,FC-North-03,PrimeFleet,24,28.3,Linehaul Delay
+SHP-50804,ORD-10804,FC-North-03,PrimeFleet,72,80.4,Hub Congestion
+SHP-50805,ORD-10805,FC-North-03,BlueLine,72,46.4,None
+SHP-50806,ORD-10806,FC-West-02,SwiftXpress,6,4.5,None
+SHP-50807,ORD-10807,FC-South-01,MetroCargo,24,27.0,Weather/Traffic
+SHP-50808,ORD-10808,FC-North-03,MetroCargo,6,6.7,Linehaul Delay
+SHP-50809,ORD-10809,FC-North-03,MetroCargo,6,7.2,Linehaul Delay
+SHP-50810,ORD-10810,FC-South-01,PrimeFleet,72,89.3,Hub Congestion
+SHP-50811,ORD-10811,FC-West-02,PrimeFleet,72,88.3,Weather/Traffic
+SHP-50812,ORD-10812,FC-South-01,SwiftXpress,72,62.1,None
+SHP-50813,ORD-10813,FC-South-01,MetroCargo,24,18.2,None
+SHP-50814,ORD-10814,FC-North-03,MetroCargo,6,6.5,Hub Congestion
+SHP-50815,ORD-10815,FC-West-02,PrimeFleet,6,4.7,None
+SHP-50816,ORD-10816,FC-South-01,PrimeFleet,72,80.4,Hub Congestion
+SHP-50817,ORD-10817,FC-South-01,MetroCargo,24,22.6,None
+SHP-50818,ORD-10818,FC-Central-04,MetroCargo,24,26.6,Linehaul Delay
+SHP-50819,ORD-10819,FC-North-03,BlueLine,72,55.8,None
+SHP-50820,ORD-10820,FC-Central-04,PrimeFleet,72,66.6,None
+SHP-50821,ORD-10821,FC-West-02,SwiftXpress,72,69.2,None
+SHP-50822,ORD-10822,FC-North-03,SwiftXpress,6,11.4,Hub Congestion
+SHP-50823,ORD-10823,FC-West-02,MetroCargo,72,55.4,None
+SHP-50824,ORD-10824,FC-South-01,PrimeFleet,72,86.5,Linehaul Delay
+SHP-50825,ORD-10825,FC-West-02,SwiftXpress,24,26.8,Weather/Traffic
+SHP-50826,ORD-10826,FC-West-02,PrimeFleet,24,25.6,Hub Congestion
+SHP-50827,ORD-10827,FC-South-01,MetroCargo,24,26.5,Linehaul Delay
+SHP-50828,ORD-10828,FC-North-03,MetroCargo,72,71.1,None
+SHP-50829,ORD-10829,FC-South-01,MetroCargo,6,4.5,None
+SHP-50830,ORD-10830,FC-West-02,PrimeFleet,24,17.3,None
+SHP-50831,ORD-10831,FC-South-01,SwiftXpress,6,6.9,Linehaul Delay
+SHP-50832,ORD-10832,FC-West-02,BlueLine,72,76.7,Hub Congestion
+SHP-50833,ORD-10833,FC-South-01,SwiftXpress,6,4.4,None
+SHP-50834,ORD-10834,FC-South-01,PrimeFleet,6,6.0,None
+SHP-50835,ORD-10835,FC-West-02,SwiftXpress,24,21.3,None
+SHP-50836,ORD-10836,FC-West-02,BlueLine,72,50.4,None
+SHP-50837,ORD-10837,FC-West-02,SwiftXpress,6,5.6,None
+SHP-50838,ORD-10838,FC-South-01,BlueLine,6,4.7,None
+SHP-50839,ORD-10839,FC-West-02,PrimeFleet,72,47.5,None
+SHP-50840,ORD-10840,FC-West-02,MetroCargo,24,21.6,None
+SHP-50841,ORD-10841,FC-South-01,BlueLine,72,70.4,None
+SHP-50842,ORD-10842,FC-North-03,PrimeFleet,6,3.8,None
+SHP-50843,ORD-10843,FC-West-02,MetroCargo,24,20.6,None
+SHP-50844,ORD-10844,FC-West-02,BlueLine,6,4.6,None
+SHP-50845,ORD-10845,FC-Central-04,MetroCargo,6,3.7,None
+SHP-50846,ORD-10846,FC-North-03,SwiftXpress,72,77.0,Linehaul Delay
+SHP-50847,ORD-10847,FC-Central-04,PrimeFleet,24,16.5,None
+SHP-50848,ORD-10848,FC-North-03,PrimeFleet,72,51.5,None
+SHP-50849,ORD-10849,FC-West-02,PrimeFleet,24,26.8,Hub Congestion
+SHP-50850,ORD-10850,FC-South-01,PrimeFleet,24,21.1,None
+SHP-50851,ORD-10851,FC-North-03,BlueLine,24,16.6,None
+SHP-50852,ORD-10852,FC-Central-04,SwiftXpress,72,47.7,None
+SHP-50853,ORD-10853,FC-North-03,MetroCargo,24,19.0,None
+SHP-50854,ORD-10854,FC-Central-04,PrimeFleet,24,26.7,Linehaul Delay
+SHP-50855,ORD-10855,FC-West-02,PrimeFleet,24,20.0,None
+SHP-50856,ORD-10856,FC-West-02,BlueLine,24,16.8,None
+SHP-50857,ORD-10857,FC-Central-04,BlueLine,24,20.6,None
+SHP-50858,ORD-10858,FC-North-03,BlueLine,72,68.8,None
+SHP-50859,ORD-10859,FC-Central-04,SwiftXpress,24,14.8,None
+SHP-50860,ORD-10860,FC-North-03,MetroCargo,72,72.2,Hub Congestion
+SHP-50861,ORD-10861,FC-West-02,SwiftXpress,6,5.1,None
+SHP-50862,ORD-10862,FC-West-02,PrimeFleet,72,43.5,None
+SHP-50863,ORD-10863,FC-Central-04,BlueLine,72,74.3,Hub Congestion
+SHP-50864,ORD-10864,FC-West-02,PrimeFleet,6,6.3,Linehaul Delay
+SHP-50865,ORD-10865,FC-South-01,MetroCargo,72,72.2,Hub Congestion
+SHP-50866,ORD-10866,FC-West-02,MetroCargo,24,19.6,None
+SHP-50867,ORD-10867,FC-West-02,SwiftXpress,72,67.6,None
+SHP-50868,ORD-10868,FC-South-01,SwiftXpress,72,61.0,None
+SHP-50869,ORD-10869,FC-North-03,BlueLine,24,25.2,Hub Congestion
+SHP-50870,ORD-10870,FC-South-01,BlueLine,6,5.8,None
+SHP-50871,ORD-10871,FC-West-02,PrimeFleet,24,15.6,None
+SHP-50872,ORD-10872,FC-North-03,BlueLine,6,6.1,Linehaul Delay
+SHP-50873,ORD-10873,FC-West-02,BlueLine,6,6.2,Hub Congestion
+SHP-50874,ORD-10874,FC-North-03,PrimeFleet,6,5.0,None
+SHP-50875,ORD-10875,FC-West-02,MetroCargo,24,27.9,Address/Last-Mile
+SHP-50876,ORD-10876,FC-Central-04,BlueLine,72,82.1,Hub Congestion
+SHP-50877,ORD-10877,FC-South-01,BlueLine,6,4.3,None
+SHP-50878,ORD-10878,FC-South-01,PrimeFleet,6,7.1,Linehaul Delay
+SHP-50879,ORD-10879,FC-Central-04,PrimeFleet,24,21.2,None
+SHP-50880,ORD-10880,FC-North-03,PrimeFleet,6,6.4,Address/Last-Mile
+SHP-50881,ORD-10881,FC-South-01,PrimeFleet,6,6.7,Address/Last-Mile
+SHP-50882,ORD-10882,FC-Central-04,PrimeFleet,6,5.5,None
+SHP-50883,ORD-10883,FC-West-02,BlueLine,72,61.6,None
+SHP-50884,ORD-10884,FC-Central-04,SwiftXpress,72,85.5,Hub Congestion
+SHP-50885,ORD-10885,FC-West-02,SwiftXpress,24,17.9,None
+SHP-50886,ORD-10886,FC-West-02,SwiftXpress,72,55.0,None
+SHP-50887,ORD-10887,FC-West-02,BlueLine,24,19.9,None
+SHP-50888,ORD-10888,FC-West-02,MetroCargo,72,82.9,Hub Congestion
+SHP-50889,ORD-10889,FC-West-02,BlueLine,72,86.6,Hub Congestion
+SHP-50890,ORD-10890,FC-West-02,SwiftXpress,24,17.8,None
+SHP-50891,ORD-10891,FC-South-01,SwiftXpress,24,27.7,Address/Last-Mile
+SHP-50892,ORD-10892,FC-South-01,PrimeFleet,6,4.6,None
+SHP-50893,ORD-10893,FC-South-01,PrimeFleet,24,29.4,Linehaul Delay
+SHP-50894,ORD-10894,FC-Central-04,PrimeFleet,72,70.8,None
+SHP-50895,ORD-10895,FC-West-02,BlueLine,24,14.5,None
+SHP-50896,ORD-10896,FC-North-03,MetroCargo,72,44.6,None
+SHP-50897,ORD-10897,FC-Central-04,MetroCargo,72,49.9,None
+SHP-50898,ORD-10898,FC-North-03,PrimeFleet,6,4.3,None
+SHP-50899,ORD-10899,FC-Central-04,MetroCargo,72,78.6,Linehaul Delay
+SHP-50900,ORD-10900,FC-South-01,SwiftXpress,72,53.4,None
+SHP-50901,ORD-10901,FC-South-01,SwiftXpress,72,88.0,Hub Congestion
+SHP-50902,ORD-10902,FC-West-02,PrimeFleet,72,72.6,Linehaul Delay
+SHP-50903,ORD-10903,FC-West-02,PrimeFleet,72,75.2,Hub Congestion
+SHP-50904,ORD-10904,FC-Central-04,PrimeFleet,6,4.4,None
+SHP-50905,ORD-10905,FC-West-02,MetroCargo,72,84.4,Hub Congestion
+SHP-50906,ORD-10906,FC-South-01,BlueLine,6,6.2,Linehaul Delay
+SHP-50907,ORD-10907,FC-North-03,PrimeFleet,72,83.1,Address/Last-Mile
+SHP-50908,ORD-10908,FC-West-02,MetroCargo,72,87.4,Linehaul Delay
+SHP-50909,ORD-10909,FC-South-01,PrimeFleet,24,16.3,None
+SHP-50910,ORD-10910,FC-West-02,BlueLine,24,15.8,None
+SHP-50911,ORD-10911,FC-Central-04,PrimeFleet,24,26.8,Address/Last-Mile
+SHP-50912,ORD-10912,FC-North-03,SwiftXpress,24,43.7,Weather/Traffic
+SHP-50913,ORD-10913,FC-West-02,PrimeFleet,24,23.4,None
+SHP-50914,ORD-10914,FC-West-02,SwiftXpress,72,60.0,None
+SHP-50915,ORD-10915,FC-South-01,SwiftXpress,72,73.3,Hub Congestion
+SHP-50916,ORD-10916,FC-West-02,MetroCargo,72,57.2,None
+SHP-50917,ORD-10917,FC-North-03,MetroCargo,6,4.5,None
+SHP-50918,ORD-10918,FC-West-02,SwiftXpress,72,65.7,None
+SHP-50919,ORD-10919,FC-South-01,SwiftXpress,72,53.1,None
+SHP-50920,ORD-10920,FC-Central-04,PrimeFleet,24,21.8,None
+SHP-50921,ORD-10921,FC-North-03,PrimeFleet,6,7.3,Hub Congestion
+SHP-50922,ORD-10922,FC-North-03,SwiftXpress,24,43.1,Address/Last-Mile
+SHP-50923,ORD-10923,FC-South-01,MetroCargo,72,86.7,Linehaul Delay
+SHP-50924,ORD-10924,FC-South-01,PrimeFleet,24,26.8,Linehaul Delay
+SHP-50925,ORD-10925,FC-South-01,PrimeFleet,72,59.5,None
+SHP-50926,ORD-10926,FC-North-03,PrimeFleet,24,26.9,Address/Last-Mile
+SHP-50927,ORD-10927,FC-South-01,MetroCargo,72,85.8,Address/Last-Mile
+SHP-50928,ORD-10928,FC-North-03,SwiftXpress,6,11.4,Hub Congestion
+SHP-50929,ORD-10929,FC-Central-04,PrimeFleet,24,24.9,Linehaul Delay
+SHP-50930,ORD-10930,FC-West-02,MetroCargo,24,17.6,None
+SHP-50931,ORD-10931,FC-West-02,MetroCargo,6,3.7,None
+SHP-50932,ORD-10932,FC-North-03,MetroCargo,72,49.9,None
+SHP-50933,ORD-10933,FC-Central-04,MetroCargo,6,7.3,Address/Last-Mile
+SHP-50934,ORD-10934,FC-Central-04,PrimeFleet,72,64.5,None
+SHP-50935,ORD-10935,FC-South-01,SwiftXpress,24,27.6,Hub Congestion
+SHP-50936,ORD-10936,FC-South-01,SwiftXpress,24,21.5,None
+SHP-50937,ORD-10937,FC-North-03,MetroCargo,6,6.1,Linehaul Delay
+SHP-50938,ORD-10938,FC-North-03,SwiftXpress,6,5.8,None
+SHP-50939,ORD-10939,FC-South-01,PrimeFleet,72,54.6,None
+SHP-50940,ORD-10940,FC-West-02,SwiftXpress,24,21.1,None
+SHP-50941,ORD-10941,FC-North-03,SwiftXpress,72,113.9,Hub Congestion
+SHP-50942,ORD-10942,FC-South-01,BlueLine,72,51.0,None
+SHP-50943,ORD-10943,FC-Central-04,SwiftXpress,6,6.5,Linehaul Delay
+SHP-50944,ORD-10944,FC-South-01,SwiftXpress,24,20.0,None
+SHP-50945,ORD-10945,FC-North-03,MetroCargo,72,81.0,Linehaul Delay
+SHP-50946,ORD-10946,FC-North-03,MetroCargo,72,47.6,None
+SHP-50947,ORD-10947,FC-South-01,BlueLine,72,74.6,Hub Congestion
+SHP-50948,ORD-10948,FC-North-03,PrimeFleet,24,18.9,None
+SHP-50949,ORD-10949,FC-North-03,BlueLine,72,79.9,Hub Congestion
+SHP-50950,ORD-10950,FC-Central-04,SwiftXpress,6,5.1,None
+SHP-50951,ORD-10951,FC-West-02,SwiftXpress,72,73.9,Linehaul Delay
+SHP-50952,ORD-10952,FC-North-03,PrimeFleet,72,86.4,Hub Congestion
+SHP-50953,ORD-10953,FC-North-03,PrimeFleet,6,3.7,None
+SHP-50954,ORD-10954,FC-West-02,MetroCargo,24,14.5,None
+SHP-50955,ORD-10955,FC-Central-04,SwiftXpress,6,6.6,Linehaul Delay
+SHP-50956,ORD-10956,FC-South-01,SwiftXpress,24,24.3,Hub Congestion
+SHP-50957,ORD-10957,FC-South-01,SwiftXpress,72,56.6,None
+SHP-50958,ORD-10958,FC-West-02,SwiftXpress,24,22.0,None
+SHP-50959,ORD-10959,FC-South-01,SwiftXpress,6,3.8,None
+SHP-50960,ORD-10960,FC-Central-04,SwiftXpress,24,17.3,None
+SHP-50961,ORD-10961,FC-North-03,SwiftXpress,72,98.9,Address/Last-Mile
+SHP-50962,ORD-10962,FC-West-02,SwiftXpress,24,27.2,Address/Last-Mile
+SHP-50963,ORD-10963,FC-North-03,MetroCargo,24,21.8,None
+SHP-50964,ORD-10964,FC-West-02,BlueLine,6,5.9,None
+SHP-50965,ORD-10965,FC-West-02,SwiftXpress,72,83.6,Hub Congestion
+SHP-50966,ORD-10966,FC-South-01,MetroCargo,72,57.4,None
+SHP-50967,ORD-10967,FC-West-02,SwiftXpress,24,25.2,Weather/Traffic
+SHP-50968,ORD-10968,FC-South-01,PrimeFleet,6,6.9,Weather/Traffic
+SHP-50969,ORD-10969,FC-North-03,SwiftXpress,6,6.9,Hub Congestion
+SHP-50970,ORD-10970,FC-West-02,BlueLine,6,5.0,None
+SHP-50971,ORD-10971,FC-South-01,MetroCargo,24,29.5,Hub Congestion
+SHP-50972,ORD-10972,FC-West-02,PrimeFleet,72,88.6,Hub Congestion
+SHP-50973,ORD-10973,FC-South-01,PrimeFleet,24,17.8,None
+SHP-50974,ORD-10974,FC-Central-04,SwiftXpress,72,46.1,None
+SHP-50975,ORD-10975,FC-South-01,BlueLine,24,18.5,None
+SHP-50976,ORD-10976,FC-Central-04,BlueLine,72,61.5,None
+SHP-50977,ORD-10977,FC-West-02,SwiftXpress,72,63.5,None
+SHP-50978,ORD-10978,FC-North-03,SwiftXpress,6,9.4,Linehaul Delay
+SHP-50979,ORD-10979,FC-South-01,MetroCargo,24,28.3,Linehaul Delay
+SHP-50980,ORD-10980,FC-Central-04,MetroCargo,24,19.5,None
+SHP-50981,ORD-10981,FC-South-01,SwiftXpress,6,6.9,Linehaul Delay
+SHP-50982,ORD-10982,FC-West-02,SwiftXpress,24,15.8,None
+SHP-50983,ORD-10983,FC-Central-04,PrimeFleet,24,15.0,None
+SHP-50984,ORD-10984,FC-Central-04,BlueLine,72,66.4,None
+SHP-50985,ORD-10985,FC-West-02,MetroCargo,24,15.3,None
+SHP-50986,ORD-10986,FC-Central-04,SwiftXpress,72,61.3,None
+SHP-50987,ORD-10987,FC-North-03,SwiftXpress,24,44.5,Hub Congestion
+SHP-50988,ORD-10988,FC-South-01,MetroCargo,72,54.3,None
+SHP-50989,ORD-10989,FC-West-02,PrimeFleet,24,25.3,Address/Last-Mile
+SHP-50990,ORD-10990,FC-West-02,PrimeFleet,72,57.1,None
+SHP-50991,ORD-10991,FC-West-02,SwiftXpress,24,15.0,None
+SHP-50992,ORD-10992,FC-North-03,BlueLine,24,23.0,None
+SHP-50993,ORD-10993,FC-West-02,BlueLine,24,27.3,Weather/Traffic
+SHP-50994,ORD-10994,FC-South-01,SwiftXpress,24,20.7,None
+SHP-50995,ORD-10995,FC-Central-04,MetroCargo,6,6.0,None
+SHP-50996,ORD-10996,FC-South-01,BlueLine,6,7.1,Hub Congestion
+SHP-50997,ORD-10997,FC-Central-04,MetroCargo,6,6.6,Address/Last-Mile
+SHP-50998,ORD-10998,FC-Central-04,MetroCargo,72,52.0,None
+SHP-50999,ORD-10999,FC-Central-04,MetroCargo,6,6.4,Hub Congestion
+SHP-51000,ORD-11000,FC-North-03,PrimeFleet,6,5.5,None
+SHP-51001,ORD-11001,FC-South-01,BlueLine,72,77.6,Hub Congestion
+SHP-51002,ORD-11002,FC-West-02,PrimeFleet,24,22.0,None
+SHP-51003,ORD-11003,FC-South-01,BlueLine,24,16.3,None
+SHP-51004,ORD-11004,FC-South-01,SwiftXpress,6,5.8,None
+SHP-51005,ORD-11005,FC-North-03,MetroCargo,72,65.9,None
+SHP-51006,ORD-11006,FC-South-01,BlueLine,72,67.1,None
+SHP-51007,ORD-11007,FC-Central-04,BlueLine,72,83.8,Hub Congestion
+SHP-51008,ORD-11008,FC-Central-04,SwiftXpress,24,28.2,Address/Last-Mile
+SHP-51009,ORD-11009,FC-West-02,PrimeFleet,72,64.1,None
+SHP-51010,ORD-11010,FC-West-02,BlueLine,6,5.3,None
+SHP-51011,ORD-11011,FC-West-02,BlueLine,6,5.6,None
+SHP-51012,ORD-11012,FC-Central-04,PrimeFleet,6,5.6,None
+SHP-51013,ORD-11013,FC-North-03,PrimeFleet,24,29.0,Address/Last-Mile
+SHP-51014,ORD-11014,FC-South-01,BlueLine,24,24.4,Linehaul Delay
+SHP-51015,ORD-11015,FC-West-02,PrimeFleet,24,18.6,None
+SHP-51016,ORD-11016,FC-West-02,SwiftXpress,6,5.6,None
+SHP-51017,ORD-11017,FC-Central-04,SwiftXpress,24,24.0,None
+SHP-51018,ORD-11018,FC-South-01,MetroCargo,72,72.7,Hub Congestion
+SHP-51019,ORD-11019,FC-South-01,BlueLine,24,23.4,None
+SHP-51020,ORD-11020,FC-Central-04,SwiftXpress,72,51.3,None
+SHP-51021,ORD-11021,FC-Central-04,SwiftXpress,6,3.7,None
+SHP-51022,ORD-11022,FC-Central-04,SwiftXpress,72,58.7,None
+SHP-51023,ORD-11023,FC-West-02,MetroCargo,24,21.0,None
+SHP-51024,ORD-11024,FC-North-03,PrimeFleet,6,3.8,None
+SHP-51025,ORD-11025,FC-West-02,MetroCargo,6,6.7,Address/Last-Mile
+SHP-51026,ORD-11026,FC-South-01,MetroCargo,24,19.7,None
+SHP-51027,ORD-11027,FC-West-02,MetroCargo,72,85.4,Linehaul Delay
+SHP-51028,ORD-11028,FC-South-01,MetroCargo,24,16.7,None
+SHP-51029,ORD-11029,FC-West-02,BlueLine,24,15.2,None
+SHP-51030,ORD-11030,FC-Central-04,BlueLine,72,65.4,None
+SHP-51031,ORD-11031,FC-South-01,SwiftXpress,72,51.8,None
+SHP-51032,ORD-11032,FC-Central-04,MetroCargo,24,28.8,Hub Congestion
+SHP-51033,ORD-11033,FC-South-01,MetroCargo,24,14.5,None
+SHP-51034,ORD-11034,FC-South-01,SwiftXpress,6,5.2,None
+SHP-51035,ORD-11035,FC-North-03,PrimeFleet,24,28.7,Linehaul Delay
+SHP-51036,ORD-11036,FC-North-03,BlueLine,24,20.3,None
+SHP-51037,ORD-11037,FC-West-02,MetroCargo,72,47.4,None
+SHP-51038,ORD-11038,FC-Central-04,PrimeFleet,24,19.0,None
+SHP-51039,ORD-11039,FC-South-01,PrimeFleet,24,22.0,None
+SHP-51040,ORD-11040,FC-Central-04,MetroCargo,24,17.2,None
+SHP-51041,ORD-11041,FC-South-01,MetroCargo,72,64.7,None
+SHP-51042,ORD-11042,FC-Central-04,PrimeFleet,72,81.8,Hub Congestion
+SHP-51043,ORD-11043,FC-West-02,BlueLine,24,27.8,Linehaul Delay
+SHP-51044,ORD-11044,FC-North-03,BlueLine,72,45.3,None
+SHP-51045,ORD-11045,FC-North-03,MetroCargo,24,16.8,None
+SHP-51046,ORD-11046,FC-South-01,MetroCargo,24,18.6,None
+SHP-51047,ORD-11047,FC-Central-04,SwiftXpress,6,5.9,None
+SHP-51048,ORD-11048,FC-South-01,SwiftXpress,24,19.9,None
+SHP-51049,ORD-11049,FC-South-01,BlueLine,6,6.8,Hub Congestion
+SHP-51050,ORD-11050,FC-North-03,SwiftXpress,72,120.2,Hub Congestion
+SHP-51051,ORD-11051,FC-South-01,PrimeFleet,24,15.9,None
+SHP-51052,ORD-11052,FC-South-01,PrimeFleet,72,72.0,None
+SHP-51053,ORD-11053,FC-West-02,PrimeFleet,24,16.1,None
+SHP-51054,ORD-11054,FC-North-03,PrimeFleet,24,18.3,None
+SHP-51055,ORD-11055,FC-South-01,MetroCargo,24,17.1,None
+SHP-51056,ORD-11056,FC-West-02,PrimeFleet,6,4.3,None
+SHP-51057,ORD-11057,FC-North-03,BlueLine,24,23.9,None
+SHP-51058,ORD-11058,FC-Central-04,SwiftXpress,6,5.8,None
+SHP-51059,ORD-11059,FC-Central-04,BlueLine,24,17.1,None
+SHP-51060,ORD-11060,FC-North-03,MetroCargo,24,29.7,Address/Last-Mile
+SHP-51061,ORD-11061,FC-North-03,SwiftXpress,72,98.7,Address/Last-Mile
+SHP-51062,ORD-11062,FC-West-02,SwiftXpress,6,4.0,None
+SHP-51063,ORD-11063,FC-South-01,SwiftXpress,6,4.1,None
+SHP-51064,ORD-11064,FC-North-03,PrimeFleet,24,23.4,None
+SHP-51065,ORD-11065,FC-Central-04,MetroCargo,72,88.5,Address/Last-Mile
+SHP-51066,ORD-11066,FC-North-03,BlueLine,72,69.6,None
+SHP-51067,ORD-11067,FC-South-01,PrimeFleet,24,29.0,Address/Last-Mile
+SHP-51068,ORD-11068,FC-West-02,SwiftXpress,24,21.2,None
+SHP-51069,ORD-11069,FC-North-03,BlueLine,6,5.3,None
+SHP-51070,ORD-11070,FC-North-03,BlueLine,72,66.2,None
+SHP-51071,ORD-11071,FC-North-03,BlueLine,72,75.4,Weather/Traffic
+SHP-51072,ORD-11072,FC-West-02,MetroCargo,24,20.0,None
+SHP-51073,ORD-11073,FC-South-01,PrimeFleet,24,27.7,Hub Congestion
+SHP-51074,ORD-11074,FC-Central-04,MetroCargo,6,3.7,None
+SHP-51075,ORD-11075,FC-North-03,SwiftXpress,72,100.0,Weather/Traffic
+SHP-51076,ORD-11076,FC-South-01,SwiftXpress,6,5.6,None
+SHP-51077,ORD-11077,FC-West-02,BlueLine,24,23.7,None
+SHP-51078,ORD-11078,FC-Central-04,BlueLine,6,4.7,None
+SHP-51079,ORD-11079,FC-Central-04,BlueLine,72,62.9,None
+SHP-51080,ORD-11080,FC-West-02,MetroCargo,72,65.5,None
+SHP-51081,ORD-11081,FC-South-01,PrimeFleet,72,74.9,Linehaul Delay
+SHP-51082,ORD-11082,FC-South-01,MetroCargo,24,26.3,Address/Last-Mile
+SHP-51083,ORD-11083,FC-South-01,SwiftXpress,72,77.3,Linehaul Delay
+SHP-51084,ORD-11084,FC-North-03,BlueLine,6,4.9,None
+SHP-51085,ORD-11085,FC-West-02,BlueLine,24,29.8,Hub Congestion
+SHP-51086,ORD-11086,FC-North-03,MetroCargo,6,6.9,Linehaul Delay
+SHP-51087,ORD-11087,FC-North-03,SwiftXpress,72,86.9,Linehaul Delay
+SHP-51088,ORD-11088,FC-South-01,PrimeFleet,24,17.4,None
+SHP-51089,ORD-11089,FC-South-01,BlueLine,72,57.6,None
+SHP-51090,ORD-11090,FC-West-02,BlueLine,72,64.0,None
+SHP-51091,ORD-11091,FC-South-01,SwiftXpress,6,6.9,Weather/Traffic
+SHP-51092,ORD-11092,FC-South-01,BlueLine,6,6.6,Linehaul Delay
+SHP-51093,ORD-11093,FC-North-03,PrimeFleet,24,27.5,Address/Last-Mile
+SHP-51094,ORD-11094,FC-North-03,MetroCargo,24,18.6,None
+SHP-51095,ORD-11095,FC-North-03,SwiftXpress,6,9.3,Linehaul Delay
+SHP-51096,ORD-11096,FC-North-03,BlueLine,6,4.7,None
+SHP-51097,ORD-11097,FC-North-03,BlueLine,72,48.1,None
+SHP-51098,ORD-11098,FC-North-03,PrimeFleet,72,74.8,Hub Congestion
+SHP-51099,ORD-11099,FC-South-01,MetroCargo,24,16.6,None
+SHP-51100,ORD-11100,FC-Central-04,PrimeFleet,24,24.7,Address/Last-Mile
+SHP-51101,ORD-11101,FC-South-01,MetroCargo,6,6.1,Hub Congestion
+SHP-51102,ORD-11102,FC-South-01,PrimeFleet,72,80.6,Address/Last-Mile
+SHP-51103,ORD-11103,FC-South-01,MetroCargo,72,49.5,None
+SHP-51104,ORD-11104,FC-Central-04,BlueLine,6,6.6,Linehaul Delay
+SHP-51105,ORD-11105,FC-Central-04,BlueLine,6,7.4,Linehaul Delay
+SHP-51106,ORD-11106,FC-North-03,BlueLine,72,82.5,Linehaul Delay
+SHP-51107,ORD-11107,FC-North-03,SwiftXpress,24,40.9,Address/Last-Mile
+SHP-51108,ORD-11108,FC-West-02,MetroCargo,6,6.1,Linehaul Delay
+SHP-51109,ORD-11109,FC-Central-04,SwiftXpress,24,20.9,None
+SHP-51110,ORD-11110,FC-North-03,MetroCargo,24,25.6,Linehaul Delay
+SHP-51111,ORD-11111,FC-Central-04,BlueLine,24,25.5,Linehaul Delay
+SHP-51112,ORD-11112,FC-South-01,SwiftXpress,72,72.3,Weather/Traffic
+SHP-51113,ORD-11113,FC-West-02,SwiftXpress,72,80.0,Hub Congestion
+SHP-51114,ORD-11114,FC-Central-04,PrimeFleet,24,21.3,None
+SHP-51115,ORD-11115,FC-South-01,MetroCargo,72,48.7,None
+SHP-51116,ORD-11116,FC-Central-04,PrimeFleet,24,23.0,None
+SHP-51117,ORD-11117,FC-West-02,SwiftXpress,72,55.3,None
+SHP-51118,ORD-11118,FC-Central-04,SwiftXpress,24,20.3,None
+SHP-51119,ORD-11119,FC-West-02,BlueLine,72,43.9,None
+SHP-51120,ORD-11120,FC-North-03,PrimeFleet,72,60.8,None
+SHP-51121,ORD-11121,FC-West-02,PrimeFleet,6,6.7,Hub Congestion
+SHP-51122,ORD-11122,FC-North-03,PrimeFleet,72,68.2,None
+SHP-51123,ORD-11123,FC-West-02,MetroCargo,72,43.5,None
+SHP-51124,ORD-11124,FC-Central-04,SwiftXpress,72,64.8,None
+SHP-51125,ORD-11125,FC-North-03,PrimeFleet,6,4.7,None
+SHP-51126,ORD-11126,FC-South-01,BlueLine,72,65.2,None
+SHP-51127,ORD-11127,FC-Central-04,SwiftXpress,72,61.8,None
+SHP-51128,ORD-11128,FC-South-01,BlueLine,24,28.8,Address/Last-Mile
+SHP-51129,ORD-11129,FC-West-02,SwiftXpress,72,45.0,None
+SHP-51130,ORD-11130,FC-South-01,BlueLine,6,6.2,Address/Last-Mile
+SHP-51131,ORD-11131,FC-Central-04,PrimeFleet,6,6.9,Hub Congestion
+SHP-51132,ORD-11132,FC-South-01,PrimeFleet,24,29.2,Hub Congestion
+SHP-51133,ORD-11133,FC-South-01,BlueLine,24,17.1,None
+SHP-51134,ORD-11134,FC-Central-04,MetroCargo,24,22.6,None
+SHP-51135,ORD-11135,FC-North-03,BlueLine,6,3.8,None
+SHP-51136,ORD-11136,FC-South-01,SwiftXpress,72,66.2,None
+SHP-51137,ORD-11137,FC-North-03,BlueLine,6,4.1,None
+SHP-51138,ORD-11138,FC-Central-04,BlueLine,6,6.8,Linehaul Delay
+SHP-51139,ORD-11139,FC-South-01,SwiftXpress,6,4.0,None
+SHP-51140,ORD-11140,FC-North-03,PrimeFleet,24,22.3,None
+SHP-51141,ORD-11141,FC-West-02,SwiftXpress,72,67.2,None
+SHP-51142,ORD-11142,FC-North-03,BlueLine,72,88.1,Linehaul Delay
+SHP-51143,ORD-11143,FC-West-02,SwiftXpress,72,73.4,Linehaul Delay
+SHP-51144,ORD-11144,FC-North-03,BlueLine,6,4.7,None
+SHP-51145,ORD-11145,FC-South-01,PrimeFleet,24,18.1,None
+SHP-51146,ORD-11146,FC-North-03,BlueLine,24,16.3,None
+SHP-51147,ORD-11147,FC-South-01,BlueLine,24,26.0,Linehaul Delay
+SHP-51148,ORD-11148,FC-West-02,PrimeFleet,6,6.3,Address/Last-Mile
+SHP-51149,ORD-11149,FC-South-01,SwiftXpress,72,71.3,None
+SHP-51150,ORD-11150,FC-North-03,MetroCargo,24,15.0,None
+SHP-51151,ORD-11151,FC-South-01,MetroCargo,72,78.4,Hub Congestion
+SHP-51152,ORD-11152,FC-West-02,BlueLine,24,24.3,Address/Last-Mile
+SHP-51153,ORD-11153,FC-West-02,BlueLine,6,7.3,Hub Congestion
+SHP-51154,ORD-11154,FC-North-03,PrimeFleet,24,23.4,None
+SHP-51155,ORD-11155,FC-West-02,SwiftXpress,6,4.8,None
+SHP-51156,ORD-11156,FC-North-03,MetroCargo,72,60.7,None
+SHP-51157,ORD-11157,FC-South-01,MetroCargo,24,17.1,None
+SHP-51158,ORD-11158,FC-South-01,PrimeFleet,6,6.4,Address/Last-Mile
+SHP-51159,ORD-11159,FC-West-02,PrimeFleet,72,75.9,Hub Congestion
+SHP-51160,ORD-11160,FC-Central-04,MetroCargo,24,17.5,None
+SHP-51161,ORD-11161,FC-South-01,SwiftXpress,6,4.2,None
+SHP-51162,ORD-11162,FC-South-01,SwiftXpress,24,15.5,None
+SHP-51163,ORD-11163,FC-South-01,SwiftXpress,24,28.4,Hub Congestion
+SHP-51164,ORD-11164,FC-North-03,BlueLine,72,53.9,None
+SHP-51165,ORD-11165,FC-West-02,SwiftXpress,72,59.0,None
+SHP-51166,ORD-11166,FC-North-03,BlueLine,72,56.1,None
+SHP-51167,ORD-11167,FC-South-01,BlueLine,24,20.7,None
+SHP-51168,ORD-11168,FC-South-01,PrimeFleet,24,25.4,Address/Last-Mile
+SHP-51169,ORD-11169,FC-South-01,BlueLine,72,83.4,Linehaul Delay
+SHP-51170,ORD-11170,FC-North-03,BlueLine,6,4.3,None
+SHP-51171,ORD-11171,FC-North-03,PrimeFleet,24,25.0,Address/Last-Mile
+SHP-51172,ORD-11172,FC-South-01,SwiftXpress,24,19.8,None
+SHP-51173,ORD-11173,FC-Central-04,SwiftXpress,6,7.4,Hub Congestion
+SHP-51174,ORD-11174,FC-West-02,MetroCargo,24,19.0,None
+SHP-51175,ORD-11175,FC-North-03,MetroCargo,72,43.4,None
+SHP-51176,ORD-11176,FC-West-02,BlueLine,72,67.0,None
+SHP-51177,ORD-11177,FC-South-01,MetroCargo,6,4.2,None
+SHP-51178,ORD-11178,FC-North-03,PrimeFleet,6,3.8,None
+SHP-51179,ORD-11179,FC-North-03,MetroCargo,24,25.1,Weather/Traffic
+SHP-51180,ORD-11180,FC-West-02,MetroCargo,72,77.0,Hub Congestion
+SHP-51181,ORD-11181,FC-West-02,BlueLine,6,5.4,None
+SHP-51182,ORD-11182,FC-South-01,PrimeFleet,72,74.4,Linehaul Delay
+SHP-51183,ORD-11183,FC-North-03,MetroCargo,6,5.7,None
+SHP-51184,ORD-11184,FC-South-01,SwiftXpress,24,24.1,Linehaul Delay
+SHP-51185,ORD-11185,FC-North-03,PrimeFleet,24,23.6,None
+SHP-51186,ORD-11186,FC-South-01,PrimeFleet,72,73.9,Hub Congestion
+SHP-51187,ORD-11187,FC-South-01,BlueLine,6,4.4,None
+SHP-51188,ORD-11188,FC-South-01,PrimeFleet,24,18.5,None
+SHP-51189,ORD-11189,FC-South-01,PrimeFleet,6,5.3,None
+SHP-51190,ORD-11190,FC-West-02,PrimeFleet,72,63.7,None
+SHP-51191,ORD-11191,FC-South-01,PrimeFleet,72,79.0,Address/Last-Mile
+SHP-51192,ORD-11192,FC-North-03,PrimeFleet,6,5.0,None
+SHP-51193,ORD-11193,FC-South-01,PrimeFleet,72,50.6,None
+SHP-51194,ORD-11194,FC-North-03,PrimeFleet,24,18.2,None
+SHP-51195,ORD-11195,FC-West-02,SwiftXpress,6,4.4,None
+SHP-51196,ORD-11196,FC-Central-04,PrimeFleet,24,25.7,Address/Last-Mile
+SHP-51197,ORD-11197,FC-Central-04,BlueLine,6,5.4,None
+SHP-51198,ORD-11198,FC-Central-04,SwiftXpress,72,75.9,Address/Last-Mile
+SHP-51199,ORD-11199,FC-North-03,PrimeFleet,72,62.4,None
+SHP-51200,ORD-11200,FC-West-02,MetroCargo,6,7.0,Weather/Traffic
+SHP-51201,ORD-11201,FC-North-03,BlueLine,24,29.6,Hub Congestion
+SHP-51202,ORD-11202,FC-Central-04,SwiftXpress,72,74.1,Linehaul Delay
+SHP-51203,ORD-11203,FC-South-01,BlueLine,72,83.1,Address/Last-Mile
+SHP-51204,ORD-11204,FC-West-02,SwiftXpress,24,22.2,None
+SHP-51205,ORD-11205,FC-South-01,MetroCargo,72,86.4,Linehaul Delay
+SHP-51206,ORD-11206,FC-West-02,BlueLine,24,27.2,Hub Congestion
+SHP-51207,ORD-11207,FC-West-02,BlueLine,24,29.7,Hub Congestion
+SHP-51208,ORD-11208,FC-West-02,SwiftXpress,72,71.9,None
+SHP-51209,ORD-11209,FC-West-02,SwiftXpress,24,26.4,Address/Last-Mile
+SHP-51210,ORD-11210,FC-Central-04,MetroCargo,24,22.7,None
+SHP-51211,ORD-11211,FC-West-02,PrimeFleet,24,18.4,None
+SHP-51212,ORD-11212,FC-North-03,SwiftXpress,72,93.8,Weather/Traffic
+SHP-51213,ORD-11213,FC-South-01,SwiftXpress,72,84.5,Hub Congestion
+SHP-51214,ORD-11214,FC-West-02,SwiftXpress,24,15.2,None
+SHP-51215,ORD-11215,FC-West-02,MetroCargo,24,23.5,None
+SHP-51216,ORD-11216,FC-South-01,PrimeFleet,24,20.1,None
+SHP-51217,ORD-11217,FC-West-02,PrimeFleet,24,20.3,None
+SHP-51218,ORD-11218,FC-West-02,MetroCargo,6,7.0,Hub Congestion
+SHP-51219,ORD-11219,FC-West-02,PrimeFleet,72,82.6,Linehaul Delay
+SHP-51220,ORD-11220,FC-North-03,BlueLine,24,23.6,None
+SHP-51221,ORD-11221,FC-West-02,MetroCargo,24,18.6,None
+SHP-51222,ORD-11222,FC-South-01,SwiftXpress,6,5.4,None
+SHP-51223,ORD-11223,FC-North-03,PrimeFleet,6,5.2,None
+SHP-51224,ORD-11224,FC-South-01,BlueLine,72,59.5,None
+SHP-51225,ORD-11225,FC-South-01,MetroCargo,24,15.9,None
+SHP-51226,ORD-11226,FC-South-01,MetroCargo,6,5.7,None
+SHP-51227,ORD-11227,FC-South-01,SwiftXpress,24,19.0,None
+SHP-51228,ORD-11228,FC-South-01,SwiftXpress,24,24.6,Hub Congestion
+SHP-51229,ORD-11229,FC-South-01,MetroCargo,6,4.8,None
+SHP-51230,ORD-11230,FC-South-01,BlueLine,24,21.0,None
+SHP-51231,ORD-11231,FC-North-03,SwiftXpress,24,23.9,None
+SHP-51232,ORD-11232,FC-South-01,MetroCargo,24,29.7,Address/Last-Mile
+SHP-51233,ORD-11233,FC-West-02,MetroCargo,24,22.2,None
+SHP-51234,ORD-11234,FC-Central-04,SwiftXpress,24,14.7,None
+SHP-51235,ORD-11235,FC-North-03,PrimeFleet,72,68.2,None
+SHP-51236,ORD-11236,FC-South-01,BlueLine,24,27.8,Hub Congestion
+SHP-51237,ORD-11237,FC-Central-04,PrimeFleet,24,26.3,Hub Congestion
+SHP-51238,ORD-11238,FC-West-02,PrimeFleet,6,6.3,Hub Congestion
+SHP-51239,ORD-11239,FC-South-01,BlueLine,24,16.5,None
+SHP-51240,ORD-11240,FC-Central-04,BlueLine,72,73.6,Hub Congestion
+SHP-51241,ORD-11241,FC-Central-04,SwiftXpress,6,6.5,Hub Congestion
+SHP-51242,ORD-11242,FC-West-02,SwiftXpress,72,69.6,None
+SHP-51243,ORD-11243,FC-North-03,SwiftXpress,6,11.1,Address/Last-Mile
+SHP-51244,ORD-11244,FC-North-03,BlueLine,24,18.6,None
+SHP-51245,ORD-11245,FC-South-01,PrimeFleet,72,54.3,None
+SHP-51246,ORD-11246,FC-South-01,BlueLine,24,27.8,Linehaul Delay
+SHP-51247,ORD-11247,FC-West-02,SwiftXpress,24,24.0,None
+SHP-51248,ORD-11248,FC-Central-04,PrimeFleet,6,3.6,None
+SHP-51249,ORD-11249,FC-South-01,SwiftXpress,72,59.4,None
+SHP-51250,ORD-11250,FC-North-03,PrimeFleet,6,6.9,Linehaul Delay
+SHP-51251,ORD-11251,FC-South-01,SwiftXpress,72,44.3,None
+SHP-51252,ORD-11252,FC-West-02,BlueLine,6,3.6,None
+SHP-51253,ORD-11253,FC-North-03,MetroCargo,72,56.1,None
+SHP-51254,ORD-11254,FC-North-03,MetroCargo,24,28.5,Hub Congestion
+SHP-51255,ORD-11255,FC-South-01,PrimeFleet,72,84.9,Hub Congestion
+SHP-51256,ORD-11256,FC-West-02,BlueLine,24,22.4,None
+SHP-51257,ORD-11257,FC-West-02,SwiftXpress,72,68.7,None
+SHP-51258,ORD-11258,FC-South-01,PrimeFleet,6,4.9,None
+SHP-51259,ORD-11259,FC-South-01,PrimeFleet,6,4.5,None
+SHP-51260,ORD-11260,FC-North-03,SwiftXpress,24,42.5,Hub Congestion
+SHP-51261,ORD-11261,FC-West-02,SwiftXpress,6,4.0,None
+SHP-51262,ORD-11262,FC-South-01,SwiftXpress,6,5.5,None
+SHP-51263,ORD-11263,FC-West-02,BlueLine,72,72.5,Hub Congestion
+SHP-51264,ORD-11264,FC-Central-04,MetroCargo,72,47.9,None
+SHP-51265,ORD-11265,FC-South-01,PrimeFleet,24,22.4,None
+SHP-51266,ORD-11266,FC-North-03,PrimeFleet,72,69.8,None
+SHP-51267,ORD-11267,FC-South-01,MetroCargo,24,25.8,Hub Congestion
+SHP-51268,ORD-11268,FC-South-01,PrimeFleet,24,18.0,None
+SHP-51269,ORD-11269,FC-South-01,BlueLine,72,56.7,None
+SHP-51270,ORD-11270,FC-West-02,SwiftXpress,72,69.5,None
+SHP-51271,ORD-11271,FC-North-03,MetroCargo,72,88.6,Linehaul Delay
+SHP-51272,ORD-11272,FC-South-01,BlueLine,24,17.7,None
+SHP-51273,ORD-11273,FC-North-03,SwiftXpress,72,139.9,Hub Congestion
+SHP-51274,ORD-11274,FC-West-02,MetroCargo,6,6.3,Address/Last-Mile
+SHP-51275,ORD-11275,FC-South-01,BlueLine,6,6.8,Hub Congestion
+SHP-51276,ORD-11276,FC-West-02,MetroCargo,6,3.9,None
+SHP-51277,ORD-11277,FC-North-03,MetroCargo,72,57.0,None
+SHP-51278,ORD-11278,FC-North-03,BlueLine,72,45.7,None
+SHP-51279,ORD-11279,FC-North-03,PrimeFleet,72,60.3,None
+SHP-51280,ORD-11280,FC-West-02,BlueLine,24,29.5,Address/Last-Mile
+SHP-51281,ORD-11281,FC-North-03,MetroCargo,24,16.0,None
+SHP-51282,ORD-11282,FC-South-01,MetroCargo,6,5.8,None
+SHP-51283,ORD-11283,FC-North-03,BlueLine,24,14.4,None
+SHP-51284,ORD-11284,FC-Central-04,SwiftXpress,24,25.4,Address/Last-Mile
+SHP-51285,ORD-11285,FC-South-01,SwiftXpress,72,52.2,None
+SHP-51286,ORD-11286,FC-West-02,SwiftXpress,24,16.4,None
+SHP-51287,ORD-11287,FC-North-03,SwiftXpress,6,7.7,Weather/Traffic
+SHP-51288,ORD-11288,FC-North-03,BlueLine,6,6.6,Hub Congestion
+SHP-51289,ORD-11289,FC-South-01,PrimeFleet,6,4.0,None
+SHP-51290,ORD-11290,FC-Central-04,SwiftXpress,24,17.9,None
+SHP-51291,ORD-11291,FC-North-03,MetroCargo,72,43.4,None
+SHP-51292,ORD-11292,FC-South-01,SwiftXpress,24,29.3,Address/Last-Mile
+SHP-51293,ORD-11293,FC-South-01,PrimeFleet,72,70.5,None
+SHP-51294,ORD-11294,FC-North-03,BlueLine,24,25.5,Weather/Traffic
+SHP-51295,ORD-11295,FC-South-01,PrimeFleet,24,24.4,Linehaul Delay
+SHP-51296,ORD-11296,FC-South-01,PrimeFleet,6,4.1,None
+SHP-51297,ORD-11297,FC-West-02,PrimeFleet,72,70.6,None
+SHP-51298,ORD-11298,FC-North-03,SwiftXpress,72,77.5,Hub Congestion
+SHP-51299,ORD-11299,FC-North-03,SwiftXpress,6,8.1,Address/Last-Mile
+SHP-51300,ORD-11300,FC-West-02,PrimeFleet,24,23.1,None
+SHP-51301,ORD-11301,FC-North-03,BlueLine,24,23.0,None
+SHP-51302,ORD-11302,FC-Central-04,SwiftXpress,24,16.2,None
+SHP-51303,ORD-11303,FC-South-01,BlueLine,72,44.7,None
+SHP-51304,ORD-11304,FC-North-03,SwiftXpress,24,42.1,Linehaul Delay
+SHP-51305,ORD-11305,FC-Central-04,BlueLine,24,25.6,Linehaul Delay
+SHP-51306,ORD-11306,FC-North-03,SwiftXpress,6,6.2,Address/Last-Mile
+SHP-51307,ORD-11307,FC-North-03,PrimeFleet,6,4.1,None
+SHP-51308,ORD-11308,FC-South-01,MetroCargo,6,7.0,Address/Last-Mile
+SHP-51309,ORD-11309,FC-West-02,MetroCargo,6,6.6,Linehaul Delay
+SHP-51310,ORD-11310,FC-West-02,BlueLine,72,89.2,Hub Congestion
+SHP-51311,ORD-11311,FC-North-03,BlueLine,72,54.8,None
+SHP-51312,ORD-11312,FC-Central-04,PrimeFleet,6,5.5,None
+SHP-51313,ORD-11313,FC-South-01,PrimeFleet,72,54.0,None
+SHP-51314,ORD-11314,FC-South-01,BlueLine,6,6.0,None
+SHP-51315,ORD-11315,FC-South-01,MetroCargo,24,16.1,None
+SHP-51316,ORD-11316,FC-North-03,PrimeFleet,6,4.1,None
+SHP-51317,ORD-11317,FC-South-01,BlueLine,24,15.5,None
+SHP-51318,ORD-11318,FC-North-03,PrimeFleet,24,25.1,Linehaul Delay
+SHP-51319,ORD-11319,FC-West-02,PrimeFleet,24,22.0,None
+SHP-51320,ORD-11320,FC-West-02,SwiftXpress,24,23.9,None
+SHP-51321,ORD-11321,FC-South-01,PrimeFleet,72,83.8,Hub Congestion
+SHP-51322,ORD-11322,FC-Central-04,BlueLine,6,6.4,Linehaul Delay
+SHP-51323,ORD-11323,FC-West-02,PrimeFleet,6,5.4,None
+SHP-51324,ORD-11324,FC-Central-04,BlueLine,6,7.4,Linehaul Delay
+SHP-51325,ORD-11325,FC-West-02,SwiftXpress,24,21.4,None
+SHP-51326,ORD-11326,FC-South-01,SwiftXpress,6,4.0,None
+SHP-51327,ORD-11327,FC-South-01,MetroCargo,72,89.1,Address/Last-Mile
+SHP-51328,ORD-11328,FC-Central-04,SwiftXpress,24,14.7,None
+SHP-51329,ORD-11329,FC-North-03,SwiftXpress,24,36.0,Hub Congestion
+SHP-51330,ORD-11330,FC-South-01,BlueLine,24,19.1,None
+SHP-51331,ORD-11331,FC-North-03,MetroCargo,6,5.5,None
+SHP-51332,ORD-11332,FC-West-02,SwiftXpress,6,5.7,None
+SHP-51333,ORD-11333,FC-South-01,PrimeFleet,24,18.1,None
+SHP-51334,ORD-11334,FC-South-01,MetroCargo,24,23.0,None
+SHP-51335,ORD-11335,FC-North-03,SwiftXpress,6,10.3,Weather/Traffic
+SHP-51336,ORD-11336,FC-South-01,MetroCargo,6,4.6,None
+SHP-51337,ORD-11337,FC-South-01,SwiftXpress,72,60.8,None
+SHP-51338,ORD-11338,FC-South-01,BlueLine,6,4.6,None
+SHP-51339,ORD-11339,FC-South-01,MetroCargo,72,81.1,Linehaul Delay
+SHP-51340,ORD-11340,FC-West-02,MetroCargo,72,76.7,Weather/Traffic
+SHP-51341,ORD-11341,FC-South-01,SwiftXpress,24,27.8,Address/Last-Mile
+SHP-51342,ORD-11342,FC-South-01,MetroCargo,6,4.2,None
+SHP-51343,ORD-11343,FC-Central-04,SwiftXpress,6,3.9,None
+SHP-51344,ORD-11344,FC-South-01,PrimeFleet,72,48.6,None
+SHP-51345,ORD-11345,FC-West-02,MetroCargo,24,16.8,None
+SHP-51346,ORD-11346,FC-West-02,MetroCargo,72,67.8,None
+SHP-51347,ORD-11347,FC-West-02,BlueLine,72,88.1,Address/Last-Mile
+SHP-51348,ORD-11348,FC-North-03,BlueLine,72,59.6,None
+SHP-51349,ORD-11349,FC-South-01,MetroCargo,6,7.3,Hub Congestion
+SHP-51350,ORD-11350,FC-Central-04,BlueLine,6,3.7,None
+SHP-51351,ORD-11351,FC-North-03,MetroCargo,72,86.0,Hub Congestion
+SHP-51352,ORD-11352,FC-North-03,SwiftXpress,6,6.8,Weather/Traffic
+SHP-51353,ORD-11353,FC-South-01,MetroCargo,6,7.1,Linehaul Delay
+SHP-51354,ORD-11354,FC-South-01,MetroCargo,72,45.7,None
+SHP-51355,ORD-11355,FC-West-02,PrimeFleet,24,29.0,Hub Congestion
+SHP-51356,ORD-11356,FC-Central-04,BlueLine,72,52.4,None
+SHP-51357,ORD-11357,FC-West-02,BlueLine,72,57.1,None
+SHP-51358,ORD-11358,FC-South-01,PrimeFleet,6,5.5,None
+SHP-51359,ORD-11359,FC-South-01,SwiftXpress,72,60.7,None
+SHP-51360,ORD-11360,FC-North-03,SwiftXpress,24,38.9,Hub Congestion
+SHP-51361,ORD-11361,FC-North-03,SwiftXpress,24,46.4,Weather/Traffic
+SHP-51362,ORD-11362,FC-South-01,PrimeFleet,24,23.7,None
+SHP-51363,ORD-11363,FC-South-01,MetroCargo,6,6.4,Linehaul Delay
+SHP-51364,ORD-11364,FC-West-02,SwiftXpress,24,15.7,None
+SHP-51365,ORD-11365,FC-West-02,SwiftXpress,6,6.0,None
+SHP-51366,ORD-11366,FC-North-03,PrimeFleet,24,21.4,None
+SHP-51367,ORD-11367,FC-North-03,BlueLine,24,28.0,Linehaul Delay
+SHP-51368,ORD-11368,FC-North-03,PrimeFleet,72,61.1,None
+SHP-51369,ORD-11369,FC-South-01,BlueLine,72,74.6,Hub Congestion
+SHP-51370,ORD-11370,FC-North-03,SwiftXpress,6,7.0,Hub Congestion
+SHP-51371,ORD-11371,FC-Central-04,SwiftXpress,24,18.4,None
+SHP-51372,ORD-11372,FC-Central-04,MetroCargo,24,20.2,None
+SHP-51373,ORD-11373,FC-Central-04,MetroCargo,6,4.8,None
+SHP-51374,ORD-11374,FC-South-01,BlueLine,72,54.8,None
+SHP-51375,ORD-11375,FC-North-03,SwiftXpress,72,71.5,None
+SHP-51376,ORD-11376,FC-Central-04,SwiftXpress,6,6.8,Hub Congestion
+SHP-51377,ORD-11377,FC-North-03,PrimeFleet,24,15.3,None
+SHP-51378,ORD-11378,FC-South-01,SwiftXpress,6,7.0,Hub Congestion
+SHP-51379,ORD-11379,FC-Central-04,SwiftXpress,24,16.3,None
+SHP-51380,ORD-11380,FC-West-02,PrimeFleet,6,3.8,None
+SHP-51381,ORD-11381,FC-South-01,PrimeFleet,72,69.2,None
+SHP-51382,ORD-11382,FC-South-01,SwiftXpress,72,66.4,None
+SHP-51383,ORD-11383,FC-North-03,MetroCargo,24,21.9,None
+SHP-51384,ORD-11384,FC-West-02,MetroCargo,24,23.2,None
+SHP-51385,ORD-11385,FC-South-01,SwiftXpress,72,56.4,None
+SHP-51386,ORD-11386,FC-North-03,MetroCargo,24,24.6,Address/Last-Mile
+SHP-51387,ORD-11387,FC-North-03,PrimeFleet,6,5.5,None
+SHP-51388,ORD-11388,FC-North-03,MetroCargo,24,19.5,None
+SHP-51389,ORD-11389,FC-South-01,SwiftXpress,72,81.4,Linehaul Delay
+SHP-51390,ORD-11390,FC-North-03,MetroCargo,24,25.6,Linehaul Delay
+SHP-51391,ORD-11391,FC-South-01,SwiftXpress,72,61.3,None
+SHP-51392,ORD-11392,FC-South-01,MetroCargo,72,82.4,Linehaul Delay
+SHP-51393,ORD-11393,FC-West-02,SwiftXpress,72,85.7,Hub Congestion
+SHP-51394,ORD-11394,FC-North-03,SwiftXpress,72,107.1,Linehaul Delay
+SHP-51395,ORD-11395,FC-West-02,MetroCargo,6,4.4,None
+SHP-51396,ORD-11396,FC-South-01,MetroCargo,24,28.5,Hub Congestion
+SHP-51397,ORD-11397,FC-West-02,PrimeFleet,72,51.8,None
+SHP-51398,ORD-11398,FC-West-02,BlueLine,72,45.3,None
+SHP-51399,ORD-11399,FC-Central-04,SwiftXpress,24,19.4,None
+SHP-51400,ORD-11400,FC-Central-04,SwiftXpress,6,6.4,Address/Last-Mile
+SHP-51401,ORD-11401,FC-South-01,SwiftXpress,72,85.9,Hub Congestion
+SHP-51402,ORD-11402,FC-South-01,SwiftXpress,72,72.6,Linehaul Delay
+SHP-51403,ORD-11403,FC-South-01,MetroCargo,6,7.3,Hub Congestion
+SHP-51404,ORD-11404,FC-North-03,MetroCargo,24,15.8,None
+SHP-51405,ORD-11405,FC-South-01,BlueLine,6,3.8,None
+SHP-51406,ORD-11406,FC-South-01,SwiftXpress,24,23.7,None
+SHP-51407,ORD-11407,FC-West-02,BlueLine,6,7.3,Hub Congestion
+SHP-51408,ORD-11408,FC-South-01,PrimeFleet,24,22.1,None
+SHP-51409,ORD-11409,FC-South-01,BlueLine,24,15.1,None
+SHP-51410,ORD-11410,FC-West-02,BlueLine,24,17.8,None
+SHP-51411,ORD-11411,FC-South-01,PrimeFleet,72,54.4,None
+SHP-51412,ORD-11412,FC-West-02,PrimeFleet,72,58.7,None
+SHP-51413,ORD-11413,FC-Central-04,BlueLine,6,3.8,None
+SHP-51414,ORD-11414,FC-South-01,PrimeFleet,6,7.1,Linehaul Delay
+SHP-51415,ORD-11415,FC-West-02,BlueLine,72,67.0,None
+SHP-51416,ORD-11416,FC-Central-04,MetroCargo,6,6.2,Weather/Traffic
+SHP-51417,ORD-11417,FC-Central-04,MetroCargo,72,46.2,None
+SHP-51418,ORD-11418,FC-West-02,BlueLine,72,45.6,None
+SHP-51419,ORD-11419,FC-North-03,PrimeFleet,24,23.4,None
+SHP-51420,ORD-11420,FC-South-01,PrimeFleet,72,84.2,Hub Congestion
+SHP-51421,ORD-11421,FC-North-03,MetroCargo,6,5.6,None
+SHP-51422,ORD-11422,FC-Central-04,MetroCargo,24,27.9,Linehaul Delay
+SHP-51423,ORD-11423,FC-West-02,PrimeFleet,24,26.9,Hub Congestion
+SHP-51424,ORD-11424,FC-West-02,PrimeFleet,24,15.5,None
+SHP-51425,ORD-11425,FC-South-01,PrimeFleet,72,52.4,None
+SHP-51426,ORD-11426,FC-North-03,PrimeFleet,6,6.1,Linehaul Delay
+SHP-51427,ORD-11427,FC-West-02,BlueLine,24,21.2,None
+SHP-51428,ORD-11428,FC-North-03,PrimeFleet,24,18.8,None
+SHP-51429,ORD-11429,FC-South-01,MetroCargo,72,62.5,None
+SHP-51430,ORD-11430,FC-West-02,MetroCargo,24,21.2,None
+SHP-51431,ORD-11431,FC-West-02,SwiftXpress,24,28.4,Address/Last-Mile
+SHP-51432,ORD-11432,FC-South-01,PrimeFleet,72,47.9,None
+SHP-51433,ORD-11433,FC-South-01,BlueLine,6,4.7,None
+SHP-51434,ORD-11434,FC-South-01,SwiftXpress,72,68.0,None
+SHP-51435,ORD-11435,FC-North-03,SwiftXpress,24,39.6,Hub Congestion
+SHP-51436,ORD-11436,FC-North-03,BlueLine,72,72.3,Weather/Traffic
+SHP-51437,ORD-11437,FC-North-03,SwiftXpress,72,136.7,Linehaul Delay
+SHP-51438,ORD-11438,FC-South-01,SwiftXpress,6,6.7,Weather/Traffic
+SHP-51439,ORD-11439,FC-Central-04,MetroCargo,24,23.0,None
+SHP-51440,ORD-11440,FC-North-03,SwiftXpress,72,83.5,Weather/Traffic
+SHP-51441,ORD-11441,FC-West-02,BlueLine,24,21.3,None
+SHP-51442,ORD-11442,FC-South-01,PrimeFleet,72,75.2,Hub Congestion
+SHP-51443,ORD-11443,FC-South-01,PrimeFleet,24,27.3,Hub Congestion
+SHP-51444,ORD-11444,FC-Central-04,PrimeFleet,6,7.3,Linehaul Delay
+SHP-51445,ORD-11445,FC-South-01,MetroCargo,24,23.7,None
+SHP-51446,ORD-11446,FC-West-02,MetroCargo,72,67.5,None
+SHP-51447,ORD-11447,FC-South-01,MetroCargo,24,14.6,None
+SHP-51448,ORD-11448,FC-North-03,BlueLine,72,46.4,None
+SHP-51449,ORD-11449,FC-South-01,PrimeFleet,72,50.3,None
+SHP-51450,ORD-11450,FC-West-02,BlueLine,24,15.2,None
+SHP-51451,ORD-11451,FC-West-02,BlueLine,6,5.1,None
+SHP-51452,ORD-11452,FC-West-02,SwiftXpress,72,58.7,None
+SHP-51453,ORD-11453,FC-West-02,PrimeFleet,24,24.2,Weather/Traffic
+SHP-51454,ORD-11454,FC-West-02,SwiftXpress,72,67.9,None
+SHP-51455,ORD-11455,FC-North-03,MetroCargo,24,23.6,None
+SHP-51456,ORD-11456,FC-North-03,MetroCargo,24,21.6,None
+SHP-51457,ORD-11457,FC-North-03,BlueLine,72,55.9,None
+SHP-51458,ORD-11458,FC-South-01,BlueLine,24,29.1,Hub Congestion
+SHP-51459,ORD-11459,FC-North-03,SwiftXpress,24,24.7,Address/Last-Mile
+SHP-51460,ORD-11460,FC-South-01,SwiftXpress,24,28.9,Address/Last-Mile
+SHP-51461,ORD-11461,FC-South-01,BlueLine,24,19.2,None
+SHP-51462,ORD-11462,FC-Central-04,PrimeFleet,24,22.3,None
+SHP-51463,ORD-11463,FC-North-03,BlueLine,72,48.1,None
+SHP-51464,ORD-11464,FC-West-02,PrimeFleet,24,15.4,None
+SHP-51465,ORD-11465,FC-Central-04,SwiftXpress,24,21.0,None
+SHP-51466,ORD-11466,FC-Central-04,MetroCargo,72,77.4,Linehaul Delay
+SHP-51467,ORD-11467,FC-North-03,MetroCargo,24,18.5,None
+SHP-51468,ORD-11468,FC-North-03,SwiftXpress,24,36.3,Address/Last-Mile
+SHP-51469,ORD-11469,FC-North-03,SwiftXpress,72,88.2,Hub Congestion
+SHP-51470,ORD-11470,FC-South-01,MetroCargo,72,61.1,None
+SHP-51471,ORD-11471,FC-South-01,PrimeFleet,24,28.4,Hub Congestion
+SHP-51472,ORD-11472,FC-North-03,SwiftXpress,24,43.5,Linehaul Delay
+SHP-51473,ORD-11473,FC-West-02,PrimeFleet,6,5.6,None
+SHP-51474,ORD-11474,FC-South-01,PrimeFleet,24,18.0,None
+SHP-51475,ORD-11475,FC-South-01,MetroCargo,24,17.3,None
+SHP-51476,ORD-11476,FC-West-02,PrimeFleet,24,29.1,Hub Congestion
+SHP-51477,ORD-11477,FC-Central-04,MetroCargo,24,17.5,None
+SHP-51478,ORD-11478,FC-North-03,SwiftXpress,6,10.6,Linehaul Delay
+SHP-51479,ORD-11479,FC-West-02,BlueLine,6,5.0,None
+SHP-51480,ORD-11480,FC-Central-04,BlueLine,72,88.8,Linehaul Delay
+SHP-51481,ORD-11481,FC-Central-04,BlueLine,24,20.0,None
+SHP-51482,ORD-11482,FC-West-02,BlueLine,24,19.8,None
+SHP-51483,ORD-11483,FC-Central-04,BlueLine,6,6.1,Hub Congestion
+SHP-51484,ORD-11484,FC-West-02,BlueLine,6,7.3,Address/Last-Mile
+SHP-51485,ORD-11485,FC-South-01,PrimeFleet,72,88.3,Weather/Traffic
+SHP-51486,ORD-11486,FC-South-01,PrimeFleet,24,25.3,Address/Last-Mile
+SHP-51487,ORD-11487,FC-North-03,BlueLine,24,26.0,Linehaul Delay
+SHP-51488,ORD-11488,FC-West-02,SwiftXpress,6,5.8,None
+SHP-51489,ORD-11489,FC-North-03,SwiftXpress,72,123.1,Hub Congestion
+SHP-51490,ORD-11490,FC-North-03,PrimeFleet,6,6.9,Address/Last-Mile
+SHP-51491,ORD-11491,FC-South-01,PrimeFleet,6,5.5,None
+SHP-51492,ORD-11492,FC-South-01,BlueLine,24,23.9,None
+SHP-51493,ORD-11493,FC-West-02,SwiftXpress,24,22.7,None
+SHP-51494,ORD-11494,FC-South-01,MetroCargo,6,5.8,None
+SHP-51495,ORD-11495,FC-North-03,BlueLine,24,28.1,Linehaul Delay
+SHP-51496,ORD-11496,FC-West-02,PrimeFleet,72,59.5,None
+SHP-51497,ORD-11497,FC-West-02,PrimeFleet,72,52.7,None
+SHP-51498,ORD-11498,FC-South-01,PrimeFleet,24,21.4,None
+SHP-51499,ORD-11499,FC-North-03,MetroCargo,6,4.4,None
+SHP-51500,ORD-11500,FC-North-03,SwiftXpress,24,34.8,Address/Last-Mile
+SHP-51501,ORD-11501,FC-Central-04,PrimeFleet,72,84.9,Hub Congestion
+SHP-51502,ORD-11502,FC-North-03,BlueLine,24,23.9,None
+SHP-51503,ORD-11503,FC-West-02,MetroCargo,72,82.7,Linehaul Delay
+SHP-51504,ORD-11504,FC-South-01,SwiftXpress,6,4.2,None
+SHP-51505,ORD-11505,FC-North-03,BlueLine,24,28.3,Hub Congestion
+SHP-51506,ORD-11506,FC-Central-04,BlueLine,6,5.9,None
+SHP-51507,ORD-11507,FC-South-01,MetroCargo,24,14.8,None
+SHP-51508,ORD-11508,FC-South-01,MetroCargo,72,72.4,Address/Last-Mile
+SHP-51509,ORD-11509,FC-South-01,MetroCargo,72,87.2,Hub Congestion
+SHP-51510,ORD-11510,FC-North-03,PrimeFleet,24,15.6,None
+SHP-51511,ORD-11511,FC-West-02,SwiftXpress,24,23.4,None
+SHP-51512,ORD-11512,FC-South-01,PrimeFleet,72,85.5,Linehaul Delay
+SHP-51513,ORD-11513,FC-Central-04,MetroCargo,72,43.5,None
+SHP-51514,ORD-11514,FC-West-02,MetroCargo,6,6.0,None
+SHP-51515,ORD-11515,FC-West-02,MetroCargo,24,21.7,None
+SHP-51516,ORD-11516,FC-West-02,PrimeFleet,6,4.9,None
+SHP-51517,ORD-11517,FC-South-01,BlueLine,24,24.1,Hub Congestion
+SHP-51518,ORD-11518,FC-West-02,MetroCargo,24,15.2,None
+SHP-51519,ORD-11519,FC-West-02,PrimeFleet,24,26.0,Hub Congestion
+SHP-51520,ORD-11520,FC-West-02,MetroCargo,24,14.4,None
+SHP-51521,ORD-11521,FC-North-03,PrimeFleet,6,4.8,None
+SHP-51522,ORD-11522,FC-North-03,SwiftXpress,24,34.9,Hub Congestion
+SHP-51523,ORD-11523,FC-South-01,SwiftXpress,72,60.5,None
+SHP-51524,ORD-11524,FC-West-02,PrimeFleet,72,57.3,None
+SHP-51525,ORD-11525,FC-North-03,MetroCargo,24,27.2,Hub Congestion
+SHP-51526,ORD-11526,FC-South-01,PrimeFleet,72,86.4,Address/Last-Mile
+SHP-51527,ORD-11527,FC-South-01,SwiftXpress,72,83.6,Hub Congestion
+SHP-51528,ORD-11528,FC-West-02,PrimeFleet,6,5.6,None
+SHP-51529,ORD-11529,FC-North-03,SwiftXpress,6,11.0,Address/Last-Mile
+SHP-51530,ORD-11530,FC-South-01,SwiftXpress,72,85.8,Address/Last-Mile
+SHP-51531,ORD-11531,FC-North-03,BlueLine,72,62.0,None
+SHP-51532,ORD-11532,FC-North-03,MetroCargo,72,56.2,None
+SHP-51533,ORD-11533,FC-Central-04,PrimeFleet,72,47.6,None
+SHP-51534,ORD-11534,FC-South-01,MetroCargo,24,21.8,None
+SHP-51535,ORD-11535,FC-North-03,MetroCargo,24,29.0,Hub Congestion
+SHP-51536,ORD-11536,FC-South-01,SwiftXpress,6,5.8,None
+SHP-51537,ORD-11537,FC-West-02,SwiftXpress,6,6.2,Hub Congestion
+SHP-51538,ORD-11538,FC-West-02,PrimeFleet,24,16.1,None
+SHP-51539,ORD-11539,FC-West-02,PrimeFleet,24,16.6,None
+SHP-51540,ORD-11540,FC-North-03,PrimeFleet,24,21.5,None
+SHP-51541,ORD-11541,FC-South-01,SwiftXpress,72,87.2,Weather/Traffic
+SHP-51542,ORD-11542,FC-West-02,BlueLine,24,19.9,None
+SHP-51543,ORD-11543,FC-South-01,PrimeFleet,24,27.9,Linehaul Delay
+SHP-51544,ORD-11544,FC-North-03,SwiftXpress,6,6.4,Address/Last-Mile
+SHP-51545,ORD-11545,FC-South-01,BlueLine,24,23.9,None
+SHP-51546,ORD-11546,FC-North-03,MetroCargo,72,70.9,None
+SHP-51547,ORD-11547,FC-North-03,SwiftXpress,72,130.7,Linehaul Delay
+SHP-51548,ORD-11548,FC-North-03,PrimeFleet,72,43.2,None
+SHP-51549,ORD-11549,FC-South-01,PrimeFleet,24,17.3,None
+SHP-51550,ORD-11550,FC-North-03,BlueLine,24,17.7,None
+SHP-51551,ORD-11551,FC-South-01,BlueLine,24,29.0,Hub Congestion
+SHP-51552,ORD-11552,FC-North-03,SwiftXpress,24,26.4,Linehaul Delay
+SHP-51553,ORD-11553,FC-North-03,BlueLine,72,44.8,None
+SHP-51554,ORD-11554,FC-West-02,SwiftXpress,72,67.8,None
+SHP-51555,ORD-11555,FC-North-03,BlueLine,72,67.6,None
+SHP-51556,ORD-11556,FC-South-01,MetroCargo,6,6.8,Address/Last-Mile
+SHP-51557,ORD-11557,FC-West-02,PrimeFleet,72,87.1,Hub Congestion
+SHP-51558,ORD-11558,FC-South-01,PrimeFleet,6,5.7,None
+SHP-51559,ORD-11559,FC-Central-04,MetroCargo,72,86.2,Address/Last-Mile
+SHP-51560,ORD-11560,FC-Central-04,PrimeFleet,24,25.6,Linehaul Delay
+SHP-51561,ORD-11561,FC-North-03,PrimeFleet,24,18.4,None
+SHP-51562,ORD-11562,FC-Central-04,PrimeFleet,24,28.7,Hub Congestion
+SHP-51563,ORD-11563,FC-West-02,PrimeFleet,72,74.0,Linehaul Delay
+SHP-51564,ORD-11564,FC-Central-04,MetroCargo,6,5.2,None
+SHP-51565,ORD-11565,FC-West-02,SwiftXpress,24,24.9,Linehaul Delay
+SHP-51566,ORD-11566,FC-North-03,PrimeFleet,72,61.7,None
+SHP-51567,ORD-11567,FC-North-03,MetroCargo,24,16.1,None
+SHP-51568,ORD-11568,FC-South-01,PrimeFleet,6,6.4,Linehaul Delay
+SHP-51569,ORD-11569,FC-West-02,MetroCargo,24,27.1,Weather/Traffic
+SHP-51570,ORD-11570,FC-South-01,MetroCargo,24,25.6,Address/Last-Mile
+SHP-51571,ORD-11571,FC-Central-04,SwiftXpress,72,53.7,None
+SHP-51572,ORD-11572,FC-South-01,BlueLine,72,87.4,Address/Last-Mile
+SHP-51573,ORD-11573,FC-West-02,SwiftXpress,24,14.7,None
+SHP-51574,ORD-11574,FC-North-03,SwiftXpress,72,92.2,Address/Last-Mile
+SHP-51575,ORD-11575,FC-South-01,PrimeFleet,24,18.4,None
+SHP-51576,ORD-11576,FC-West-02,MetroCargo,6,3.8,None
+SHP-51577,ORD-11577,FC-North-03,BlueLine,24,20.6,None
+SHP-51578,ORD-11578,FC-South-01,MetroCargo,24,24.0,None
+SHP-51579,ORD-11579,FC-North-03,PrimeFleet,6,7.0,Hub Congestion
+SHP-51580,ORD-11580,FC-South-01,MetroCargo,72,88.9,Hub Congestion
+SHP-51581,ORD-11581,FC-South-01,PrimeFleet,72,80.5,Linehaul Delay
+SHP-51582,ORD-11582,FC-West-02,SwiftXpress,24,21.6,None
+SHP-51583,ORD-11583,FC-West-02,SwiftXpress,24,25.5,Linehaul Delay
+SHP-51584,ORD-11584,FC-Central-04,PrimeFleet,72,82.2,Hub Congestion
+SHP-51585,ORD-11585,FC-Central-04,SwiftXpress,72,64.6,None
+SHP-51586,ORD-11586,FC-West-02,MetroCargo,72,79.5,Hub Congestion
+SHP-51587,ORD-11587,FC-West-02,BlueLine,24,21.8,None
+SHP-51588,ORD-11588,FC-West-02,BlueLine,72,61.0,None
+SHP-51589,ORD-11589,FC-South-01,MetroCargo,24,22.5,None
+SHP-51590,ORD-11590,FC-West-02,BlueLine,24,24.8,Hub Congestion
+SHP-51591,ORD-11591,FC-North-03,MetroCargo,6,6.4,Hub Congestion
+SHP-51592,ORD-11592,FC-South-01,PrimeFleet,6,5.0,None
+SHP-51593,ORD-11593,FC-South-01,BlueLine,24,23.2,None
+SHP-51594,ORD-11594,FC-West-02,PrimeFleet,24,28.4,Hub Congestion
+SHP-51595,ORD-11595,FC-South-01,PrimeFleet,6,7.4,Hub Congestion
+SHP-51596,ORD-11596,FC-North-03,MetroCargo,72,53.6,None
+SHP-51597,ORD-11597,FC-West-02,BlueLine,6,4.3,None
+SHP-51598,ORD-11598,FC-West-02,SwiftXpress,24,24.8,Linehaul Delay
+SHP-51599,ORD-11599,FC-South-01,SwiftXpress,24,20.8,None
+SHP-51600,ORD-11600,FC-Central-04,SwiftXpress,72,44.2,None
+SHP-51601,ORD-11601,FC-South-01,SwiftXpress,24,19.7,None
+SHP-51602,ORD-11602,FC-Central-04,MetroCargo,6,6.7,Address/Last-Mile
+SHP-51603,ORD-11603,FC-West-02,PrimeFleet,24,26.7,Address/Last-Mile
+SHP-51604,ORD-11604,FC-Central-04,BlueLine,72,66.0,None
+SHP-51605,ORD-11605,FC-North-03,MetroCargo,72,65.0,None
+SHP-51606,ORD-11606,FC-South-01,SwiftXpress,24,23.3,None
+SHP-51607,ORD-11607,FC-North-03,BlueLine,24,17.7,None
+SHP-51608,ORD-11608,FC-North-03,MetroCargo,72,67.4,None
+SHP-51609,ORD-11609,FC-South-01,PrimeFleet,6,3.6,None
+SHP-51610,ORD-11610,FC-South-01,SwiftXpress,24,21.7,None
+SHP-51611,ORD-11611,FC-North-03,BlueLine,24,19.5,None
+SHP-51612,ORD-11612,FC-North-03,BlueLine,6,6.2,Hub Congestion
+SHP-51613,ORD-11613,FC-North-03,SwiftXpress,24,38.2,Linehaul Delay
+SHP-51614,ORD-11614,FC-North-03,PrimeFleet,24,20.2,None
+SHP-51615,ORD-11615,FC-North-03,SwiftXpress,72,68.4,None
+SHP-51616,ORD-11616,FC-North-03,PrimeFleet,72,54.8,None
+SHP-51617,ORD-11617,FC-West-02,BlueLine,24,24.1,Linehaul Delay
+SHP-51618,ORD-11618,FC-South-01,SwiftXpress,72,46.4,None
+SHP-51619,ORD-11619,FC-Central-04,PrimeFleet,6,4.0,None
+SHP-51620,ORD-11620,FC-South-01,PrimeFleet,24,24.4,Hub Congestion
+SHP-51621,ORD-11621,FC-West-02,MetroCargo,6,6.5,Hub Congestion
+SHP-51622,ORD-11622,FC-North-03,PrimeFleet,72,58.0,None
+SHP-51623,ORD-11623,FC-West-02,SwiftXpress,72,65.8,None
+SHP-51624,ORD-11624,FC-South-01,SwiftXpress,72,86.9,Address/Last-Mile
+SHP-51625,ORD-11625,FC-South-01,PrimeFleet,72,86.9,Linehaul Delay
+SHP-51626,ORD-11626,FC-North-03,SwiftXpress,24,30.1,Address/Last-Mile
+SHP-51627,ORD-11627,FC-Central-04,BlueLine,72,80.6,Hub Congestion
+SHP-51628,ORD-11628,FC-West-02,BlueLine,72,70.6,None
+SHP-51629,ORD-11629,FC-West-02,SwiftXpress,72,88.3,Hub Congestion
+SHP-51630,ORD-11630,FC-South-01,PrimeFleet,24,21.7,None
+SHP-51631,ORD-11631,FC-South-01,BlueLine,6,6.6,Address/Last-Mile
+SHP-51632,ORD-11632,FC-South-01,PrimeFleet,24,26.2,Address/Last-Mile
+SHP-51633,ORD-11633,FC-South-01,SwiftXpress,6,5.5,None
+SHP-51634,ORD-11634,FC-West-02,MetroCargo,24,26.6,Address/Last-Mile
+SHP-51635,ORD-11635,FC-South-01,BlueLine,24,18.4,None
+SHP-51636,ORD-11636,FC-South-01,SwiftXpress,24,16.2,None
+SHP-51637,ORD-11637,FC-North-03,BlueLine,6,5.2,None
+SHP-51638,ORD-11638,FC-Central-04,PrimeFleet,6,7.2,Linehaul Delay
+SHP-51639,ORD-11639,FC-Central-04,MetroCargo,24,22.1,None
+SHP-51640,ORD-11640,FC-North-03,MetroCargo,72,72.5,Linehaul Delay
+SHP-51641,ORD-11641,FC-South-01,SwiftXpress,24,24.0,None
+SHP-51642,ORD-11642,FC-North-03,BlueLine,24,16.4,None
+SHP-51643,ORD-11643,FC-South-01,MetroCargo,72,61.2,None
+SHP-51644,ORD-11644,FC-North-03,BlueLine,24,25.3,Weather/Traffic
+SHP-51645,ORD-11645,FC-North-03,PrimeFleet,24,29.4,Hub Congestion
+SHP-51646,ORD-11646,FC-North-03,PrimeFleet,24,16.9,None
+SHP-51647,ORD-11647,FC-Central-04,SwiftXpress,6,5.2,None
+SHP-51648,ORD-11648,FC-North-03,MetroCargo,72,47.5,None
+SHP-51649,ORD-11649,FC-North-03,MetroCargo,6,4.5,None
+SHP-51650,ORD-11650,FC-South-01,BlueLine,24,20.2,None
+SHP-51651,ORD-11651,FC-Central-04,PrimeFleet,6,5.7,None
+SHP-51652,ORD-11652,FC-South-01,MetroCargo,6,4.5,None
+SHP-51653,ORD-11653,FC-Central-04,SwiftXpress,72,53.6,None
+SHP-51654,ORD-11654,FC-South-01,SwiftXpress,6,6.6,Linehaul Delay
+SHP-51655,ORD-11655,FC-South-01,MetroCargo,6,7.3,Hub Congestion
+SHP-51656,ORD-11656,FC-North-03,SwiftXpress,24,30.5,Linehaul Delay
+SHP-51657,ORD-11657,FC-South-01,MetroCargo,6,6.2,Linehaul Delay
+SHP-51658,ORD-11658,FC-North-03,MetroCargo,6,4.6,None
+SHP-51659,ORD-11659,FC-South-01,MetroCargo,72,86.1,Linehaul Delay
+SHP-51660,ORD-11660,FC-Central-04,MetroCargo,72,74.3,Linehaul Delay
+SHP-51661,ORD-11661,FC-North-03,BlueLine,72,80.3,Linehaul Delay
+SHP-51662,ORD-11662,FC-North-03,MetroCargo,72,45.3,None
+SHP-51663,ORD-11663,FC-West-02,SwiftXpress,72,70.8,None
+SHP-51664,ORD-11664,FC-South-01,PrimeFleet,6,5.6,None
+SHP-51665,ORD-11665,FC-North-03,BlueLine,72,56.6,None
+SHP-51666,ORD-11666,FC-South-01,PrimeFleet,72,55.2,None
+SHP-51667,ORD-11667,FC-West-02,PrimeFleet,72,70.0,None
+SHP-51668,ORD-11668,FC-North-03,PrimeFleet,24,25.3,Hub Congestion
+SHP-51669,ORD-11669,FC-West-02,PrimeFleet,6,3.7,None
+SHP-51670,ORD-11670,FC-South-01,PrimeFleet,72,69.4,None
+SHP-51671,ORD-11671,FC-South-01,SwiftXpress,72,51.0,None
+SHP-51672,ORD-11672,FC-South-01,MetroCargo,72,49.6,None
+SHP-51673,ORD-11673,FC-Central-04,SwiftXpress,6,6.0,None
+SHP-51674,ORD-11674,FC-South-01,BlueLine,6,4.8,None
+SHP-51675,ORD-11675,FC-Central-04,SwiftXpress,6,5.3,None
+SHP-51676,ORD-11676,FC-South-01,BlueLine,72,59.7,None
+SHP-51677,ORD-11677,FC-South-01,MetroCargo,6,6.1,Weather/Traffic
+SHP-51678,ORD-11678,FC-West-02,PrimeFleet,6,5.4,None
+SHP-51679,ORD-11679,FC-South-01,MetroCargo,72,87.7,Weather/Traffic
+SHP-51680,ORD-11680,FC-North-03,SwiftXpress,6,7.8,Hub Congestion
+SHP-51681,ORD-11681,FC-Central-04,SwiftXpress,72,77.4,Address/Last-Mile
+SHP-51682,ORD-11682,FC-South-01,MetroCargo,24,18.3,None
+SHP-51683,ORD-11683,FC-North-03,MetroCargo,72,66.6,None
+SHP-51684,ORD-11684,FC-West-02,SwiftXpress,24,22.9,None
+SHP-51685,ORD-11685,FC-South-01,MetroCargo,72,58.3,None
+SHP-51686,ORD-11686,FC-South-01,BlueLine,72,64.9,None
+SHP-51687,ORD-11687,FC-Central-04,BlueLine,6,4.7,None
+SHP-51688,ORD-11688,FC-South-01,SwiftXpress,6,3.6,None
+SHP-51689,ORD-11689,FC-Central-04,SwiftXpress,24,17.7,None
+SHP-51690,ORD-11690,FC-West-02,MetroCargo,72,75.5,Hub Congestion
+SHP-51691,ORD-11691,FC-South-01,MetroCargo,72,78.8,Address/Last-Mile
+SHP-51692,ORD-11692,FC-West-02,PrimeFleet,24,18.7,None
+SHP-51693,ORD-11693,FC-North-03,BlueLine,24,20.7,None
+SHP-51694,ORD-11694,FC-North-03,SwiftXpress,6,5.9,None
+SHP-51695,ORD-11695,FC-West-02,SwiftXpress,72,54.0,None
+SHP-51696,ORD-11696,FC-Central-04,SwiftXpress,72,79.2,Hub Congestion
+SHP-51697,ORD-11697,FC-South-01,SwiftXpress,24,23.7,None
+SHP-51698,ORD-11698,FC-Central-04,PrimeFleet,24,17.5,None
+SHP-51699,ORD-11699,FC-North-03,BlueLine,6,4.6,None
+SHP-51700,ORD-11700,FC-North-03,PrimeFleet,24,27.0,Linehaul Delay
+SHP-51701,ORD-11701,FC-North-03,BlueLine,24,17.6,None
+SHP-51702,ORD-11702,FC-West-02,SwiftXpress,6,4.9,None
+SHP-51703,ORD-11703,FC-North-03,BlueLine,24,24.6,Linehaul Delay
+SHP-51704,ORD-11704,FC-West-02,SwiftXpress,24,23.0,None
+SHP-51705,ORD-11705,FC-West-02,PrimeFleet,24,21.5,None
+SHP-51706,ORD-11706,FC-West-02,BlueLine,24,28.3,Hub Congestion
+SHP-51707,ORD-11707,FC-South-01,MetroCargo,6,4.4,None
+SHP-51708,ORD-11708,FC-West-02,BlueLine,72,77.4,Address/Last-Mile
+SHP-51709,ORD-11709,FC-South-01,SwiftXpress,72,50.4,None
+SHP-51710,ORD-11710,FC-South-01,MetroCargo,24,23.9,None
+SHP-51711,ORD-11711,FC-West-02,SwiftXpress,6,7.0,Weather/Traffic
+SHP-51712,ORD-11712,FC-Central-04,MetroCargo,72,64.3,None
+SHP-51713,ORD-11713,FC-West-02,MetroCargo,72,76.6,Hub Congestion
+SHP-51714,ORD-11714,FC-North-03,BlueLine,6,6.8,Linehaul Delay
+SHP-51715,ORD-11715,FC-South-01,BlueLine,24,16.5,None
+SHP-51716,ORD-11716,FC-West-02,MetroCargo,6,6.3,Hub Congestion
+SHP-51717,ORD-11717,FC-South-01,MetroCargo,24,28.6,Linehaul Delay
+SHP-51718,ORD-11718,FC-South-01,MetroCargo,6,5.8,None
+SHP-51719,ORD-11719,FC-North-03,SwiftXpress,24,27.2,Linehaul Delay
+SHP-51720,ORD-11720,FC-North-03,BlueLine,72,48.9,None
+SHP-51721,ORD-11721,FC-South-01,SwiftXpress,24,18.4,None
+SHP-51722,ORD-11722,FC-West-02,BlueLine,24,16.0,None
+SHP-51723,ORD-11723,FC-Central-04,PrimeFleet,24,22.3,None
+SHP-51724,ORD-11724,FC-South-01,SwiftXpress,24,15.4,None
+SHP-51725,ORD-11725,FC-South-01,BlueLine,6,4.5,None
+SHP-51726,ORD-11726,FC-North-03,MetroCargo,6,5.3,None
+SHP-51727,ORD-11727,FC-South-01,MetroCargo,72,65.0,None
+SHP-51728,ORD-11728,FC-Central-04,BlueLine,6,5.8,None
+SHP-51729,ORD-11729,FC-North-03,MetroCargo,72,75.8,Weather/Traffic
+SHP-51730,ORD-11730,FC-West-02,MetroCargo,72,45.2,None
+SHP-51731,ORD-11731,FC-West-02,PrimeFleet,24,15.6,None
+SHP-51732,ORD-11732,FC-West-02,PrimeFleet,24,15.3,None
+SHP-51733,ORD-11733,FC-South-01,PrimeFleet,24,20.9,None
+SHP-51734,ORD-11734,FC-Central-04,SwiftXpress,72,45.0,None
+SHP-51735,ORD-11735,FC-North-03,PrimeFleet,72,77.7,Hub Congestion
+SHP-51736,ORD-11736,FC-South-01,PrimeFleet,72,53.4,None
+SHP-51737,ORD-11737,FC-West-02,PrimeFleet,6,7.2,Linehaul Delay
+SHP-51738,ORD-11738,FC-South-01,BlueLine,72,65.6,None
+SHP-51739,ORD-11739,FC-South-01,MetroCargo,24,21.3,None
+SHP-51740,ORD-11740,FC-North-03,BlueLine,24,26.4,Hub Congestion
+SHP-51741,ORD-11741,FC-North-03,PrimeFleet,6,6.3,Address/Last-Mile
+SHP-51742,ORD-11742,FC-West-02,SwiftXpress,6,5.9,None
+SHP-51743,ORD-11743,FC-South-01,BlueLine,72,86.4,Linehaul Delay
+SHP-51744,ORD-11744,FC-North-03,PrimeFleet,24,20.9,None
+SHP-51745,ORD-11745,FC-South-01,SwiftXpress,24,26.8,Address/Last-Mile
+SHP-51746,ORD-11746,FC-North-03,SwiftXpress,24,31.9,Linehaul Delay
+SHP-51747,ORD-11747,FC-West-02,SwiftXpress,72,81.9,Weather/Traffic
+SHP-51748,ORD-11748,FC-North-03,MetroCargo,72,55.1,None
+SHP-51749,ORD-11749,FC-Central-04,SwiftXpress,24,18.8,None
+SHP-51750,ORD-11750,FC-Central-04,PrimeFleet,6,6.2,Hub Congestion
+SHP-51751,ORD-11751,FC-Central-04,BlueLine,24,17.6,None
+SHP-51752,ORD-11752,FC-Central-04,BlueLine,72,53.7,None
+SHP-51753,ORD-11753,FC-North-03,PrimeFleet,24,19.1,None
+SHP-51754,ORD-11754,FC-Central-04,MetroCargo,24,24.8,Hub Congestion
+SHP-51755,ORD-11755,FC-Central-04,MetroCargo,24,28.1,Linehaul Delay
+SHP-51756,ORD-11756,FC-North-03,SwiftXpress,24,39.1,Address/Last-Mile
+SHP-51757,ORD-11757,FC-South-01,PrimeFleet,72,81.4,Linehaul Delay
+SHP-51758,ORD-11758,FC-South-01,SwiftXpress,24,22.8,None
+SHP-51759,ORD-11759,FC-North-03,SwiftXpress,6,6.1,Weather/Traffic
+SHP-51760,ORD-11760,FC-West-02,PrimeFleet,6,4.0,None
+SHP-51761,ORD-11761,FC-North-03,MetroCargo,24,22.9,None
+SHP-51762,ORD-11762,FC-South-01,MetroCargo,72,58.3,None
+SHP-51763,ORD-11763,FC-West-02,BlueLine,24,17.8,None
+SHP-51764,ORD-11764,FC-North-03,PrimeFleet,72,64.7,None
+SHP-51765,ORD-11765,FC-Central-04,SwiftXpress,72,74.0,Hub Congestion
+SHP-51766,ORD-11766,FC-South-01,PrimeFleet,6,5.1,None
+SHP-51767,ORD-11767,FC-Central-04,SwiftXpress,6,6.7,Hub Congestion
+SHP-51768,ORD-11768,FC-North-03,BlueLine,6,6.4,Hub Congestion
+SHP-51769,ORD-11769,FC-South-01,BlueLine,72,77.1,Hub Congestion
+SHP-51770,ORD-11770,FC-West-02,BlueLine,6,7.4,Hub Congestion
+SHP-51771,ORD-11771,FC-South-01,BlueLine,24,18.9,None
+SHP-51772,ORD-11772,FC-South-01,SwiftXpress,24,24.3,Address/Last-Mile
+SHP-51773,ORD-11773,FC-West-02,MetroCargo,72,82.7,Address/Last-Mile
+SHP-51774,ORD-11774,FC-South-01,SwiftXpress,6,5.8,None
+SHP-51775,ORD-11775,FC-South-01,BlueLine,24,26.6,Linehaul Delay
+SHP-51776,ORD-11776,FC-North-03,MetroCargo,24,20.8,None
+SHP-51777,ORD-11777,FC-West-02,PrimeFleet,24,23.5,None
+SHP-51778,ORD-11778,FC-North-03,SwiftXpress,72,71.9,None
+SHP-51779,ORD-11779,FC-South-01,PrimeFleet,6,7.4,Address/Last-Mile
+SHP-51780,ORD-11780,FC-North-03,BlueLine,72,80.2,Hub Congestion
+SHP-51781,ORD-11781,FC-Central-04,PrimeFleet,72,83.3,Address/Last-Mile
+SHP-51782,ORD-11782,FC-West-02,MetroCargo,24,25.1,Linehaul Delay
+SHP-51783,ORD-11783,FC-Central-04,MetroCargo,72,51.7,None
+SHP-51784,ORD-11784,FC-North-03,MetroCargo,24,14.8,None
+SHP-51785,ORD-11785,FC-North-03,SwiftXpress,6,10.9,Hub Congestion
+SHP-51786,ORD-11786,FC-North-03,PrimeFleet,72,61.4,None
+SHP-51787,ORD-11787,FC-South-01,PrimeFleet,24,18.4,None
+SHP-51788,ORD-11788,FC-South-01,PrimeFleet,24,23.0,None
+SHP-51789,ORD-11789,FC-South-01,BlueLine,24,20.9,None
+SHP-51790,ORD-11790,FC-South-01,SwiftXpress,72,73.3,Hub Congestion
+SHP-51791,ORD-11791,FC-South-01,SwiftXpress,24,21.8,None
+SHP-51792,ORD-11792,FC-Central-04,PrimeFleet,6,6.3,Hub Congestion
+SHP-51793,ORD-11793,FC-South-01,SwiftXpress,24,27.5,Weather/Traffic
+SHP-51794,ORD-11794,FC-Central-04,PrimeFleet,72,52.1,None
+SHP-51795,ORD-11795,FC-West-02,PrimeFleet,72,58.3,None
+SHP-51796,ORD-11796,FC-South-01,PrimeFleet,24,21.1,None
+SHP-51797,ORD-11797,FC-West-02,MetroCargo,72,87.7,Linehaul Delay
+SHP-51798,ORD-11798,FC-South-01,BlueLine,24,20.0,None
+SHP-51799,ORD-11799,FC-Central-04,SwiftXpress,24,20.2,None
+SHP-51800,ORD-11800,FC-North-03,BlueLine,72,73.4,Address/Last-Mile
+SHP-51801,ORD-11801,FC-South-01,MetroCargo,72,62.5,None
+SHP-51802,ORD-11802,FC-Central-04,SwiftXpress,72,87.2,Linehaul Delay
+SHP-51803,ORD-11803,FC-North-03,PrimeFleet,72,84.5,Weather/Traffic
+SHP-51804,ORD-11804,FC-South-01,BlueLine,6,5.6,None
+SHP-51805,ORD-11805,FC-North-03,MetroCargo,72,73.0,Linehaul Delay
+SHP-51806,ORD-11806,FC-North-03,SwiftXpress,24,24.0,None
+SHP-51807,ORD-11807,FC-South-01,SwiftXpress,6,6.3,Hub Congestion
+SHP-51808,ORD-11808,FC-North-03,BlueLine,6,6.3,Address/Last-Mile
+SHP-51809,ORD-11809,FC-South-01,BlueLine,24,19.9,None
+SHP-51810,ORD-11810,FC-West-02,SwiftXpress,24,17.7,None
+SHP-51811,ORD-11811,FC-South-01,SwiftXpress,24,28.5,Hub Congestion
+SHP-51812,ORD-11812,FC-Central-04,MetroCargo,6,5.2,None
+SHP-51813,ORD-11813,FC-North-03,PrimeFleet,24,24.5,Linehaul Delay
+SHP-51814,ORD-11814,FC-South-01,PrimeFleet,24,14.9,None
+SHP-51815,ORD-11815,FC-West-02,MetroCargo,24,20.8,None
+SHP-51816,ORD-11816,FC-South-01,SwiftXpress,24,27.0,Address/Last-Mile
+SHP-51817,ORD-11817,FC-North-03,BlueLine,72,61.0,None
+SHP-51818,ORD-11818,FC-South-01,BlueLine,72,71.0,None
+SHP-51819,ORD-11819,FC-North-03,SwiftXpress,72,83.2,Hub Congestion
+SHP-51820,ORD-11820,FC-Central-04,MetroCargo,24,20.8,None
+SHP-51821,ORD-11821,FC-North-03,SwiftXpress,72,135.7,Address/Last-Mile
+SHP-51822,ORD-11822,FC-South-01,BlueLine,6,5.8,None
+SHP-51823,ORD-11823,FC-West-02,SwiftXpress,6,7.1,Address/Last-Mile
+SHP-51824,ORD-11824,FC-West-02,SwiftXpress,24,28.3,Address/Last-Mile
+SHP-51825,ORD-11825,FC-North-03,MetroCargo,72,86.8,Hub Congestion
+SHP-51826,ORD-11826,FC-North-03,PrimeFleet,6,7.0,Hub Congestion
+SHP-51827,ORD-11827,FC-West-02,BlueLine,6,3.6,None
+SHP-51828,ORD-11828,FC-West-02,BlueLine,6,7.2,Address/Last-Mile
+SHP-51829,ORD-11829,FC-Central-04,SwiftXpress,72,49.4,None
+SHP-51830,ORD-11830,FC-South-01,BlueLine,24,15.0,None
+SHP-51831,ORD-11831,FC-West-02,BlueLine,24,15.2,None
+SHP-51832,ORD-11832,FC-North-03,PrimeFleet,24,19.7,None
+SHP-51833,ORD-11833,FC-South-01,BlueLine,24,23.9,None
+SHP-51834,ORD-11834,FC-North-03,BlueLine,72,61.7,None
+SHP-51835,ORD-11835,FC-North-03,MetroCargo,6,3.7,None
+SHP-51836,ORD-11836,FC-North-03,MetroCargo,72,65.1,None
+SHP-51837,ORD-11837,FC-South-01,MetroCargo,24,21.2,None
+SHP-51838,ORD-11838,FC-South-01,MetroCargo,72,78.1,Weather/Traffic
+SHP-51839,ORD-11839,FC-West-02,MetroCargo,6,4.7,None
+SHP-51840,ORD-11840,FC-South-01,PrimeFleet,24,17.7,None
+SHP-51841,ORD-11841,FC-Central-04,BlueLine,24,18.3,None
+SHP-51842,ORD-11842,FC-North-03,SwiftXpress,24,30.0,Hub Congestion
+SHP-51843,ORD-11843,FC-South-01,PrimeFleet,6,5.9,None
+SHP-51844,ORD-11844,FC-Central-04,SwiftXpress,72,64.9,None
+SHP-51845,ORD-11845,FC-North-03,MetroCargo,6,4.9,None
+SHP-51846,ORD-11846,FC-South-01,BlueLine,72,60.4,None
+SHP-51847,ORD-11847,FC-West-02,MetroCargo,72,60.3,None
+SHP-51848,ORD-11848,FC-South-01,PrimeFleet,24,29.4,Hub Congestion
+SHP-51849,ORD-11849,FC-Central-04,SwiftXpress,72,53.9,None
+SHP-51850,ORD-11850,FC-West-02,BlueLine,72,81.0,Linehaul Delay
+SHP-51851,ORD-11851,FC-Central-04,PrimeFleet,24,25.3,Linehaul Delay
+SHP-51852,ORD-11852,FC-West-02,PrimeFleet,72,43.3,None
+SHP-51853,ORD-11853,FC-Central-04,BlueLine,24,29.7,Linehaul Delay
+SHP-51854,ORD-11854,FC-South-01,BlueLine,24,26.0,Linehaul Delay
+SHP-51855,ORD-11855,FC-Central-04,PrimeFleet,72,74.7,Address/Last-Mile
+SHP-51856,ORD-11856,FC-Central-04,SwiftXpress,24,20.6,None
+SHP-51857,ORD-11857,FC-West-02,SwiftXpress,24,22.9,None
+SHP-51858,ORD-11858,FC-North-03,PrimeFleet,24,18.3,None
+SHP-51859,ORD-11859,FC-North-03,PrimeFleet,72,44.7,None
+SHP-51860,ORD-11860,FC-Central-04,MetroCargo,72,81.8,Hub Congestion
+SHP-51861,ORD-11861,FC-South-01,MetroCargo,24,28.2,Linehaul Delay
+SHP-51862,ORD-11862,FC-West-02,SwiftXpress,72,50.6,None
+SHP-51863,ORD-11863,FC-Central-04,MetroCargo,72,79.6,Address/Last-Mile
+SHP-51864,ORD-11864,FC-North-03,SwiftXpress,6,10.2,Linehaul Delay
+SHP-51865,ORD-11865,FC-West-02,BlueLine,6,4.3,None
+SHP-51866,ORD-11866,FC-North-03,MetroCargo,72,62.6,None
+SHP-51867,ORD-11867,FC-South-01,SwiftXpress,72,62.7,None
+SHP-51868,ORD-11868,FC-North-03,SwiftXpress,72,123.4,Address/Last-Mile
+SHP-51869,ORD-11869,FC-South-01,PrimeFleet,24,27.3,Address/Last-Mile
+SHP-51870,ORD-11870,FC-South-01,SwiftXpress,6,4.0,None
+SHP-51871,ORD-11871,FC-West-02,MetroCargo,24,23.1,None
+SHP-51872,ORD-11872,FC-West-02,PrimeFleet,6,6.5,Hub Congestion
+SHP-51873,ORD-11873,FC-West-02,PrimeFleet,24,26.5,Weather/Traffic
+SHP-51874,ORD-11874,FC-West-02,MetroCargo,72,49.9,None
+SHP-51875,ORD-11875,FC-West-02,BlueLine,6,5.6,None
+SHP-51876,ORD-11876,FC-South-01,MetroCargo,72,82.8,Hub Congestion
+SHP-51877,ORD-11877,FC-North-03,MetroCargo,24,19.3,None
+SHP-51878,ORD-11878,FC-West-02,PrimeFleet,24,20.9,None
+SHP-51879,ORD-11879,FC-West-02,MetroCargo,6,6.7,Address/Last-Mile
+SHP-51880,ORD-11880,FC-North-03,BlueLine,24,15.7,None
+SHP-51881,ORD-11881,FC-Central-04,BlueLine,6,6.9,Linehaul Delay
+SHP-51882,ORD-11882,FC-North-03,BlueLine,72,57.5,None
+SHP-51883,ORD-11883,FC-South-01,PrimeFleet,72,43.1,None
+SHP-51884,ORD-11884,FC-North-03,MetroCargo,24,18.0,None
+SHP-51885,ORD-11885,FC-Central-04,SwiftXpress,6,3.9,None
+SHP-51886,ORD-11886,FC-West-02,MetroCargo,72,47.3,None
+SHP-51887,ORD-11887,FC-Central-04,BlueLine,24,25.1,Address/Last-Mile
+SHP-51888,ORD-11888,FC-West-02,MetroCargo,6,4.4,None
+SHP-51889,ORD-11889,FC-West-02,PrimeFleet,24,28.8,Linehaul Delay
+SHP-51890,ORD-11890,FC-West-02,MetroCargo,72,67.0,None
+SHP-51891,ORD-11891,FC-North-03,PrimeFleet,6,5.4,None
+SHP-51892,ORD-11892,FC-South-01,SwiftXpress,6,5.3,None
+SHP-51893,ORD-11893,FC-South-01,SwiftXpress,72,75.2,Hub Congestion
+SHP-51894,ORD-11894,FC-South-01,PrimeFleet,6,5.3,None
+SHP-51895,ORD-11895,FC-South-01,MetroCargo,6,4.1,None
+SHP-51896,ORD-11896,FC-West-02,BlueLine,24,28.0,Linehaul Delay
+SHP-51897,ORD-11897,FC-West-02,PrimeFleet,72,62.9,None
+SHP-51898,ORD-11898,FC-South-01,MetroCargo,24,15.5,None
+SHP-51899,ORD-11899,FC-Central-04,MetroCargo,72,67.6,None
+SHP-51900,ORD-11900,FC-South-01,MetroCargo,72,73.1,Address/Last-Mile
+SHP-51901,ORD-11901,FC-West-02,BlueLine,6,4.7,None
+SHP-51902,ORD-11902,FC-South-01,BlueLine,72,80.2,Hub Congestion
+SHP-51903,ORD-11903,FC-South-01,BlueLine,24,24.7,Hub Congestion
+SHP-51904,ORD-11904,FC-South-01,PrimeFleet,24,24.4,Weather/Traffic
+SHP-51905,ORD-11905,FC-West-02,PrimeFleet,24,20.9,None
+SHP-51906,ORD-11906,FC-North-03,BlueLine,24,29.2,Hub Congestion
+SHP-51907,ORD-11907,FC-South-01,PrimeFleet,6,4.6,None
+SHP-51908,ORD-11908,FC-West-02,BlueLine,6,5.8,None
+SHP-51909,ORD-11909,FC-South-01,PrimeFleet,24,19.1,None
+SHP-51910,ORD-11910,FC-North-03,MetroCargo,72,77.6,Hub Congestion
+SHP-51911,ORD-11911,FC-North-03,BlueLine,24,15.1,None
+SHP-51912,ORD-11912,FC-South-01,PrimeFleet,72,45.2,None
+SHP-51913,ORD-11913,FC-West-02,MetroCargo,24,26.9,Linehaul Delay
+SHP-51914,ORD-11914,FC-Central-04,MetroCargo,24,21.1,None
+SHP-51915,ORD-11915,FC-West-02,PrimeFleet,6,4.9,None
+SHP-51916,ORD-11916,FC-West-02,MetroCargo,6,5.9,None
+SHP-51917,ORD-11917,FC-West-02,SwiftXpress,24,25.2,Hub Congestion
+SHP-51918,ORD-11918,FC-West-02,BlueLine,72,52.4,None
+SHP-51919,ORD-11919,FC-Central-04,BlueLine,72,51.7,None
+SHP-51920,ORD-11920,FC-Central-04,MetroCargo,72,87.5,Linehaul Delay
+SHP-51921,ORD-11921,FC-North-03,PrimeFleet,6,5.9,None
+SHP-51922,ORD-11922,FC-West-02,SwiftXpress,72,61.1,None
+SHP-51923,ORD-11923,FC-West-02,PrimeFleet,24,26.7,Hub Congestion
+SHP-51924,ORD-11924,FC-West-02,BlueLine,6,5.6,None
+SHP-51925,ORD-11925,FC-Central-04,MetroCargo,72,54.3,None
+SHP-51926,ORD-11926,FC-North-03,SwiftXpress,24,27.7,Address/Last-Mile
+SHP-51927,ORD-11927,FC-West-02,MetroCargo,6,5.1,None
+SHP-51928,ORD-11928,FC-South-01,SwiftXpress,24,27.6,Linehaul Delay
+SHP-51929,ORD-11929,FC-West-02,MetroCargo,24,15.3,None
+SHP-51930,ORD-11930,FC-Central-04,PrimeFleet,72,53.2,None
+SHP-51931,ORD-11931,FC-West-02,BlueLine,24,28.2,Hub Congestion
+SHP-51932,ORD-11932,FC-South-01,MetroCargo,72,48.7,None
+SHP-51933,ORD-11933,FC-South-01,MetroCargo,6,6.0,None
+SHP-51934,ORD-11934,FC-West-02,SwiftXpress,24,17.7,None
+SHP-51935,ORD-11935,FC-Central-04,PrimeFleet,24,23.7,None
+SHP-51936,ORD-11936,FC-Central-04,PrimeFleet,24,20.3,None
+SHP-51937,ORD-11937,FC-Central-04,SwiftXpress,24,15.9,None
+SHP-51938,ORD-11938,FC-North-03,PrimeFleet,72,70.1,None
+SHP-51939,ORD-11939,FC-West-02,BlueLine,72,74.7,Hub Congestion
+SHP-51940,ORD-11940,FC-West-02,MetroCargo,72,74.6,Hub Congestion
+SHP-51941,ORD-11941,FC-West-02,SwiftXpress,72,72.6,Linehaul Delay
+SHP-51942,ORD-11942,FC-North-03,PrimeFleet,72,66.3,None
+SHP-51943,ORD-11943,FC-West-02,BlueLine,24,22.4,None
+SHP-51944,ORD-11944,FC-North-03,BlueLine,72,72.5,Weather/Traffic
+SHP-51945,ORD-11945,FC-South-01,PrimeFleet,24,25.0,Linehaul Delay
+SHP-51946,ORD-11946,FC-South-01,PrimeFleet,24,24.5,Address/Last-Mile
+SHP-51947,ORD-11947,FC-North-03,SwiftXpress,24,36.9,Hub Congestion
+SHP-51948,ORD-11948,FC-Central-04,PrimeFleet,24,16.8,None
+SHP-51949,ORD-11949,FC-West-02,SwiftXpress,24,17.6,None
+SHP-51950,ORD-11950,FC-South-01,MetroCargo,72,55.1,None
+SHP-51951,ORD-11951,FC-Central-04,BlueLine,24,28.6,Weather/Traffic
+SHP-51952,ORD-11952,FC-North-03,SwiftXpress,6,10.3,Hub Congestion
+SHP-51953,ORD-11953,FC-West-02,BlueLine,24,22.9,None
+SHP-51954,ORD-11954,FC-West-02,MetroCargo,6,4.6,None
+SHP-51955,ORD-11955,FC-West-02,PrimeFleet,6,4.0,None
+SHP-51956,ORD-11956,FC-West-02,SwiftXpress,6,7.1,Linehaul Delay
+SHP-51957,ORD-11957,FC-Central-04,PrimeFleet,24,28.1,Address/Last-Mile
+SHP-51958,ORD-11958,FC-South-01,BlueLine,24,16.1,None
+SHP-51959,ORD-11959,FC-South-01,SwiftXpress,72,80.0,Linehaul Delay
+SHP-51960,ORD-11960,FC-South-01,MetroCargo,72,63.8,None
+SHP-51961,ORD-11961,FC-South-01,MetroCargo,24,19.4,None
+SHP-51962,ORD-11962,FC-South-01,PrimeFleet,24,25.8,Hub Congestion
+SHP-51963,ORD-11963,FC-South-01,MetroCargo,24,23.8,None
+SHP-51964,ORD-11964,FC-South-01,MetroCargo,72,79.2,Linehaul Delay
+SHP-51965,ORD-11965,FC-South-01,PrimeFleet,6,3.9,None
+SHP-51966,ORD-11966,FC-West-02,PrimeFleet,6,4.8,None
+SHP-51967,ORD-11967,FC-South-01,SwiftXpress,72,57.9,None
+SHP-51968,ORD-11968,FC-North-03,SwiftXpress,24,30.7,Hub Congestion
+SHP-51969,ORD-11969,FC-West-02,PrimeFleet,6,5.5,None
+SHP-51970,ORD-11970,FC-South-01,BlueLine,6,4.7,None
+SHP-51971,ORD-11971,FC-West-02,BlueLine,72,63.7,None
+SHP-51972,ORD-11972,FC-Central-04,SwiftXpress,72,60.1,None
+SHP-51973,ORD-11973,FC-Central-04,SwiftXpress,72,77.2,Address/Last-Mile
+SHP-51974,ORD-11974,FC-South-01,PrimeFleet,24,23.7,None
+SHP-51975,ORD-11975,FC-North-03,BlueLine,24,24.5,Address/Last-Mile
+SHP-51976,ORD-11976,FC-West-02,PrimeFleet,72,52.8,None
+SHP-51977,ORD-11977,FC-South-01,SwiftXpress,72,58.1,None
+SHP-51978,ORD-11978,FC-South-01,MetroCargo,6,3.7,None
+SHP-51979,ORD-11979,FC-West-02,MetroCargo,72,48.1,None
+SHP-51980,ORD-11980,FC-West-02,MetroCargo,6,4.6,None
+SHP-51981,ORD-11981,FC-North-03,PrimeFleet,6,3.8,None
+SHP-51982,ORD-11982,FC-North-03,BlueLine,72,71.0,None
+SHP-51983,ORD-11983,FC-South-01,SwiftXpress,24,29.8,Address/Last-Mile
+SHP-51984,ORD-11984,FC-West-02,BlueLine,72,47.7,None
+SHP-51985,ORD-11985,FC-South-01,BlueLine,6,6.8,Weather/Traffic
+SHP-51986,ORD-11986,FC-West-02,SwiftXpress,24,16.2,None
+SHP-51987,ORD-11987,FC-Central-04,BlueLine,72,74.1,Weather/Traffic
+SHP-51988,ORD-11988,FC-North-03,MetroCargo,72,72.9,Weather/Traffic
+SHP-51989,ORD-11989,FC-Central-04,SwiftXpress,6,7.1,Linehaul Delay
+SHP-51990,ORD-11990,FC-North-03,MetroCargo,24,16.1,None
+SHP-51991,ORD-11991,FC-West-02,PrimeFleet,24,19.2,None
+SHP-51992,ORD-11992,FC-West-02,MetroCargo,6,3.9,None
+SHP-51993,ORD-11993,FC-West-02,PrimeFleet,72,61.9,None
+SHP-51994,ORD-11994,FC-West-02,PrimeFleet,72,85.3,Hub Congestion
+SHP-51995,ORD-11995,FC-North-03,SwiftXpress,6,10.4,Hub Congestion
+SHP-51996,ORD-11996,FC-West-02,MetroCargo,6,6.4,Hub Congestion
+SHP-51997,ORD-11997,FC-South-01,MetroCargo,6,5.6,None
+SHP-51998,ORD-11998,FC-North-03,MetroCargo,72,84.0,Address/Last-Mile
+SHP-51999,ORD-11999,FC-Central-04,SwiftXpress,6,5.3,None
+SHP-52000,ORD-12000,FC-West-02,PrimeFleet,24,16.7,None
+SHP-52001,ORD-12001,FC-North-03,PrimeFleet,24,27.3,Address/Last-Mile
+SHP-52002,ORD-12002,FC-South-01,PrimeFleet,24,18.7,None
+SHP-52003,ORD-12003,FC-West-02,SwiftXpress,6,3.8,None
+SHP-52004,ORD-12004,FC-South-01,SwiftXpress,6,4.1,None
+SHP-52005,ORD-12005,FC-South-01,BlueLine,72,71.3,None
+SHP-52006,ORD-12006,FC-North-03,MetroCargo,72,71.2,None
+SHP-52007,ORD-12007,FC-South-01,PrimeFleet,72,55.1,None
+SHP-52008,ORD-12008,FC-North-03,BlueLine,6,6.4,Hub Congestion
+SHP-52009,ORD-12009,FC-Central-04,BlueLine,24,26.3,Linehaul Delay
+SHP-52010,ORD-12010,FC-South-01,MetroCargo,24,28.6,Address/Last-Mile
+SHP-52011,ORD-12011,FC-North-03,SwiftXpress,24,36.9,Linehaul Delay
+SHP-52012,ORD-12012,FC-West-02,BlueLine,72,79.2,Linehaul Delay
+SHP-52013,ORD-12013,FC-South-01,SwiftXpress,24,26.0,Hub Congestion
+SHP-52014,ORD-12014,FC-North-03,SwiftXpress,6,7.2,Weather/Traffic
+SHP-52015,ORD-12015,FC-North-03,MetroCargo,72,57.4,None
+SHP-52016,ORD-12016,FC-West-02,BlueLine,72,65.2,None
+SHP-52017,ORD-12017,FC-Central-04,PrimeFleet,6,3.7,None
+SHP-52018,ORD-12018,FC-West-02,BlueLine,24,18.9,None
+SHP-52019,ORD-12019,FC-Central-04,PrimeFleet,24,21.7,None
+SHP-52020,ORD-12020,FC-West-02,PrimeFleet,24,16.0,None
+SHP-52021,ORD-12021,FC-South-01,SwiftXpress,6,4.1,None
+SHP-52022,ORD-12022,FC-West-02,PrimeFleet,24,21.5,None
+SHP-52023,ORD-12023,FC-South-01,MetroCargo,72,76.9,Hub Congestion
+SHP-52024,ORD-12024,FC-West-02,BlueLine,24,27.2,Linehaul Delay
+SHP-52025,ORD-12025,FC-North-03,SwiftXpress,6,9.0,Hub Congestion
+SHP-52026,ORD-12026,FC-West-02,SwiftXpress,24,21.7,None
+SHP-52027,ORD-12027,FC-South-01,PrimeFleet,24,20.3,None
+SHP-52028,ORD-12028,FC-West-02,SwiftXpress,72,52.0,None
+SHP-52029,ORD-12029,FC-South-01,MetroCargo,24,16.6,None
+SHP-52030,ORD-12030,FC-North-03,MetroCargo,6,6.6,Linehaul Delay
+SHP-52031,ORD-12031,FC-North-03,SwiftXpress,6,8.5,Hub Congestion
+SHP-52032,ORD-12032,FC-Central-04,SwiftXpress,72,79.7,Address/Last-Mile
+SHP-52033,ORD-12033,FC-South-01,MetroCargo,24,25.2,Linehaul Delay
+SHP-52034,ORD-12034,FC-West-02,PrimeFleet,72,52.0,None
+SHP-52035,ORD-12035,FC-West-02,SwiftXpress,6,5.6,None
+SHP-52036,ORD-12036,FC-Central-04,PrimeFleet,24,21.2,None
+SHP-52037,ORD-12037,FC-North-03,SwiftXpress,24,32.9,Linehaul Delay
+SHP-52038,ORD-12038,FC-South-01,MetroCargo,72,68.2,None
+SHP-52039,ORD-12039,FC-West-02,SwiftXpress,72,88.6,Address/Last-Mile
+SHP-52040,ORD-12040,FC-North-03,SwiftXpress,6,10.6,Address/Last-Mile
+SHP-52041,ORD-12041,FC-North-03,SwiftXpress,24,44.6,Hub Congestion
+SHP-52042,ORD-12042,FC-Central-04,MetroCargo,6,3.7,None
+SHP-52043,ORD-12043,FC-South-01,MetroCargo,24,16.5,None
+SHP-52044,ORD-12044,FC-Central-04,MetroCargo,24,15.7,None
+SHP-52045,ORD-12045,FC-South-01,BlueLine,72,55.3,None
+SHP-52046,ORD-12046,FC-Central-04,BlueLine,72,63.5,None
+SHP-52047,ORD-12047,FC-Central-04,BlueLine,24,24.3,Linehaul Delay
+SHP-52048,ORD-12048,FC-North-03,BlueLine,24,22.1,None
+SHP-52049,ORD-12049,FC-North-03,MetroCargo,72,84.9,Hub Congestion
+SHP-52050,ORD-12050,FC-South-01,SwiftXpress,72,86.6,Hub Congestion
+SHP-52051,ORD-12051,FC-South-01,MetroCargo,6,4.2,None
+SHP-52052,ORD-12052,FC-South-01,BlueLine,24,27.5,Hub Congestion
+SHP-52053,ORD-12053,FC-South-01,PrimeFleet,24,21.8,None
+SHP-52054,ORD-12054,FC-West-02,PrimeFleet,6,5.3,None
+SHP-52055,ORD-12055,FC-South-01,MetroCargo,6,6.6,Linehaul Delay
+SHP-52056,ORD-12056,FC-Central-04,SwiftXpress,6,3.9,None
+SHP-52057,ORD-12057,FC-West-02,BlueLine,24,28.0,Hub Congestion
+SHP-52058,ORD-12058,FC-North-03,SwiftXpress,24,39.0,Hub Congestion
+SHP-52059,ORD-12059,FC-North-03,SwiftXpress,6,11.0,Hub Congestion
+SHP-52060,ORD-12060,FC-South-01,SwiftXpress,6,7.4,Linehaul Delay
+SHP-52061,ORD-12061,FC-South-01,BlueLine,72,67.1,None
+SHP-52062,ORD-12062,FC-West-02,MetroCargo,72,47.4,None
+SHP-52063,ORD-12063,FC-North-03,BlueLine,24,16.9,None
+SHP-52064,ORD-12064,FC-West-02,BlueLine,24,19.4,None
+SHP-52065,ORD-12065,FC-South-01,MetroCargo,72,47.9,None
+SHP-52066,ORD-12066,FC-North-03,MetroCargo,6,6.7,Weather/Traffic
+SHP-52067,ORD-12067,FC-South-01,MetroCargo,6,4.7,None
+SHP-52068,ORD-12068,FC-North-03,PrimeFleet,24,29.4,Linehaul Delay
+SHP-52069,ORD-12069,FC-West-02,PrimeFleet,6,6.3,Weather/Traffic
+SHP-52070,ORD-12070,FC-North-03,MetroCargo,24,17.0,None
+SHP-52071,ORD-12071,FC-Central-04,SwiftXpress,72,65.1,None
+SHP-52072,ORD-12072,FC-North-03,PrimeFleet,24,21.6,None
+SHP-52073,ORD-12073,FC-West-02,BlueLine,24,22.0,None
+SHP-52074,ORD-12074,FC-South-01,BlueLine,72,67.9,None
+SHP-52075,ORD-12075,FC-North-03,PrimeFleet,6,3.7,None
+SHP-52076,ORD-12076,FC-West-02,BlueLine,6,6.2,Hub Congestion
+SHP-52077,ORD-12077,FC-South-01,MetroCargo,24,21.9,None
+SHP-52078,ORD-12078,FC-North-03,BlueLine,24,26.6,Hub Congestion
+SHP-52079,ORD-12079,FC-South-01,PrimeFleet,6,6.7,Linehaul Delay
+SHP-52080,ORD-12080,FC-South-01,SwiftXpress,24,17.9,None
+SHP-52081,ORD-12081,FC-Central-04,BlueLine,24,15.1,None
+SHP-52082,ORD-12082,FC-West-02,BlueLine,72,75.7,Linehaul Delay
+SHP-52083,ORD-12083,FC-South-01,SwiftXpress,24,29.5,Hub Congestion
+SHP-52084,ORD-12084,FC-North-03,PrimeFleet,24,21.3,None
+SHP-52085,ORD-12085,FC-Central-04,SwiftXpress,6,4.6,None
+SHP-52086,ORD-12086,FC-South-01,BlueLine,24,16.8,None
+SHP-52087,ORD-12087,FC-North-03,PrimeFleet,6,4.7,None
+SHP-52088,ORD-12088,FC-North-03,MetroCargo,72,58.3,None
+SHP-52089,ORD-12089,FC-South-01,PrimeFleet,24,20.9,None
+SHP-52090,ORD-12090,FC-West-02,PrimeFleet,24,24.5,Weather/Traffic
+SHP-52091,ORD-12091,FC-South-01,MetroCargo,72,55.7,None
+SHP-52092,ORD-12092,FC-North-03,PrimeFleet,24,15.1,None
+SHP-52093,ORD-12093,FC-North-03,BlueLine,24,20.1,None
+SHP-52094,ORD-12094,FC-South-01,BlueLine,72,82.7,Hub Congestion
+SHP-52095,ORD-12095,FC-North-03,BlueLine,72,66.2,None
+SHP-52096,ORD-12096,FC-North-03,BlueLine,72,87.8,Hub Congestion
+SHP-52097,ORD-12097,FC-West-02,MetroCargo,6,5.5,None
+SHP-52098,ORD-12098,FC-North-03,BlueLine,24,18.6,None
+SHP-52099,ORD-12099,FC-South-01,PrimeFleet,72,52.0,None
+SHP-52100,ORD-12100,FC-Central-04,SwiftXpress,6,6.3,Weather/Traffic
+SHP-52101,ORD-12101,FC-West-02,MetroCargo,6,5.7,None
+SHP-52102,ORD-12102,FC-North-03,MetroCargo,72,71.1,None
+SHP-52103,ORD-12103,FC-North-03,SwiftXpress,6,10.3,Linehaul Delay
+SHP-52104,ORD-12104,FC-West-02,BlueLine,72,76.7,Address/Last-Mile
+SHP-52105,ORD-12105,FC-Central-04,BlueLine,24,15.0,None
+SHP-52106,ORD-12106,FC-North-03,PrimeFleet,24,26.8,Address/Last-Mile
+SHP-52107,ORD-12107,FC-Central-04,BlueLine,6,5.6,None
+SHP-52108,ORD-12108,FC-West-02,BlueLine,72,61.2,None
+SHP-52109,ORD-12109,FC-South-01,PrimeFleet,24,22.7,None
+SHP-52110,ORD-12110,FC-Central-04,BlueLine,24,23.8,None
+SHP-52111,ORD-12111,FC-North-03,SwiftXpress,72,78.8,Linehaul Delay
+SHP-52112,ORD-12112,FC-North-03,BlueLine,72,62.4,None
+SHP-52113,ORD-12113,FC-Central-04,SwiftXpress,72,58.6,None
+SHP-52114,ORD-12114,FC-South-01,SwiftXpress,24,19.8,None
+SHP-52115,ORD-12115,FC-West-02,SwiftXpress,24,15.8,None
+SHP-52116,ORD-12116,FC-South-01,BlueLine,72,50.5,None
+SHP-52117,ORD-12117,FC-North-03,BlueLine,24,16.9,None
+SHP-52118,ORD-12118,FC-North-03,MetroCargo,24,20.1,None
+SHP-52119,ORD-12119,FC-Central-04,PrimeFleet,6,7.0,Address/Last-Mile
+SHP-52120,ORD-12120,FC-West-02,PrimeFleet,72,52.6,None
+SHP-52121,ORD-12121,FC-North-03,MetroCargo,24,20.8,None
+SHP-52122,ORD-12122,FC-Central-04,SwiftXpress,72,57.5,None
+SHP-52123,ORD-12123,FC-North-03,PrimeFleet,24,26.5,Address/Last-Mile
+SHP-52124,ORD-12124,FC-South-01,MetroCargo,6,3.8,None
+SHP-52125,ORD-12125,FC-North-03,SwiftXpress,24,27.4,Hub Congestion
+SHP-52126,ORD-12126,FC-Central-04,MetroCargo,6,4.4,None
+SHP-52127,ORD-12127,FC-Central-04,BlueLine,24,29.7,Address/Last-Mile
+SHP-52128,ORD-12128,FC-North-03,BlueLine,24,23.2,None
+SHP-52129,ORD-12129,FC-Central-04,SwiftXpress,24,16.5,None
+SHP-52130,ORD-12130,FC-South-01,SwiftXpress,72,55.7,None
+SHP-52131,ORD-12131,FC-South-01,BlueLine,72,50.8,None
+SHP-52132,ORD-12132,FC-Central-04,PrimeFleet,72,48.8,None
+SHP-52133,ORD-12133,FC-South-01,PrimeFleet,6,6.7,Linehaul Delay
+SHP-52134,ORD-12134,FC-South-01,BlueLine,6,5.5,None
+SHP-52135,ORD-12135,FC-West-02,PrimeFleet,24,24.1,Hub Congestion
+SHP-52136,ORD-12136,FC-West-02,BlueLine,72,58.4,None
+SHP-52137,ORD-12137,FC-North-03,MetroCargo,72,68.7,None
+SHP-52138,ORD-12138,FC-South-01,MetroCargo,72,55.0,None
+SHP-52139,ORD-12139,FC-Central-04,MetroCargo,24,19.1,None
+SHP-52140,ORD-12140,FC-Central-04,PrimeFleet,24,24.4,Address/Last-Mile
+SHP-52141,ORD-12141,FC-West-02,MetroCargo,24,16.7,None
+SHP-52142,ORD-12142,FC-West-02,SwiftXpress,6,6.0,None
+SHP-52143,ORD-12143,FC-North-03,SwiftXpress,6,10.8,Linehaul Delay
+SHP-52144,ORD-12144,FC-North-03,MetroCargo,72,48.6,None
+SHP-52145,ORD-12145,FC-West-02,SwiftXpress,6,7.1,Address/Last-Mile
+SHP-52146,ORD-12146,FC-West-02,MetroCargo,6,3.9,None
+SHP-52147,ORD-12147,FC-West-02,MetroCargo,6,4.9,None
+SHP-52148,ORD-12148,FC-South-01,BlueLine,72,71.4,None
+SHP-52149,ORD-12149,FC-West-02,MetroCargo,24,23.0,None
+SHP-52150,ORD-12150,FC-North-03,SwiftXpress,72,74.9,Hub Congestion
+SHP-52151,ORD-12151,FC-North-03,PrimeFleet,72,80.1,Hub Congestion
+SHP-52152,ORD-12152,FC-North-03,MetroCargo,24,29.4,Address/Last-Mile
+SHP-52153,ORD-12153,FC-West-02,BlueLine,24,17.2,None
+SHP-52154,ORD-12154,FC-North-03,SwiftXpress,6,11.1,Hub Congestion
+SHP-52155,ORD-12155,FC-South-01,BlueLine,6,5.7,None
+SHP-52156,ORD-12156,FC-West-02,MetroCargo,72,86.5,Linehaul Delay
+SHP-52157,ORD-12157,FC-North-03,MetroCargo,72,51.2,None
+SHP-52158,ORD-12158,FC-North-03,MetroCargo,24,26.6,Linehaul Delay
+SHP-52159,ORD-12159,FC-West-02,MetroCargo,24,15.3,None
+SHP-52160,ORD-12160,FC-North-03,SwiftXpress,24,44.1,Address/Last-Mile
+SHP-52161,ORD-12161,FC-Central-04,PrimeFleet,6,6.2,Weather/Traffic
+SHP-52162,ORD-12162,FC-West-02,MetroCargo,6,5.0,None
+SHP-52163,ORD-12163,FC-North-03,BlueLine,6,4.3,None
+SHP-52164,ORD-12164,FC-Central-04,SwiftXpress,24,27.0,Weather/Traffic
+SHP-52165,ORD-12165,FC-North-03,SwiftXpress,72,111.9,Hub Congestion
+SHP-52166,ORD-12166,FC-West-02,SwiftXpress,24,19.9,None
+SHP-52167,ORD-12167,FC-South-01,BlueLine,6,5.3,None
+SHP-52168,ORD-12168,FC-West-02,PrimeFleet,24,27.1,Address/Last-Mile
+SHP-52169,ORD-12169,FC-West-02,BlueLine,72,58.8,None
+SHP-52170,ORD-12170,FC-North-03,BlueLine,6,3.9,None
+SHP-52171,ORD-12171,FC-West-02,BlueLine,6,7.1,Hub Congestion
+SHP-52172,ORD-12172,FC-Central-04,MetroCargo,24,20.3,None
+SHP-52173,ORD-12173,FC-South-01,MetroCargo,72,59.2,None
+SHP-52174,ORD-12174,FC-North-03,BlueLine,24,17.5,None
+SHP-52175,ORD-12175,FC-West-02,BlueLine,72,84.7,Linehaul Delay
+SHP-52176,ORD-12176,FC-West-02,MetroCargo,72,53.1,None
+SHP-52177,ORD-12177,FC-North-03,MetroCargo,72,72.6,Hub Congestion
+SHP-52178,ORD-12178,FC-South-01,PrimeFleet,24,28.0,Linehaul Delay
+SHP-52179,ORD-12179,FC-South-01,BlueLine,24,14.9,None
+SHP-52180,ORD-12180,FC-West-02,SwiftXpress,6,6.8,Hub Congestion
+SHP-52181,ORD-12181,FC-West-02,PrimeFleet,72,62.1,None
+SHP-52182,ORD-12182,FC-North-03,SwiftXpress,24,38.6,Address/Last-Mile
+SHP-52183,ORD-12183,FC-Central-04,PrimeFleet,6,5.0,None
+SHP-52184,ORD-12184,FC-South-01,BlueLine,72,75.3,Hub Congestion
+SHP-52185,ORD-12185,FC-West-02,SwiftXpress,24,18.3,None
+SHP-52186,ORD-12186,FC-North-03,MetroCargo,24,14.7,None
+SHP-52187,ORD-12187,FC-Central-04,PrimeFleet,24,29.0,Hub Congestion
+SHP-52188,ORD-12188,FC-Central-04,SwiftXpress,24,14.6,None
+SHP-52189,ORD-12189,FC-North-03,PrimeFleet,72,81.3,Hub Congestion
+SHP-52190,ORD-12190,FC-West-02,BlueLine,24,17.0,None
+SHP-52191,ORD-12191,FC-South-01,SwiftXpress,24,20.4,None
+SHP-52192,ORD-12192,FC-West-02,SwiftXpress,24,27.1,Hub Congestion
+SHP-52193,ORD-12193,FC-West-02,SwiftXpress,72,52.6,None
+SHP-52194,ORD-12194,FC-North-03,PrimeFleet,72,83.2,Hub Congestion
+SHP-52195,ORD-12195,FC-North-03,MetroCargo,24,22.0,None
+SHP-52196,ORD-12196,FC-North-03,MetroCargo,24,20.0,None
+SHP-52197,ORD-12197,FC-West-02,MetroCargo,6,6.1,Hub Congestion
+SHP-52198,ORD-12198,FC-North-03,BlueLine,72,58.9,None
+SHP-52199,ORD-12199,FC-South-01,SwiftXpress,24,19.7,None
+SHP-52200,ORD-12200,FC-South-01,MetroCargo,72,77.1,Hub Congestion
+SHP-52201,ORD-12201,FC-South-01,MetroCargo,6,4.8,None
+SHP-52202,ORD-12202,FC-Central-04,SwiftXpress,6,4.4,None
+SHP-52203,ORD-12203,FC-South-01,BlueLine,24,26.8,Address/Last-Mile
+SHP-52204,ORD-12204,FC-North-03,PrimeFleet,72,80.4,Address/Last-Mile
+SHP-52205,ORD-12205,FC-South-01,PrimeFleet,24,22.0,None
+SHP-52206,ORD-12206,FC-West-02,PrimeFleet,72,67.5,None
+SHP-52207,ORD-12207,FC-Central-04,SwiftXpress,24,25.1,Linehaul Delay
+SHP-52208,ORD-12208,FC-West-02,BlueLine,24,22.2,None
+SHP-52209,ORD-12209,FC-South-01,SwiftXpress,6,5.2,None
+SHP-52210,ORD-12210,FC-South-01,PrimeFleet,72,89.2,Linehaul Delay
+SHP-52211,ORD-12211,FC-Central-04,MetroCargo,6,4.2,None
+SHP-52212,ORD-12212,FC-West-02,MetroCargo,72,70.5,None
+SHP-52213,ORD-12213,FC-West-02,MetroCargo,72,84.1,Linehaul Delay
+SHP-52214,ORD-12214,FC-West-02,PrimeFleet,72,74.9,Address/Last-Mile
+SHP-52215,ORD-12215,FC-West-02,BlueLine,24,28.0,Weather/Traffic
+SHP-52216,ORD-12216,FC-South-01,PrimeFleet,72,58.7,None
+SHP-52217,ORD-12217,FC-North-03,SwiftXpress,72,87.7,Hub Congestion
+SHP-52218,ORD-12218,FC-North-03,BlueLine,6,6.9,Weather/Traffic
+SHP-52219,ORD-12219,FC-South-01,MetroCargo,24,20.4,None
+SHP-52220,ORD-12220,FC-North-03,BlueLine,6,6.3,Address/Last-Mile
+SHP-52221,ORD-12221,FC-Central-04,BlueLine,24,16.6,None
+SHP-52222,ORD-12222,FC-Central-04,PrimeFleet,6,6.5,Linehaul Delay
+SHP-52223,ORD-12223,FC-South-01,BlueLine,6,5.7,None
+SHP-52224,ORD-12224,FC-South-01,PrimeFleet,24,18.5,None
+SHP-52225,ORD-12225,FC-Central-04,SwiftXpress,24,22.0,None
+SHP-52226,ORD-12226,FC-South-01,BlueLine,24,25.1,Hub Congestion
+SHP-52227,ORD-12227,FC-South-01,BlueLine,6,3.6,None
+SHP-52228,ORD-12228,FC-Central-04,BlueLine,24,24.2,Linehaul Delay
+SHP-52229,ORD-12229,FC-West-02,MetroCargo,6,5.7,None
+SHP-52230,ORD-12230,FC-West-02,PrimeFleet,24,17.8,None
+SHP-52231,ORD-12231,FC-West-02,PrimeFleet,24,26.0,Weather/Traffic
+SHP-52232,ORD-12232,FC-North-03,MetroCargo,24,19.0,None
+SHP-52233,ORD-12233,FC-West-02,PrimeFleet,72,55.9,None
+SHP-52234,ORD-12234,FC-Central-04,SwiftXpress,24,21.6,None
+SHP-52235,ORD-12235,FC-North-03,MetroCargo,72,74.4,Linehaul Delay
+SHP-52236,ORD-12236,FC-West-02,PrimeFleet,24,28.7,Weather/Traffic
+SHP-52237,ORD-12237,FC-West-02,SwiftXpress,24,16.5,None
+SHP-52238,ORD-12238,FC-South-01,PrimeFleet,24,20.5,None
+SHP-52239,ORD-12239,FC-North-03,MetroCargo,6,3.8,None
+SHP-52240,ORD-12240,FC-West-02,PrimeFleet,72,78.2,Address/Last-Mile
+SHP-52241,ORD-12241,FC-Central-04,SwiftXpress,24,21.3,None
+SHP-52242,ORD-12242,FC-West-02,SwiftXpress,24,25.3,Hub Congestion
+SHP-52243,ORD-12243,FC-West-02,SwiftXpress,6,4.8,None
+SHP-52244,ORD-12244,FC-West-02,PrimeFleet,6,6.9,Address/Last-Mile
+SHP-52245,ORD-12245,FC-North-03,MetroCargo,72,67.9,None
+SHP-52246,ORD-12246,FC-West-02,PrimeFleet,72,86.8,Address/Last-Mile
+SHP-52247,ORD-12247,FC-South-01,BlueLine,6,3.9,None
+SHP-52248,ORD-12248,FC-Central-04,MetroCargo,24,22.3,None
+SHP-52249,ORD-12249,FC-West-02,BlueLine,24,26.2,Hub Congestion
+SHP-52250,ORD-12250,FC-West-02,PrimeFleet,72,70.9,None
+SHP-52251,ORD-12251,FC-North-03,MetroCargo,6,3.7,None
+SHP-52252,ORD-12252,FC-North-03,BlueLine,6,7.3,Hub Congestion
+SHP-52253,ORD-12253,FC-South-01,PrimeFleet,72,56.9,None
+SHP-52254,ORD-12254,FC-South-01,MetroCargo,6,4.6,None
+SHP-52255,ORD-12255,FC-North-03,SwiftXpress,6,8.6,Hub Congestion
+SHP-52256,ORD-12256,FC-South-01,SwiftXpress,72,68.2,None
+SHP-52257,ORD-12257,FC-North-03,SwiftXpress,24,41.3,Hub Congestion
+SHP-52258,ORD-12258,FC-South-01,BlueLine,24,20.4,None
+SHP-52259,ORD-12259,FC-West-02,BlueLine,6,5.3,None
+SHP-52260,ORD-12260,FC-South-01,PrimeFleet,6,5.7,None
+SHP-52261,ORD-12261,FC-West-02,SwiftXpress,6,5.1,None
+SHP-52262,ORD-12262,FC-North-03,BlueLine,72,85.5,Linehaul Delay
+SHP-52263,ORD-12263,FC-South-01,SwiftXpress,24,27.5,Linehaul Delay
+SHP-52264,ORD-12264,FC-West-02,PrimeFleet,72,64.2,None
+SHP-52265,ORD-12265,FC-Central-04,MetroCargo,72,43.1,None
+SHP-52266,ORD-12266,FC-West-02,BlueLine,24,28.3,Hub Congestion
+SHP-52267,ORD-12267,FC-North-03,BlueLine,6,4.1,None
+SHP-52268,ORD-12268,FC-Central-04,MetroCargo,24,18.1,None
+SHP-52269,ORD-12269,FC-Central-04,BlueLine,72,50.1,None
+SHP-52270,ORD-12270,FC-Central-04,PrimeFleet,72,51.4,None
+SHP-52271,ORD-12271,FC-South-01,BlueLine,6,6.7,Hub Congestion
+SHP-52272,ORD-12272,FC-Central-04,BlueLine,72,69.9,None
+SHP-52273,ORD-12273,FC-North-03,MetroCargo,24,29.1,Hub Congestion
+SHP-52274,ORD-12274,FC-North-03,PrimeFleet,72,53.8,None
+SHP-52275,ORD-12275,FC-South-01,SwiftXpress,6,5.5,None
+SHP-52276,ORD-12276,FC-Central-04,SwiftXpress,24,29.5,Linehaul Delay
+SHP-52277,ORD-12277,FC-North-03,MetroCargo,72,81.4,Address/Last-Mile
+SHP-52278,ORD-12278,FC-North-03,PrimeFleet,24,25.6,Linehaul Delay
+SHP-52279,ORD-12279,FC-South-01,MetroCargo,24,17.3,None
+SHP-52280,ORD-12280,FC-South-01,MetroCargo,6,6.6,Linehaul Delay
+SHP-52281,ORD-12281,FC-Central-04,SwiftXpress,24,19.7,None
+SHP-52282,ORD-12282,FC-West-02,PrimeFleet,24,22.6,None
+SHP-52283,ORD-12283,FC-West-02,PrimeFleet,72,71.3,None
+SHP-52284,ORD-12284,FC-North-03,MetroCargo,24,23.8,None
+SHP-52285,ORD-12285,FC-South-01,SwiftXpress,24,25.6,Weather/Traffic
+SHP-52286,ORD-12286,FC-West-02,PrimeFleet,72,73.7,Linehaul Delay
+SHP-52287,ORD-12287,FC-West-02,MetroCargo,6,3.9,None
+SHP-52288,ORD-12288,FC-West-02,BlueLine,24,21.4,None
+SHP-52289,ORD-12289,FC-South-01,SwiftXpress,72,73.8,Linehaul Delay
+SHP-52290,ORD-12290,FC-South-01,PrimeFleet,72,56.8,None
+SHP-52291,ORD-12291,FC-South-01,PrimeFleet,24,19.2,None
+SHP-52292,ORD-12292,FC-North-03,PrimeFleet,72,48.8,None
+SHP-52293,ORD-12293,FC-Central-04,SwiftXpress,6,5.2,None
+SHP-52294,ORD-12294,FC-West-02,MetroCargo,72,88.8,Linehaul Delay
+SHP-52295,ORD-12295,FC-South-01,BlueLine,6,4.7,None
+SHP-52296,ORD-12296,FC-South-01,PrimeFleet,72,67.7,None
+SHP-52297,ORD-12297,FC-North-03,SwiftXpress,24,40.7,Linehaul Delay
+SHP-52298,ORD-12298,FC-Central-04,PrimeFleet,72,43.7,None
+SHP-52299,ORD-12299,FC-West-02,MetroCargo,72,84.8,Address/Last-Mile
+SHP-52300,ORD-12300,FC-South-01,BlueLine,72,61.0,None
+SHP-52301,ORD-12301,FC-North-03,PrimeFleet,6,6.9,Hub Congestion
+SHP-52302,ORD-12302,FC-North-03,SwiftXpress,24,23.6,None
+SHP-52303,ORD-12303,FC-West-02,MetroCargo,24,16.6,None
+SHP-52304,ORD-12304,FC-North-03,BlueLine,72,58.0,None
+SHP-52305,ORD-12305,FC-North-03,SwiftXpress,6,7.8,Hub Congestion
+SHP-52306,ORD-12306,FC-Central-04,PrimeFleet,72,82.4,Linehaul Delay
+SHP-52307,ORD-12307,FC-South-01,SwiftXpress,72,43.6,None
+SHP-52308,ORD-12308,FC-Central-04,BlueLine,24,24.3,Weather/Traffic
+SHP-52309,ORD-12309,FC-West-02,MetroCargo,72,49.1,None
+SHP-52310,ORD-12310,FC-North-03,MetroCargo,24,27.1,Hub Congestion
+SHP-52311,ORD-12311,FC-West-02,PrimeFleet,24,26.4,Address/Last-Mile
+SHP-52312,ORD-12312,FC-West-02,PrimeFleet,24,22.1,None
+SHP-52313,ORD-12313,FC-North-03,PrimeFleet,24,17.6,None
+SHP-52314,ORD-12314,FC-West-02,PrimeFleet,72,72.5,Hub Congestion
+SHP-52315,ORD-12315,FC-South-01,BlueLine,24,16.8,None
+SHP-52316,ORD-12316,FC-West-02,PrimeFleet,24,17.3,None
+SHP-52317,ORD-12317,FC-West-02,SwiftXpress,72,72.1,Address/Last-Mile
+SHP-52318,ORD-12318,FC-South-01,BlueLine,72,89.0,Linehaul Delay
+SHP-52319,ORD-12319,FC-Central-04,BlueLine,6,7.0,Hub Congestion
+SHP-52320,ORD-12320,FC-South-01,PrimeFleet,72,70.6,None
+SHP-52321,ORD-12321,FC-West-02,BlueLine,24,22.7,None
+SHP-52322,ORD-12322,FC-South-01,SwiftXpress,24,29.8,Hub Congestion
+SHP-52323,ORD-12323,FC-West-02,BlueLine,6,5.7,None
+SHP-52324,ORD-12324,FC-South-01,BlueLine,24,20.8,None
+SHP-52325,ORD-12325,FC-West-02,SwiftXpress,72,85.2,Address/Last-Mile
+SHP-52326,ORD-12326,FC-South-01,SwiftXpress,24,18.0,None
+SHP-52327,ORD-12327,FC-South-01,BlueLine,72,47.6,None
+SHP-52328,ORD-12328,FC-North-03,MetroCargo,6,6.0,None
+SHP-52329,ORD-12329,FC-North-03,BlueLine,24,15.8,None
+SHP-52330,ORD-12330,FC-West-02,SwiftXpress,72,60.4,None
+SHP-52331,ORD-12331,FC-South-01,SwiftXpress,72,62.7,None
+SHP-52332,ORD-12332,FC-Central-04,SwiftXpress,6,5.7,None
+SHP-52333,ORD-12333,FC-South-01,MetroCargo,24,29.7,Address/Last-Mile
+SHP-52334,ORD-12334,FC-Central-04,SwiftXpress,6,4.4,None
+SHP-52335,ORD-12335,FC-West-02,PrimeFleet,24,20.2,None
+SHP-52336,ORD-12336,FC-West-02,PrimeFleet,72,49.2,None
+SHP-52337,ORD-12337,FC-North-03,MetroCargo,72,71.2,None
+SHP-52338,ORD-12338,FC-Central-04,SwiftXpress,6,6.4,Hub Congestion
+SHP-52339,ORD-12339,FC-West-02,SwiftXpress,72,65.4,None
+SHP-52340,ORD-12340,FC-West-02,PrimeFleet,24,18.2,None
+SHP-52341,ORD-12341,FC-West-02,PrimeFleet,24,23.9,None
+SHP-52342,ORD-12342,FC-Central-04,BlueLine,24,22.7,None
+SHP-52343,ORD-12343,FC-North-03,MetroCargo,24,17.0,None
+SHP-52344,ORD-12344,FC-South-01,BlueLine,24,20.6,None
+SHP-52345,ORD-12345,FC-South-01,MetroCargo,24,21.1,None
+SHP-52346,ORD-12346,FC-South-01,SwiftXpress,24,29.5,Linehaul Delay
+SHP-52347,ORD-12347,FC-South-01,SwiftXpress,6,6.9,Address/Last-Mile
+SHP-52348,ORD-12348,FC-South-01,MetroCargo,72,77.1,Address/Last-Mile
+SHP-52349,ORD-12349,FC-North-03,BlueLine,24,28.1,Address/Last-Mile
+SHP-52350,ORD-12350,FC-South-01,PrimeFleet,6,6.4,Hub Congestion
+SHP-52351,ORD-12351,FC-West-02,MetroCargo,72,84.9,Hub Congestion
+SHP-52352,ORD-12352,FC-North-03,MetroCargo,72,45.6,None
+SHP-52353,ORD-12353,FC-South-01,MetroCargo,72,64.2,None
+SHP-52354,ORD-12354,FC-South-01,SwiftXpress,24,25.9,Linehaul Delay
+SHP-52355,ORD-12355,FC-South-01,MetroCargo,6,5.8,None
+SHP-52356,ORD-12356,FC-South-01,SwiftXpress,24,17.1,None
+SHP-52357,ORD-12357,FC-North-03,PrimeFleet,6,4.9,None
+SHP-52358,ORD-12358,FC-North-03,PrimeFleet,72,57.8,None
+SHP-52359,ORD-12359,FC-South-01,BlueLine,6,4.6,None
+SHP-52360,ORD-12360,FC-West-02,SwiftXpress,24,19.7,None
+SHP-52361,ORD-12361,FC-South-01,PrimeFleet,24,22.3,None
+SHP-52362,ORD-12362,FC-West-02,PrimeFleet,24,27.6,Linehaul Delay
+SHP-52363,ORD-12363,FC-West-02,BlueLine,72,77.5,Address/Last-Mile
+SHP-52364,ORD-12364,FC-West-02,BlueLine,24,27.3,Address/Last-Mile
+SHP-52365,ORD-12365,FC-South-01,BlueLine,6,7.0,Address/Last-Mile
+SHP-52366,ORD-12366,FC-South-01,SwiftXpress,24,20.8,None
+SHP-52367,ORD-12367,FC-North-03,MetroCargo,24,19.7,None
+SHP-52368,ORD-12368,FC-Central-04,SwiftXpress,6,3.8,None
+SHP-52369,ORD-12369,FC-Central-04,BlueLine,24,28.7,Address/Last-Mile
+SHP-52370,ORD-12370,FC-South-01,MetroCargo,24,15.4,None
+SHP-52371,ORD-12371,FC-North-03,PrimeFleet,72,77.4,Hub Congestion
+SHP-52372,ORD-12372,FC-North-03,SwiftXpress,72,95.5,Hub Congestion
+SHP-52373,ORD-12373,FC-Central-04,BlueLine,72,87.0,Hub Congestion
+SHP-52374,ORD-12374,FC-South-01,BlueLine,72,62.5,None
+SHP-52375,ORD-12375,FC-North-03,MetroCargo,6,6.7,Hub Congestion
+SHP-52376,ORD-12376,FC-South-01,SwiftXpress,6,4.7,None
+SHP-52377,ORD-12377,FC-North-03,PrimeFleet,24,19.0,None
+SHP-52378,ORD-12378,FC-West-02,PrimeFleet,72,70.7,None
+SHP-52379,ORD-12379,FC-North-03,MetroCargo,72,89.3,Address/Last-Mile
+SHP-52380,ORD-12380,FC-Central-04,MetroCargo,72,67.1,None
+SHP-52381,ORD-12381,FC-West-02,PrimeFleet,6,7.2,Address/Last-Mile
+SHP-52382,ORD-12382,FC-West-02,MetroCargo,72,79.5,Hub Congestion
+SHP-52383,ORD-12383,FC-South-01,MetroCargo,24,26.7,Linehaul Delay
+SHP-52384,ORD-12384,FC-West-02,SwiftXpress,6,5.3,None
+SHP-52385,ORD-12385,FC-West-02,MetroCargo,24,20.3,None
+SHP-52386,ORD-12386,FC-South-01,BlueLine,6,4.3,None
+SHP-52387,ORD-12387,FC-Central-04,BlueLine,24,29.3,Hub Congestion
+SHP-52388,ORD-12388,FC-South-01,BlueLine,24,29.2,Hub Congestion
+SHP-52389,ORD-12389,FC-North-03,MetroCargo,24,25.9,Hub Congestion
+SHP-52390,ORD-12390,FC-Central-04,PrimeFleet,24,18.9,None
+SHP-52391,ORD-12391,FC-Central-04,BlueLine,72,54.4,None
+SHP-52392,ORD-12392,FC-North-03,SwiftXpress,72,140.1,Linehaul Delay
+SHP-52393,ORD-12393,FC-South-01,MetroCargo,24,15.4,None
+SHP-52394,ORD-12394,FC-North-03,PrimeFleet,72,82.2,Hub Congestion
+SHP-52395,ORD-12395,FC-South-01,PrimeFleet,72,59.5,None
+SHP-52396,ORD-12396,FC-Central-04,MetroCargo,6,5.2,None
+SHP-52397,ORD-12397,FC-North-03,MetroCargo,24,27.2,Address/Last-Mile
+SHP-52398,ORD-12398,FC-North-03,SwiftXpress,24,24.8,Weather/Traffic
+SHP-52399,ORD-12399,FC-South-01,MetroCargo,6,5.0,None
+SHP-52400,ORD-12400,FC-West-02,MetroCargo,72,87.2,Address/Last-Mile
+SHP-52401,ORD-12401,FC-North-03,PrimeFleet,72,75.5,Linehaul Delay
+SHP-52402,ORD-12402,FC-Central-04,BlueLine,6,6.5,Linehaul Delay
+SHP-52403,ORD-12403,FC-South-01,BlueLine,72,78.2,Weather/Traffic
+SHP-52404,ORD-12404,FC-Central-04,PrimeFleet,72,45.9,None
+SHP-52405,ORD-12405,FC-South-01,MetroCargo,72,52.5,None
+SHP-52406,ORD-12406,FC-North-03,SwiftXpress,24,34.6,Address/Last-Mile
+SHP-52407,ORD-12407,FC-North-03,BlueLine,72,60.1,None
+SHP-52408,ORD-12408,FC-South-01,MetroCargo,24,20.7,None
+SHP-52409,ORD-12409,FC-South-01,BlueLine,24,26.4,Hub Congestion
+SHP-52410,ORD-12410,FC-North-03,PrimeFleet,6,3.6,None
+SHP-52411,ORD-12411,FC-West-02,BlueLine,6,6.1,Hub Congestion
+SHP-52412,ORD-12412,FC-South-01,PrimeFleet,72,43.1,None
+SHP-52413,ORD-12413,FC-North-03,PrimeFleet,24,15.3,None
+SHP-52414,ORD-12414,FC-North-03,PrimeFleet,24,20.7,None
+SHP-52415,ORD-12415,FC-West-02,SwiftXpress,6,6.8,Hub Congestion
+SHP-52416,ORD-12416,FC-South-01,MetroCargo,72,49.8,None
+SHP-52417,ORD-12417,FC-South-01,PrimeFleet,6,5.7,None
+SHP-52418,ORD-12418,FC-North-03,PrimeFleet,72,74.5,Hub Congestion
+SHP-52419,ORD-12419,FC-West-02,BlueLine,6,4.5,None
+SHP-52420,ORD-12420,FC-North-03,MetroCargo,6,5.6,None
+SHP-52421,ORD-12421,FC-North-03,SwiftXpress,24,44.8,Linehaul Delay
+SHP-52422,ORD-12422,FC-West-02,SwiftXpress,24,22.3,None
+SHP-52423,ORD-12423,FC-South-01,BlueLine,24,16.8,None
+SHP-52424,ORD-12424,FC-Central-04,SwiftXpress,24,24.1,Hub Congestion
+SHP-52425,ORD-12425,FC-West-02,BlueLine,72,70.5,None
+SHP-52426,ORD-12426,FC-North-03,MetroCargo,24,14.8,None
+SHP-52427,ORD-12427,FC-Central-04,BlueLine,6,3.9,None
+SHP-52428,ORD-12428,FC-Central-04,BlueLine,24,16.8,None
+SHP-52429,ORD-12429,FC-West-02,PrimeFleet,72,49.4,None
+SHP-52430,ORD-12430,FC-South-01,SwiftXpress,24,18.4,None
+SHP-52431,ORD-12431,FC-Central-04,MetroCargo,6,5.3,None
+SHP-52432,ORD-12432,FC-North-03,MetroCargo,72,60.3,None
+SHP-52433,ORD-12433,FC-West-02,PrimeFleet,24,28.1,Weather/Traffic
+SHP-52434,ORD-12434,FC-West-02,BlueLine,24,23.8,None
+SHP-52435,ORD-12435,FC-West-02,MetroCargo,6,7.0,Weather/Traffic
+SHP-52436,ORD-12436,FC-Central-04,MetroCargo,6,5.6,None
+SHP-52437,ORD-12437,FC-West-02,BlueLine,24,15.7,None
+SHP-52438,ORD-12438,FC-North-03,BlueLine,6,5.4,None
+SHP-52439,ORD-12439,FC-North-03,MetroCargo,24,27.1,Linehaul Delay
+SHP-52440,ORD-12440,FC-North-03,BlueLine,24,17.4,None
+SHP-52441,ORD-12441,FC-North-03,SwiftXpress,24,24.8,Hub Congestion
+SHP-52442,ORD-12442,FC-Central-04,MetroCargo,72,58.3,None
+SHP-52443,ORD-12443,FC-West-02,BlueLine,72,61.1,None
+SHP-52444,ORD-12444,FC-South-01,MetroCargo,72,57.3,None
+SHP-52445,ORD-12445,FC-North-03,MetroCargo,6,4.1,None
+SHP-52446,ORD-12446,FC-West-02,PrimeFleet,6,4.6,None
+SHP-52447,ORD-12447,FC-South-01,SwiftXpress,24,24.9,Linehaul Delay
+SHP-52448,ORD-12448,FC-South-01,SwiftXpress,6,5.1,None
+SHP-52449,ORD-12449,FC-South-01,PrimeFleet,72,72.4,Address/Last-Mile
+SHP-52450,ORD-12450,FC-North-03,PrimeFleet,6,5.7,None
+SHP-52451,ORD-12451,FC-North-03,MetroCargo,24,22.8,None
+SHP-52452,ORD-12452,FC-South-01,SwiftXpress,24,18.2,None
+SHP-52453,ORD-12453,FC-North-03,PrimeFleet,24,22.4,None
+SHP-52454,ORD-12454,FC-South-01,BlueLine,6,3.7,None
+SHP-52455,ORD-12455,FC-North-03,MetroCargo,24,21.0,None
+SHP-52456,ORD-12456,FC-West-02,SwiftXpress,24,23.2,None
+SHP-52457,ORD-12457,FC-North-03,MetroCargo,72,51.5,None
+SHP-52458,ORD-12458,FC-West-02,MetroCargo,6,4.6,None
+SHP-52459,ORD-12459,FC-West-02,BlueLine,72,53.2,None
+SHP-52460,ORD-12460,FC-North-03,BlueLine,72,46.3,None
+SHP-52461,ORD-12461,FC-South-01,PrimeFleet,24,19.7,None
+SHP-52462,ORD-12462,FC-Central-04,BlueLine,72,88.4,Hub Congestion
+SHP-52463,ORD-12463,FC-North-03,SwiftXpress,6,7.8,Linehaul Delay
+SHP-52464,ORD-12464,FC-West-02,PrimeFleet,72,64.4,None
+SHP-52465,ORD-12465,FC-North-03,SwiftXpress,24,38.5,Weather/Traffic
+SHP-52466,ORD-12466,FC-South-01,SwiftXpress,24,24.4,Linehaul Delay
+SHP-52467,ORD-12467,FC-West-02,PrimeFleet,24,29.0,Linehaul Delay
+SHP-52468,ORD-12468,FC-Central-04,BlueLine,6,6.9,Weather/Traffic
+SHP-52469,ORD-12469,FC-South-01,MetroCargo,72,79.9,Weather/Traffic
+SHP-52470,ORD-12470,FC-North-03,BlueLine,6,7.3,Hub Congestion
+SHP-52471,ORD-12471,FC-West-02,SwiftXpress,72,53.8,None
+SHP-52472,ORD-12472,FC-North-03,SwiftXpress,24,37.7,Hub Congestion
+SHP-52473,ORD-12473,FC-South-01,PrimeFleet,72,84.2,Linehaul Delay
+SHP-52474,ORD-12474,FC-West-02,SwiftXpress,6,6.0,None
+SHP-52475,ORD-12475,FC-Central-04,PrimeFleet,24,29.5,Linehaul Delay
+SHP-52476,ORD-12476,FC-South-01,PrimeFleet,24,15.9,None
+SHP-52477,ORD-12477,FC-North-03,BlueLine,72,63.4,None
+SHP-52478,ORD-12478,FC-West-02,SwiftXpress,6,7.4,Linehaul Delay
+SHP-52479,ORD-12479,FC-West-02,BlueLine,6,5.1,None
+SHP-52480,ORD-12480,FC-North-03,MetroCargo,6,6.4,Linehaul Delay
+SHP-52481,ORD-12481,FC-West-02,BlueLine,72,44.5,None
+SHP-52482,ORD-12482,FC-South-01,SwiftXpress,6,6.3,Address/Last-Mile
+SHP-52483,ORD-12483,FC-Central-04,MetroCargo,24,28.8,Linehaul Delay
+SHP-52484,ORD-12484,FC-North-03,SwiftXpress,6,8.0,Weather/Traffic
+SHP-52485,ORD-12485,FC-South-01,MetroCargo,72,44.0,None
+SHP-52486,ORD-12486,FC-West-02,SwiftXpress,72,44.4,None
+SHP-52487,ORD-12487,FC-North-03,BlueLine,24,28.1,Linehaul Delay
+SHP-52488,ORD-12488,FC-Central-04,SwiftXpress,24,25.5,Hub Congestion
+SHP-52489,ORD-12489,FC-Central-04,PrimeFleet,6,4.0,None
+SHP-52490,ORD-12490,FC-Central-04,PrimeFleet,6,3.8,None
+SHP-52491,ORD-12491,FC-South-01,BlueLine,24,26.8,Hub Congestion
+SHP-52492,ORD-12492,FC-Central-04,BlueLine,72,80.6,Linehaul Delay
+SHP-52493,ORD-12493,FC-Central-04,MetroCargo,24,16.2,None
+SHP-52494,ORD-12494,FC-West-02,BlueLine,72,57.0,None
+SHP-52495,ORD-12495,FC-West-02,PrimeFleet,24,26.4,Address/Last-Mile
+SHP-52496,ORD-12496,FC-West-02,BlueLine,72,67.4,None
+SHP-52497,ORD-12497,FC-North-03,PrimeFleet,24,29.1,Hub Congestion
+SHP-52498,ORD-12498,FC-South-01,BlueLine,24,21.8,None
+SHP-52499,ORD-12499,FC-South-01,PrimeFleet,24,24.8,Hub Congestion
